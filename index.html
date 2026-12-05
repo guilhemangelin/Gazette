@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="La Gazette">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/favicon-32.png">
+<title>La Gazette du Vieux-Port</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Archivo:wght@500;700&display=swap">
+<style>
+/* VOICE: un quotidien du matin, sobre et dense, qu'on lit au café.
+   IDEA: la une d'un quotidien français imprimé, manchette et filets.
+   PICTURE: la manchette avec la silhouette de la Bonne Mère, puis la grande une.
+   COLOUR and TYPE: papier blanc, encre noire, bleu Vieux-Port; Playfair / Source Serif / Archivo.
+   LAYOUT: une colonne sur téléphone, colonnes de journal au-delà de 900px. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#141414,#ebe8e2);--mute:light-dark(#5b5b5b,#a7a39b);--rule:light-dark(#141414,#ebe8e2);--hair:light-dark(#d9d6cf,#33363b);--blue:light-dark(#0b5fa5,#6cb4f0);--tint:light-dark(#eef4fa,#1a2530)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{font-size:calc(17px * var(--fs,1))}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+a{color:var(--blue)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+.lab{font:700 .72rem/1.3 Archivo,system-ui,sans-serif;color:var(--blue)}
+.small{font:500 .78rem/1.4 Archivo,system-ui,sans-serif;color:var(--mute)}
+button,select{font:500 .85rem Archivo,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--hair);border-radius:6px;min-height:44px;padding:0 12px}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.mast{padding-top:max(18px,env(safe-area-inset-top));text-align:center}
+.mast svg{display:block;width:min(420px,90%);height:auto;margin:0 auto -4px;color:var(--ink)}
+.mast h1{font:900 clamp(34px,8vw,64px)/1.02 "Playfair Display",Georgia,serif;margin:4px 0 6px;letter-spacing:-.01em;text-wrap:balance}
+.dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;border-top:3px solid var(--rule);border-bottom:1px solid var(--rule);padding:7px 0;margin-top:8px}
+.dateline span:first-child::first-letter{text-transform:uppercase}
+.tools{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:10px 0}
+.tools button{padding:0 14px}
+.tools .grp{display:flex;gap:6px;align-items:center}
+</style>
+<header class="wrap mast">
+  <svg viewBox="0 0 420 70" aria-hidden="true">
+    <path d="M0 66 H420" stroke="currentColor" stroke-width="1.5"/>
+    <path d="M10 66 L60 46 L95 52 L140 34 L170 40 L196 22 L224 22 L252 40 L290 32 L330 50 L370 44 L410 66 Z" fill="currentColor" opacity=".12"/>
+    <g fill="currentColor">
+      <rect x="198" y="24" width="24" height="20"/><rect x="204" y="10" width="12" height="16"/>
+      <path d="M206 10 L210 3 L214 10 Z"/><circle cx="210" cy="2.5" r="2.5"/>
+      <rect x="186" y="34" width="12" height="12"/><rect x="222" y="34" width="12" height="12"/>
+    </g>
+    <g stroke="currentColor" stroke-width="1.4" fill="none" opacity=".7">
+      <path d="M30 66 v-20 M30 48 l10 14 M30 50 l-8 12"/><path d="M372 66 v-24 M372 44 l12 16 M372 46 l-9 14"/>
+    </g>
+    <path d="M60 62 q12 -4 24 0 t24 0 M300 62 q12 -4 24 0 t24 0" stroke="var(--blue)" stroke-width="1.5" fill="none"/>
+  </svg>
+  <h1>La Gazette du Vieux-Port</h1>
+  <div class="dateline small"><span id="dDate">Édition du matin</span><span id="dNum">Marseille</span><span id="dRead"></span></div>
+  <div class="tools">
+    <div class="grp"><button id="prev" aria-label="Édition précédente">‹</button><select id="pick" aria-label="Choisir une édition"></select><button id="next" aria-label="Édition suivante">›</button></div>
+    <div class="grp"><button id="fsm" aria-label="Texte plus petit">A−</button><button id="fsp" aria-label="Texte plus grand">A+</button></div>
+  </div>
+</header>
+
+<style>
+.ticker{border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);background:var(--tint)}
+.ticker .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0}
+.fig1{padding:10px 12px;border-left:1px solid var(--hair)}
+.fig1:first-child{border-left:0}
+.fig1 b{display:block;font:700 1.35rem/1.15 "Playfair Display",Georgia,serif;white-space:nowrap}
+.fig1 .v-down{color:light-dark(#b3261e,#ff8a80)}.fig1 .v-up{color:light-dark(#1e7a3c,#7fd69a)}
+@media(max-width:600px){.ticker .wrap{grid-template-columns:1fr 1fr}.fig1:nth-child(odd){border-left:0}.fig1{border-top:1px solid var(--hair)}.fig1:nth-child(-n+2){border-top:0}}
+</style>
+<section class="ticker" id="ticker" hidden><div class="wrap" id="tickerIn"></div></section>
+
+<style>
+.une{padding:26px 0 22px;border-bottom:3px double var(--rule)}
+.une h2{font:900 clamp(32px,6.2vw,54px)/1.05 "Playfair Display",Georgia,serif;margin:6px 0 12px;text-wrap:balance}
+.une .chapo{font-size:1.18rem;line-height:1.5;font-weight:600;max-width:62ch;margin:0 0 14px}
+.une .body{columns:2 320px;column-gap:36px;column-rule:1px solid var(--hair)}
+.une .body p{margin:0 0 .8em;break-inside:avoid-column}
+.src{margin-top:8px}
+.src a{white-space:nowrap}
+.state{padding:48px 0;text-align:center;color:var(--mute)}
+.state h2{font:700 1.6rem/1.2 "Playfair Display",Georgia,serif;color:var(--ink);margin:0 0 8px}
+</style>
+<main class="wrap">
+  <div id="state" class="state"><h2>Mise sous presse…</h2><p>Chargement de l'édition du jour.</p></div>
+  <article class="une" id="une" hidden></article>
+
+<style>
+.rub{padding:22px 0 8px;border-bottom:1px solid var(--rule)}
+.rub>h3{font:900 1.65rem/1.1 "Playfair Display",Georgia,serif;margin:0 0 14px;display:flex;align-items:baseline;gap:12px}
+.rub>h3::after{content:"";flex:1;border-top:1px solid var(--hair)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 34px}
+.art{padding:0 0 18px;margin-bottom:18px;border-bottom:1px solid var(--hair)}
+.art h4{font:700 1.32rem/1.2 "Playfair Display",Georgia,serif;margin:4px 0 8px;text-wrap:balance}
+.art .chapo{font-weight:600;margin:0 0 8px}
+.art p{margin:0 0 .65em}
+.breves{background:var(--tint);padding:14px 16px;border-top:3px solid var(--blue);margin-bottom:18px}
+.breves h5{font:700 1rem/1.3 "Playfair Display",Georgia,serif;margin:0 0 8px}
+.breves ul{margin:0;padding:0;list-style:none}
+.breves li{padding:8px 0;border-top:1px solid var(--hair)}
+.breves li:first-child{border-top:0}
+.agenda{padding:22px 0 30px}
+.agenda h3{font:900 1.65rem/1.1 "Playfair Display",Georgia,serif;margin:0 0 10px}
+.agenda ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 34px}
+.agenda li{display:grid;grid-template-columns:7.2em 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--hair)}
+.agenda li b{font:700 .8rem/1.5 Archivo,system-ui,sans-serif;color:var(--blue)}
+footer{border-top:3px solid var(--rule);padding:14px 0 40px}
+</style>
+  <div id="rubs"></div>
+  <section class="agenda" id="agenda" hidden><h3>L'agenda</h3><ol id="agendaIn"></ol></section>
+</main>
+<footer class="wrap small" id="foot">Revue de presse rédigée chaque matin par Claude à partir de sources françaises ; chaque article renvoie vers ses sources.</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okUrl=u=>typeof u==='string'&&u.startsWith('https://');
+const arr=x=>Array.isArray(x)?x:[];
+let eds=[],cur=0,timer=null;
+
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+let fs=parseFloat(store.get('gz-fs'))||1;
+const applyFs=()=>document.documentElement.style.setProperty('--fs',fs);
+applyFs();
+$('fsm').onclick=()=>{fs=Math.max(.85,+(fs-.07).toFixed(2));applyFs();store.set('gz-fs',fs)};
+$('fsp').onclick=()=>{fs=Math.min(1.35,+(fs+.07).toFixed(2));applyFs();store.set('gz-fs',fs)};
+
+const parseD=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||'');return m?new Date(+m[1],m[2]-1,+m[3]):null};
+const longD=s=>{const d=parseD(s);return d?d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):esc(s)};
+const shortD=s=>{const d=parseD(s);return d?d.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'}):esc(s)};
+
+const srcs=list=>{const l=arr(list).filter(s=>s&&s.nom);if(!l.length)return'';
+  return `<div class="src small">Sources : ${l.map(s=>okUrl(s.url)?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.nom)} ↗</a>`:esc(s.nom)).join(' · ')}</div>`};
+const paras=a=>arr(a).map(p=>`<p>${esc(p)}</p>`).join('');
+const words=ed=>{let t='';const add=a=>{if(!a)return;t+=' '+(a.titre||'')+' '+(a.chapo||'')+' '+arr(a.corps).join(' ')};
+  add(ed.une);arr(ed.rubriques).forEach(r=>{arr(r.articles).forEach(add);arr(r.breves).forEach(b=>t+=' '+(b.texte||''))});return t.split(/\s+/).length};
+
+function render(){
+  const ed=eds[cur];
+  $('state').hidden=!!ed;
+  if(!ed)return;
+  $('dDate').textContent=longD(ed.date);
+  $('dNum').textContent=(ed.numero?`N° ${ed.numero} · `:'')+'Marseille';
+  $('dRead').textContent=`${Math.max(1,Math.round(words(ed)/220))} min de lecture`;
+  $('prev').disabled=cur>=eds.length-1;$('next').disabled=cur<=0;
+  $('pick').innerHTML=eds.map((e,i)=>`<option value="${i}"${i===cur?' selected':''}>${shortD(e.date)}</option>`).join('');
+
+  const ch=arr(ed.chiffres);
+  $('ticker').hidden=!ch.length;
+  $('tickerIn').innerHTML=ch.map(c=>{const v=String(c.variation||'');const cls=v.startsWith('-')||v.startsWith('−')?'v-down':v.startsWith('+')?'v-up':'';
+    return `<div class="fig1"><span class="lab">${esc(c.label)}</span><b>${esc(c.valeur)}</b><span class="small"><span class="${cls}">${esc(v)}</span>${v&&c.note?' · ':''}${esc(c.note)}</span></div>`}).join('');
+
+  const u=ed.une;
+  $('une').hidden=!u;
+  if(u)$('une').innerHTML=`<span class="lab">${esc(u.rubrique||'À la une')}</span><h2>${esc(u.titre)}</h2><p class="chapo">${esc(u.chapo)}</p><div class="body">${paras(u.corps)}</div>${srcs(u.sources)}`;
+
+  $('rubs').innerHTML=arr(ed.rubriques).map(r=>`<section class="rub"><h3>${esc(r.nom)}</h3><div class="cols">${
+    arr(r.articles).map(a=>`<article class="art">${a.surtitre?`<span class="lab">${esc(a.surtitre)}</span>`:''}<h4>${esc(a.titre)}</h4><p class="chapo">${esc(a.chapo)}</p>${paras(a.corps)}${srcs(a.sources)}</article>`).join('')
+  }${arr(r.breves).length?`<aside class="breves"><h5>${esc(r.titre_breves||'En bref')}</h5><ul>${arr(r.breves).map(b=>`<li><b>${esc(b.titre)}</b> ${esc(b.texte)}${b.source&&b.source.nom?` <span class="small">${okUrl(b.source.url)?`<a href="${esc(b.source.url)}" target="_blank" rel="noopener">${esc(b.source.nom)} ↗</a>`:esc(b.source.nom)}</span>`:''}</li>`).join('')}</ul></aside>`:''}</div></section>`).join('');
+
+  const ag=arr(ed.agenda);
+  $('agenda').hidden=!ag.length;
+  $('agendaIn').innerHTML=ag.map(a=>`<li><b>${esc(a.quand)}</b><span>${esc(a.quoi)}</span></li>`).join('');
+  if(ed.genere_le){const g=new Date(ed.genere_le);if(!isNaN(g))$('foot').textContent=`Édition mise sous presse le ${g.toLocaleDateString('fr-FR')} à ${g.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})}. Revue de presse rédigée par Claude à partir de sources françaises ; chaque article renvoie vers ses sources.`}
+}
+
+function showState(t,m){$('state').hidden=false;$('state').innerHTML=`<h2>${esc(t)}</h2><p>${esc(m)}</p>`;$('une').hidden=true;$('rubs').innerHTML='';$('ticker').hidden=true;$('agenda').hidden=true}
+
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;if(e.key==='ArrowLeft')$('prev').click();if(e.key==='ArrowRight')$('next').click()});
+
+const getJSON=async u=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(r.status);return r.json()};
+let loading=false;
+async function load(){
+  if(loading)return;loading=true;
+  try{
+    const idx=await getJSON('editions/index.json');
+    const dates=arr(idx.editions).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d)).sort().reverse().slice(0,60);
+    if(!dates.length){showState('Pas encore d\'édition','La prochaine Gazette arrive demain matin, vers 6 h 30.');return}
+    const keep=eds[cur]&&eds[cur].date;
+    const list=await Promise.all(dates.map((d,i)=>i<7?getJSON(`editions/${d}.json`).catch(()=>null):Promise.resolve({date:d,_lazy:true})));
+    eds=list.filter(e=>e&&e.date);
+    const i=keep?eds.findIndex(e=>e.date===keep):-1;cur=i>=0?i:0;
+    await ensure();render();
+  }catch(e){if(!eds.length)showState('Les rotatives tardent','Impossible de charger les éditions. Vérifie ta connexion puis rouvre la Gazette.')}
+  finally{loading=false}
+}
+async function ensure(){const e=eds[cur];if(e&&e._lazy){try{eds[cur]=await getJSON(`editions/${e.date}.json`)}catch(x){}}}
+const go=async i=>{cur=i;await ensure();render();scrollTo(0,0)};
+$('prev').onclick=()=>{if(cur<eds.length-1)go(cur+1)};
+$('next').onclick=()=>{if(cur>0)go(cur-1)};
+$('pick').onchange=e=>go(+e.target.value);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')load()});
+load();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-05",
+  "numero": 1,
+  "genere_le": "2026-12-05T10:30:00+01:00",
+  "chiffres": [
+    {"label": "CAC 40", "valeur": "8 347,40", "variation": "-0,22 %", "note": "clôture vendredi"},
+    {"label": "Emploi US (nov.)", "valeur": "−6 000", "variation": "", "note": "+90 000 attendus"},
+    {"label": "Chômage US", "valeur": "4,0 %", "variation": "", "note": "novembre"},
+    {"label": "Brent", "valeur": "≈ 90 $", "variation": "", "note": "le baril"}
+  ],
+  "une": {
+    "rubrique": "Économie · Marchés",
+    "titre": "IA : OpenAI rate ses objectifs, les marchés doutent",
+    "chapo": "Le créateur de ChatGPT serait nettement en dessous de ses prévisions de revenus de fin d'année. Wall Street a tangué vendredi, Paris a mieux tenu.",
+    "corps": [
+      "D'après le Wall Street Journal, OpenAI affichait fin novembre environ 50 milliards de dollars de revenus annualisés : un niveau quasiment inchangé en deux mois et inférieur d'environ 20 % à ce que l'entreprise visait pour le trimestre. Le démarrage jugé décevant de GPT-6.2, son dernier modèle, et une concurrence plus vive sont avancés pour l'expliquer.",
+      "L'information a relancé la question qui hante les marchés depuis l'automne : les centaines de milliards investis dans l'IA seront-ils rentabilisés ? La Bourse de New York a ouvert sans direction, les valeurs technologiques en recul, sur fond de chiffres de l'emploi américain décevants.",
+      "À Paris, le CAC 40 a cédé 0,22 % à 8 347,40 points après avoir touché en séance un plus haut de trois mois. Sa faible exposition aux géants de la tech l'a protégé ; sur la semaine, l'indice reste nettement dans le vert.",
+      "À retenir : OpenAI avait déjà renoncé à une introduction en Bourse en 2026. Le « retour sur investissement de l'IA » devrait rester le fil rouge des marchés jusqu'à la fin de l'année."
+    ],
+    "sources": [
+      {"nom": "La Libre", "url": "https://www.lalibre.be/economie/placements/2026/12/04/apres-nvidia-cest-au-tour-du-createur-de-chatgpt-de-faire-trembler-wall-street-ARBHBHPVYJBTJL2BYGSE5RR6SA/"},
+      {"nom": "Idéal Investisseur", "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-touche-un-plus-haut-de-trois-mois-mais-cede-du-terrain-a-la-cloture-34176.html"}
+    ]
+  },
+  "rubriques": [
+    {
+      "nom": "Actualités",
+      "articles": [
+        {
+          "surtitre": "Présidentielle 2027",
+          "titre": "Glucksmann tient son premier grand meeting dimanche",
+          "chapo": "Le candidat de la gauche sociale-démocrate lance sa campagne au Paris Event Center, porte de la Villette.",
+          "corps": [
+            "Désigné le 11 octobre dès le premier tour de la primaire, avec 66,17 % des voix, Raphaël Glucksmann porte les couleurs du PS, de Place publique et de la GRS. Il s'est posé d'emblée en rival de Jean-Luc Mélenchon à gauche.",
+            "Fait historique : c'est la première fois depuis 1965 que le Parti socialiste n'aura pas de candidat issu de ses propres rangs à la présidentielle."
+          ],
+          "sources": [
+            {"nom": "France 24", "url": "https://www.france24.com/fr/france/20261011-rapha%C3%ABl-glucksmann-officiellement-candidat-un-cap-clair-et-des-zones-d-ombre"},
+            {"nom": "Wikipédia", "url": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Glucksmann"}
+          ]
+        },
+        {
+          "surtitre": "Ukraine",
+          "titre": "Moscou ne veut pas des Européens à la table des négociations",
+          "chapo": "Le Kremlin juge « problématique » une participation européenne aux pourparlers.",
+          "corps": [
+            "La réaction russe fait suite à la publication d'une transcription présentée comme un échange entre les dirigeants français et britannique. Paris et Londres affirment qu'il s'agit d'un faux.",
+            "En parallèle, l'Allemagne a convoqué l'ambassadeur russe après le passage d'un drone près de son ambassade à Kyiv."
+          ],
+          "sources": [
+            {"nom": "Euronews / Yahoo Actualités", "url": "https://fr.news.yahoo.com/sport/l-info-jour-4-d%C3%A9cembre-110051579.html"},
+            {"nom": "Euronews", "url": "https://fr.euronews.com/video/2026/12/04/linfo-du-jour-4-decembre-2026-soir"}
+          ]
+        },
+        {
+          "surtitre": "États-Unis",
+          "titre": "John Bolton condamné à six mois de prison ferme",
+          "chapo": "L'ancien conseiller à la sécurité nationale de Donald Trump était poursuivi pour avoir conservé des documents classifiés.",
+          "corps": [
+            "Le jugement a été rendu vendredi 4 décembre. John Bolton, passé par la Maison-Blanche lors du premier mandat de Donald Trump avant de devenir l'un de ses critiques les plus virulents, était accusé d'avoir gardé des documents relevant de la défense nationale."
+          ],
+          "sources": [
+            {"nom": "Euronews / Yahoo Actualités", "url": "https://fr.news.yahoo.com/l-info-jour-4-d%C3%A9cembre-170034469.html"}
+          ]
+        }
+      ],
+      "breves": [
+        {"titre": "Gambie.", "texte": "Les électeurs votent ce samedi pour la présidentielle, après une fin de campagne tendue.", "source": {"nom": "Impact.sn", "url": "https://www.impact.sn/Les-actualites-du-4-decembre-2026-en-region-ouest-africaine_a60061.html"}},
+        {"titre": "Italie.", "texte": "Un carambolage impliquant une cinquantaine de véhicules a fait au moins 12 blessés.", "source": {"nom": "Euronews", "url": "https://fr.euronews.com/video/2026/12/04/linfo-du-jour-4-decembre-2026-soir"}}
+      ]
+    },
+    {
+      "nom": "Économie",
+      "articles": [
+        {
+          "surtitre": "M&A",
+          "titre": "Safran s'offre Theon pour 3,9 milliards d'euros",
+          "chapo": "Le motoriste rachète le spécialiste grec de la vision nocturne et vise un retrait de la cote.",
+          "corps": [
+            "Safran reprend les 70,1 % de Theon International détenus par son fondateur, à 47 € par action en numéraire, pour une valeur d'entreprise de 3,92 milliards d'euros. Une offre publique obligatoire suivra sur le reste du capital, avec l'objectif de sortir Theon de la Bourse.",
+            "Le marché a salué l'opération (+1,6 % pour Safran jeudi). Les analystes y voient une accélération de la consolidation de l'optronique européenne, et certains citent déjà Exosens comme cible possible.",
+            "Côté intégration : un retrait de la cote simplifie nettement la suite, avec une seule gouvernance, des reportings alignés et des synergies plus faciles à capter."
+          ],
+          "sources": [
+            {"nom": "Zonebourse", "url": "https://www.zonebourse.com/actualite-bourse/apres-theon-safran-pourrait-il-cibler-exosens--ce7851dddb8cff22"}
+          ]
+        },
+        {
+          "surtitre": "Conjoncture",
+          "titre": "Emploi américain : coup de froid en novembre",
+          "chapo": "L'économie américaine a perdu 6 000 emplois, alors que les économistes en attendaient environ 90 000 de plus.",
+          "corps": [
+            "Le chômage recule pourtant à 4,0 %, surtout parce que la population active a diminué. Les salaires horaires progressent de 0,2 % sur un mois et de 3 % sur un an. Les chiffres de septembre et d'octobre ont aussi été révisés en baisse.",
+            "Ce rapport met la Réserve fédérale face à un dilemme. En Europe, la BCE tiendra sa dernière réunion de l'année le 17 décembre."
+          ],
+          "sources": [
+            {"nom": "Le Conseil Patrimoine", "url": "https://www.leconseilpatrimoine.fr/actualites/investissement/bourse/emploi-americain-novembre-2026-6000-postes-fed-bourse/"},
+            {"nom": "Selectra", "url": "https://selectra.info/finance/actualites/marche/pib-recul-0-2-recession-epargne-credit"}
+          ]
+        },
+        {
+          "surtitre": "SAP · Transformation",
+          "titre": "AstraZeneca bascule sur SAP Cloud ERP Private",
+          "chapo": "Le laboratoire migre ses environnements historiques dans le cadre de son programme « Axial ».",
+          "corps": [
+            "Objectif : harmoniser opérations et données à l'échelle du groupe, puis tester l'IA de SAP en finance, supply chain et production. AstraZeneca regarde aussi SAP Green Ledger pour intégrer la durabilité dans sa comptabilité.",
+            "C'est un nouveau signe que les grands comptes avancent vers le cloud privé de SAP, la voie que l'éditeur met en avant pour accéder à ses fonctions d'IA."
+          ],
+          "sources": [
+            {"nom": "Pilotia", "url": "https://www.pilotia.com/cloud-donnees-et-ia-astrazeneca-prepare-une-nouvelle-ere-avec-sap/"}
+          ]
+        }
+      ],
+      "titre_breves": "Le carnet M&A de la semaine",
+      "breves": [
+        {"titre": "Eiffel Investment Group", "texte": "rachète l'Américain GDEV Management et s'approche ainsi de 10 milliards d'euros d'actifs sous gestion.", "source": {"nom": "Boursorama / Reuters", "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-af9bd1f718dfd1419e54c9a02cb40843"}},
+        {"titre": "Core & Main", "texte": "reprend Harrington Process Solutions à Bain Capital pour 2,05 milliards de dollars en numéraire.", "source": {"nom": "Boursorama / Reuters", "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-bba69c50b73b3b0f0be8a88687c7644f"}},
+        {"titre": "Kaleon", "texte": "signe sa première acquisition hors d'Italie avec le Français Alfran : une valeur d'entreprise de 3,3 M€ et deux compléments de prix (earn-out).", "source": {"nom": "Idéal Investisseur", "url": "https://www.ideal-investisseur.fr/actions-b/kaleon-signe-pour-racheter-le-francais-alfran-sa-premiere-acquisition-hors-ditalie/30864.html"}},
+        {"titre": "Société Générale", "texte": "lance un rachat d'actions exceptionnel de 1,25 milliard d'euros, qui pourra débuter dès le 4 décembre.", "source": {"nom": "Zonebourse", "url": "https://www.zonebourse.com/actualite-bourse/societe-generale-rachat-da-actions-exceptionnel-de-1-25-milliard-da-euros-ce7851dcde8cf624"}}
+      ]
+    },
+    {
+      "nom": "Sport",
+      "articles": [
+        {
+          "surtitre": "OM",
+          "titre": "OM – Nice dimanche soir, la DNCG en toile de fond",
+          "chapo": "Le derby de la 13e journée se joue au Vélodrome dimanche à 20 h 45. Mais le vrai rendez-vous de décembre se jouera hors du terrain.",
+          "corps": [
+            "L'OM sera entendu par la DNCG vers la mi-décembre, en deux temps : d'abord sur le respect des engagements pris l'été dernier, puis sur son budget révisé. Le barème prévoit jusqu'à un à trois points de retrait, une sanction que le club espère éviter grâce à la forte baisse de sa masse salariale.",
+            "Selon RMC Sport, Frank McCourt ne remettra pas d'argent pour le mercato d'hiver. La marge de manœuvre de Bruno Genesio dépendra donc du verdict du gendarme financier."
+          ],
+          "sources": [
+            {"nom": "Footeo", "url": "https://news.footeo.com/2026/12/02/om-amende-suspension-retrait-de-points-ce-que-prevoit-le-bareme-de-la-dncg-avant-le-passage-marseillais-19195"},
+            {"nom": "Daily Mercato", "url": "https://www.dailymercato.com/news/mercato-om-dncg-deux-temps-retrait-points-mccourt-pas-de-renforts"}
+          ]
+        },
+        {
+          "surtitre": "Ligue 1",
+          "titre": "Le PSG gagne à Toulouse et prend le large",
+          "chapo": "Victoire 2-0 au Stadium vendredi : dixième succès de suite en championnat pour Paris.",
+          "corps": [
+            "Un but contre son camp de Mark McKenzie (15e) puis Ferran Torres (30e) ont suffi aux Parisiens, qui ont dominé la première période. Le PSG compte désormais neuf points d'avance sur le Paris FC, qui reçoit Le Mans ce samedi soir."
+          ],
+          "sources": [
+            {"nom": "Foot01", "url": "https://www.foot01.com/ligue1/le-psg-gagne-a-toulouse-et-senvole-au-classement"}
+          ]
+        }
+      ],
+      "titre_breves": "Le programme du week-end",
+      "breves": [
+        {"titre": "Ligue 1, samedi :", "texte": "Lille – Auxerre (17 h 15) ; Monaco – Angers, Strasbourg – Lorient, Lens – Le Havre et Paris FC – Le Mans (20 h 45).", "source": {"nom": "Ouest-France", "url": "https://www.ouest-france.fr/sport/football/ligue-1/calendrier-resultats/"}},
+        {"titre": "Ligue 1, dimanche :", "texte": "Troyes – Lyon (15 h), Rennes – Brest (17 h 15), OM – Nice (20 h 45).", "source": {"nom": "Ouest-France", "url": "https://www.ouest-france.fr/sport/football/ligue-1/calendrier-resultats/"}},
+        {"titre": "Rugby, Top 14 :", "texte": "Stade Toulousain – Racing 92 ce samedi à 14 h 30 (11e journée). La Champions Cup reprend la semaine prochaine.", "source": {"nom": "Stade Toulousain", "url": "https://www.stadetoulousain.fr/"}},
+        {"titre": "Foot féminin :", "texte": "match amical France – Maroc ce samedi à 21 h sur W9.", "source": {"nom": "Ouest-France", "url": "https://www.ouest-france.fr/sport/football/ligue-1/calendrier-resultats/"}}
+      ]
+    },
+    {
+      "nom": "Culture G",
+      "articles": [
+        {
+          "surtitre": "Le saviez-vous ?",
+          "titre": "Pourquoi Lyon s'illumine chaque 8 décembre",
+          "chapo": "La Fête des Lumières ouvre ce samedi : quatre soirées, 27 œuvres gratuites réparties sur 20 sites.",
+          "corps": [
+            "Tout commence en 1643. Frappés par la peste, les échevins lyonnais font le vœu d'honorer la Vierge Marie si la ville est épargnée. Deux siècles plus tard, en décembre 1852, l'inauguration d'une statue de la Vierge sur la colline de Fourvière est perturbée par le mauvais temps. Spontanément, les habitants posent alors des bougies sur le rebord de leurs fenêtres.",
+            "Ces « lumignons » sont devenus une tradition, puis un festival d'art lumineux connu dans le monde entier. Signe des temps budgétaires, l'édition 2026 compte 27 installations, contre 40 il y a dix ans."
+          ],
+          "sources": [
+            {"nom": "Light ZOOM Lumière", "url": "https://www.lightzoomlumiere.fr/evenement/fete-des-lumieres-2026-lyon-rallume-le-coeur-des-lyonnais/"},
+            {"nom": "France.fr", "url": "https://www.france.fr/fr/maintenant-en-france/fete-des-lumieres-lyon"}
+          ]
+        }
+      ]
+    }
+  ],
+  "agenda": [
+    {"quand": "Sam. 5 déc.", "quoi": "Ouverture de la Fête des Lumières à Lyon (jusqu'au 8)"},
+    {"quand": "Dim. 6 déc.", "quoi": "Premier meeting de Raphaël Glucksmann à Paris"},
+    {"quand": "Dim. 6 · 20 h 45", "quoi": "OM – Nice au Vélodrome (Ligue 1+)"},
+    {"quand": "Mi-décembre", "quoi": "Audition de l'OM devant la DNCG"},
+    {"quand": "Jeu. 17 déc.", "quoi": "Dernière réunion de l'année de la BCE"}
+  ]
+}
