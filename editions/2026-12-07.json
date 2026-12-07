@@ -1,0 +1,387 @@
+{
+ "date": "2026-12-07",
+ "numero": 3,
+ "genere_le": "2026-12-07T06:23:54+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 347,40",
+   "variation": "-0,22 %",
+   "note": "clôture vendredi, +2,9 % sur la semaine"
+  },
+  {
+   "label": "Taux de la Fed",
+   "valeur": "3,75 – 4,00 %",
+   "variation": "",
+   "note": "hausse de 0,25 pt attendue mercredi"
+  },
+  {
+   "label": "OM",
+   "valeur": "24 pts",
+   "variation": "",
+   "note": "2e de Ligue 1, à 8 longueurs du PSG"
+  },
+  {
+   "label": "Holmarcom – BMCI",
+   "valeur": "5,96 Md MAD",
+   "variation": "",
+   "note": "pour 66,74 % du capital"
+  }
+ ],
+ "une": {
+  "rubrique": "Sport",
+  "titre": "Hojbjerg crucifie Nice, l'OM dauphin du PSG",
+  "chapo": "Une frappe lointaine du Danois dans le temps additionnel offre le derby à Marseille (1-0) dimanche soir au Vélodrome. L'OM grimpe à la 2e place, Nice crie à l'injustice.",
+  "corps": [
+   "Le Vélodrome a attendu jusqu'au bout. Alors que le derby semblait filer vers un 0-0 frustrant, Pierre-Emile Hojbjerg a armé une frappe d'environ 25 mètres qui s'est logée en pleine lucarne, dans les arrêts de jeu. Un but « de fada », a résumé Foot01, qui propulse l'OM de Bruno Genesio à la deuxième place de Ligue 1.",
+   "Le match n'avait pourtant rien d'une promenade. Yehvann Diouf avait d'abord écœuré Himad Abdelli dès la 13e minute, Wahi avait frôlé le cadre avant la pause, puis vu un but refusé pour hors-jeu à l'heure de jeu. Côté marseillais, Hojbjerg, Paixão et Nkounkou ont multiplié les tentatives sans trouver la cible avant le coup de grâce.",
+   "Les Niçois, eux, ne digèrent pas l'action décisive : leur gardien s'était arrêté, persuadé d'une faute sur Hicham Boudaoui, mais l'arbitre a laissé jouer et la VAR n'est pas intervenue. Avant la rencontre, plusieurs milliers de supporters olympiens avaient défilé contre le racisme.",
+   "Le redressement est spectaculaire : 17e et relégable après la 5e journée, l'OM a gagné sept de ses huit derniers matchs et compte désormais 24 points, à égalité avec le Paris FC mais huit de moins que le PSG. La semaine sera dense : réception du Celta Vigo à huis clos jeudi en Ligue Europa, puis déplacement à Lyon dimanche."
+  ],
+  "sources": [
+   {
+    "nom": "Boursorama (AFP)",
+    "url": "https://www.boursorama.com/actualite-economique/actualites/ligue-1-l-om-assomme-nice-sur-le-fil-et-passe-deuxieme-9c90613348f03f26a93c55d3de5bc88e"
+   },
+   {
+    "nom": "Sports Infos",
+    "url": "https://www.ski-nordique.net/ligue-1-20262027-classement-j13-le-psg-file-senvole-lom-bat-nice-et-monte-sur-le-podium.6751885-581149.html"
+   },
+   {
+    "nom": "Foot01",
+    "url": "https://www.foot01.com/ligue1/l1-programme-tv-et-resultats-de-la-13e-journee-332628"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Jeunesse",
+     "titre": "Lecornu attendu au tournant par les lycéens et les étudiants",
+     "chapo": "Le Premier ministre présente ce lundi un nouveau train de mesures pour la jeunesse, à glisser dans un budget 2027 toujours en suspens.",
+     "corps": [
+      "Parti à la mi-septembre, le mouvement lycéen a touché au plus fort plus d'un millier de lycées et jusqu'à 40 % des établissements du supérieur. Il a reflué après les premières annonces du 26 octobre, mais des blocages persistent, à Paris comme à l'université de Lille. Lecornu s'est dit prêt à aller plus loin, notamment sur les bourses des étudiants issus des classes moyennes et sur le nombre de places post-bac.",
+      "Une partie du terrain est déjà balisée : fin de Parcoursup à partir de la session 2028, 20 000 places supplémentaires dans le supérieur, classes de seconde plafonnées à 28 élèves et bourses du Crous indexées sur l'inflation dès 2027. L'Unef prévient qu'elle continuera la mobilisation si on ne lui sert que des « miettes ». Le Sénat vote mercredi l'ensemble du budget."
+     ],
+     "sources": [
+      {
+       "nom": "L'Express Éducation",
+       "url": "https://lexpress-education.com/actualites/sebastien-lecornu-annonces-lundi-7-decembre-etudiants/"
+      },
+      {
+       "nom": "Infodujour",
+       "url": "https://infodujour.fr/education/college-lycee/88420-jeunesse-en-colere-sebastien-lecornu-attendu-au-tournant-ce-lundi"
+      }
+     ]
+    },
+    {
+     "surtitre": "Présidentielle 2027",
+     "titre": "Glucksmann muscle son programme à La Villette",
+     "chapo": "Pour son premier grand meeting, le candidat de la gauche a revendiqué près de 12 000 participants et égrené ses chantiers institutionnels et sociaux.",
+     "corps": [
+      "Entouré de Martine Aubry, Yannick Jadot et Carole Delga, Raphaël Glucksmann a promis la proportionnelle, la fin du 49.3 et un vote de confiance obligatoire, tout en écartant l'idée d'une VIe République. Côté pouvoir d'achat, il propose de baisser la CSG pour les salariés gagnant moins de 4 000 euros, financée par une taxe sur les très gros héritages.",
+      "Crédité d'environ 10 % des intentions de vote, il a ciblé à la fois Jean-Luc Mélenchon, qui tenait meeting la veille au Havre, et le duo Le Pen–Lisnard, tout en tendant la main à la droite qui refuse l'alliance avec l'extrême droite. « Jupiter, c'est fini », a-t-il lancé."
+     ],
+     "sources": [
+      {
+       "nom": "L-Post",
+       "url": "https://lpost.be/premier-meeting-raphael-glucksmann-cherche-a-donner-une-stature-presidentielle-a-sa-campagne-en-reunissant-pres-de-12-000-supporters/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ukraine",
+     "titre": "Zelensky en visite surprise à Londres",
+     "chapo": "Le président ukrainien a atterri samedi au Royaume-Uni en promettant des décisions communes « très importantes ».",
+     "corps": [
+      "Accueilli par le ministre de la Défense Wes Streeting, Volodymyr Zelensky a rendu visite à des pilotes ukrainiens formés aux côtés d'équipages britanniques, américains et canadiens. Il participe ce lundi à Londres au cinquième sommet parlementaire de la Plateforme de Crimée, qui doit réunir plus de 70 délégations.",
+      "Londres a déjà promis 10 milliards de livres d'aide à Kiev pour 2027. Sur le terrain, le chef de l'armée ukrainienne juge le front « stabilisé » et ne voit pas de raison de faire des concessions à Moscou."
+     ],
+     "sources": [
+      {
+       "nom": "The Kyiv Independent",
+       "url": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/"
+      },
+      {
+       "nom": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-front-stabilise-pas-de-raisons-de-faire-de-concessions-a-la-russie-selon-le-chef-de-l-armee_8317440.html"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Droite.",
+     "texte": "Marlène Schiappa se dit favorable à une primaire de la droite et du centre pour 2027.",
+     "source": {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-dimanche-06-decembre-2026_8285768.html"
+     }
+    },
+    {
+     "titre": "Parrainages.",
+     "texte": "La journaliste Natacha Polony affirme approcher des 300 signatures d'élus nécessaires pour se présenter.",
+     "source": {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html"
+     }
+    },
+    {
+     "titre": "BCE.",
+     "texte": "Pablo Hernández de Cos, candidat à la présidence de la BCE, est auditionné cet après-midi par les eurodéputés, comme Laurence Boone et Markus Brunnermeier.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/agenda-france-international-semaine-du-7-decembre-348331ec863ffb454f807e6cea6d6e96"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "M&A · Maroc",
+     "titre": "Holmarcom boucle le rachat de la BMCI à BNP Paribas",
+     "chapo": "Le groupe de la famille Bensalah prend 66,74 % de la banque marocaine pour 5,96 milliards de dirhams et vise un rapprochement avec Crédit du Maroc.",
+     "corps": [
+      "Annoncée fin avril, l'opération a été finalisée le 30 novembre : 8,86 millions de titres ont changé de mains à 672,10 dirhams pièce, prime de contrôle comprise. Avec AtlantaSanad, Holmarcom contrôle désormais 75,12 % de la BMCI et devra lancer une offre obligatoire sur le solde. Côté vendeur, BNP Paribas en attend un gain d'environ 15 points de base sur son ratio CET1.",
+      "Angle intégration : Holmarcom détient déjà 78,7 % de Crédit du Maroc, racheté au Crédit Agricole. Fusionner deux banques de détail rachetées à deux groupes français suppose de séparer puis de faire converger deux systèmes d'information hérités de maisons mères différentes : c'est là que se jouera l'essentiel des synergies."
+     ],
+     "sources": [
+      {
+       "nom": "Echos Plus",
+       "url": "https://echosplus.com/2026/12/01/maroc-holmarcom-rachete-la-bmci-pour-596-milliards-de-dirhams/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech · ERP",
+     "titre": "SAP mise sur l'IA pour remplacer la maintenance",
+     "chapo": "Devant les investisseurs d'UBS, le directeur financier Dominik Asam a détaillé comment l'IA doit prendre le relais d'un modèle encore très dépendant de la maintenance.",
+     "corps": [
+      "Le cloud progresse d'environ 26 % par trimestre et SAP vise +24 % au quatrième. L'IA est déjà embarquée dans 90 % des cinquante plus gros projets RISE, et les agents Joule Work et Joule Studio sont disponibles, avec un objectif de 400 agents standards d'ici la fin de l'année.",
+      "L'enjeu est de taille : les quelque 10 milliards d'euros annuels de maintenance doivent fondre à quelques milliards d'ici 2030, tandis que la part des revenus facturés à la consommation passerait d'environ 10 % à 30 %. Pour les DSI, cela signifie des contrats moins prévisibles, à piloter à l'usage."
+     ],
+     "sources": [
+      {
+       "nom": "Investing.com",
+       "url": "https://fr.investing.com/news/transcripts/sap-a-la-conference-tech-ubs--lia-en-avant-prudence-de-mise-93CH-3718573"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "La Fed de Warsh s'apprête à resserrer encore",
+     "chapo": "Une hausse d'un quart de point est quasi unanimement attendue mercredi soir, au cœur d'une semaine chargée en banques centrales.",
+     "corps": [
+      "Avec une inflation sous-jacente PCE à 3,3 % sur un an et une croissance du troisième trimestre révisée à 4,3 % en rythme annualisé, les marchés donnaient fin novembre plus de 94 % de chances à une hausse portant les taux à 4,00–4,25 %. Le ton de Kevin Warsh, et le nouveau « dot plot », seront scrutés à 20 heures, heure de Paris.",
+      "Les banques centrales australienne, néo-zélandaise, canadienne et suisse se prononcent aussi entre mardi et jeudi. Le CAC 40 aborde cette semaine après un gain de 2,9 % la précédente, malgré un léger repli vendredi à 8 347 points."
+     ],
+     "sources": [
+      {
+       "nom": "ABC Bourse",
+       "url": "https://www.abcbourse.com/marches/agenda-du-7-au-11-decembre-la-fed-a-l-honneur-parmi-un-concert-de-banques-centr_707177"
+      },
+      {
+       "nom": "Rankia",
+       "url": "https://rankia.fr/reunion-fed-calendrier/"
+      },
+      {
+       "nom": "ABC Bourse",
+       "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-en-baisse-vendredi-mais-gagne-2-9-sur-la-sem_707178"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Petronas – Equinor",
+     "texte": "Le malaisien entre à hauteur de 30 % dans le projet pétrolier Bay du Nord, au large du Canada.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-468d6af061683aa4d537f490fae865f4"
+     }
+    },
+    {
+     "titre": "Macquarie – Telcabo",
+     "texte": "Un consortium mené par la gestion d'actifs de Macquarie prend le contrôle de l'opérateur portugais, cédé par ses fondateurs.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-468d6af061683aa4d537f490fae865f4"
+     }
+    },
+    {
+     "titre": "StarHub – Ensign",
+     "texte": "L'opérateur singapourien vend ses 38,92 % dans Ensign InfoSecurity à une filiale de Temasek pour 330 M S$.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-f9bb6dae73ce38c739a0b5c803520ba4"
+     }
+    },
+    {
+     "titre": "Authentic Brands – True Religion",
+     "texte": "Négociations exclusives pour racheter la marque de jeans, valorisée moins d'un milliard de dollars.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-f9bb6dae73ce38c739a0b5c803520ba4"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "Rugby · Top 14",
+     "titre": "Toulon fait tomber l'UBB, Pau et Toulouse en tête",
+     "chapo": "Le RCT a battu Bordeaux-Bègles 20-6 avec le bonus offensif dimanche et remonte à la 6e place.",
+     "corps": [
+      "Septième bonus en onze matchs pour Toulon, qui prive le champion de France d'un point au passage. Samedi, Toulouse avait dominé le Racing 92 (29-12), Pau étrillé le Stade Français (45-9) et Montpellier corrigé La Rochelle (45-25), tous avec le bonus.",
+      "Pau et Toulouse partagent la tête avec 37 points, la Section devant à la différence de points. Castres, battu à domicile par Lyon (18-20), est lanterne rouge."
+     ],
+     "sources": [
+      {
+       "nom": "Sports Infos",
+       "url": "https://www.ski-nordique.net/top-14-20262027-classement-apres-j11-pau-et-toulouse-en-tete-a-37-points-toulon-fait-tomber-lubb.6752689-72348.html"
+      },
+      {
+       "nom": "Orange Sports",
+       "url": "https://sports.orange.fr/rugby/top-14/article/top-14-j11-toulon-prend-le-meilleur-sur-bordeaux-begles-exclu-CNT000002ueaxS.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Biathlon",
+     "titre": "Les Bleues ouvrent leur compteur en relais",
+     "chapo": "Les Françaises ont remporté dimanche à Hochfilzen le premier relais de la saison ; les hommes ont pris la 2e place derrière la Norvège.",
+     "corps": [
+      "Chez les messieurs, la Norvège de Johan-Olav Botn s'est imposée avec 43 secondes d'avance sur les Bleus. Éric Perrot, vainqueur de la poursuite la veille, a dû piocher trois fois au dernier tir debout.",
+      "Dans la poursuite dames, l'Italienne Lisa Vittozzi l'emporte, tandis que Justine Braisaz-Bouchet, partie 15e, signe le meilleur temps de ski et échoue au pied du podium. Lou Jeanmonnot finit 7e."
+     ],
+     "sources": [
+      {
+       "nom": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/les-biathletes-francaises-remportent-a-hochfilzen-le-premier-relais-de-la-saison-de-coupe-du-monde_8317026.html"
+      },
+      {
+       "nom": "Soccerway (AFP)",
+       "url": "https://fr.soccerway.com/actualites/sports-d-hiver-hochfilzen-relais-hommes-la-norvege-remporte-devant-la-france-le-relais-masculin-a-hochfilzen/jPa8nMro"
+      },
+      {
+       "nom": "Soccerway (AFP)",
+       "url": "https://fr.soccerway.com/actualites/l-italienne-lisa-vittozzi-remporte-la-poursuite-de-hochfilzen/0n9kQHOp"
+      }
+     ]
+    },
+    {
+     "surtitre": "F1",
+     "titre": "Verstappen signe le dernier mot à Abu Dhabi",
+     "chapo": "Le Néerlandais a doublé Oscar Piastri dans l'avant-dernier tour pour remporter le Grand Prix de clôture de la saison.",
+     "corps": [
+      "Parti 4e, Max Verstappen a renversé la course en fin d'épreuve pour décrocher la 76e victoire de sa carrière. Isack Hadjar, auteur samedi de la première pole de sa carrière, a vécu une course difficile et terminé loin du podium.",
+      "La course ne changeait rien au titre : Kimi Antonelli comptait plus de 100 points d'avance avant la finale et Mercedes était déjà sacrée chez les constructeurs."
+     ],
+     "sources": [
+      {
+       "nom": "France Racing",
+       "url": "https://franceracing.fr/f1/abu-dhabi-2026-max-verstappen-victoire-emotions-gianpiero-lambiase/"
+      },
+      {
+       "nom": "Horizon F1",
+       "url": "https://horizonf1.fr/resultats-gp-abu-dhabi-f1-2026/"
+      },
+      {
+       "nom": "Horizon F1",
+       "url": "https://horizonf1.fr/classement-pilotes-f1-2026/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Ligue des champions, mardi :",
+     "texte": "Aston Villa – PSG (21 h).",
+     "source": {
+      "nom": "Fort Maillot",
+      "url": "https://www.fortmaillot.com/blog/ligue-des-champions-2026-27-journee-6-calendrier-enjeux-au-classement-et-affiches-majeures/"
+     }
+    },
+    {
+     "titre": "Ligue des champions, mercredi :",
+     "texte": "Stuttgart – Lille et Lens – Bodø/Glimt (21 h).",
+     "source": {
+      "nom": "Fort Maillot",
+      "url": "https://www.fortmaillot.com/blog/ligue-des-champions-2026-27-journee-6-calendrier-enjeux-au-classement-et-affiches-majeures/"
+     }
+    },
+    {
+     "titre": "Ligue Europa, jeudi :",
+     "texte": "OM – Celta Vigo au Vélodrome, à huis clos.",
+     "source": {
+      "nom": "Boursorama (AFP)",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/ligue-1-l-om-assomme-nice-sur-le-fil-et-passe-deuxieme-9c90613348f03f26a93c55d3de5bc88e"
+     }
+    },
+    {
+     "titre": "Ligue 1, dimanche :",
+     "texte": "Lyon – OM, choc entre le 4e et le 2e.",
+     "source": {
+      "nom": "Boursorama (AFP)",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/ligue-1-l-om-assomme-nice-sur-le-fil-et-passe-deuxieme-9c90613348f03f26a93c55d3de5bc88e"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "Pearl Harbor, 85 ans après le « jour d'infamie »",
+     "chapo": "Le 7 décembre 1941, l'attaque surprise japonaise sur la base navale d'Hawaï faisait basculer les États-Unis dans la Seconde Guerre mondiale.",
+     "corps": [
+      "Un dimanche matin, plus de 350 avions décollés de six porte-avions japonais fondent sur la flotte américaine du Pacifique, au mouillage à Pearl Harbor. En moins de deux heures, huit cuirassés sont touchés et quelque 2 400 Américains périssent, dont près de la moitié à bord de l'USS Arizona, dont l'épave abrite toujours un mémorial.",
+      "Le lendemain, Franklin D. Roosevelt qualifie la date de jour qui restera marqué par l'« infamie » et obtient du Congrès la déclaration de guerre au Japon. Depuis 1994, chaque 7 décembre est aux États-Unis un jour national du souvenir, et les drapeaux y sont mis en berne."
+     ],
+     "sources": [
+      {
+       "nom": "National Park Service",
+       "url": "https://www.nps.gov/valr/learn/historyculture/national-pearl-harbor-remembrance-day.htm"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Lun. 7 déc.",
+   "quoi": "Annonces de Sébastien Lecornu pour les lycéens et les étudiants"
+  },
+  {
+   "quand": "Mar. 8 · 21 h",
+   "quoi": "Aston Villa – PSG (Ligue des champions)"
+  },
+  {
+   "quand": "Mer. 9 · 20 h",
+   "quoi": "Décision de la Fed sur les taux, puis conférence de Kevin Warsh"
+  },
+  {
+   "quand": "Jeu. 10 déc.",
+   "quoi": "OM – Celta Vigo à huis clos (Ligue Europa) ; révision du CAC 40 par Euronext"
+  },
+  {
+   "quand": "Ven. 11 déc.",
+   "quoi": "Inflation définitive de novembre en France"
+  },
+  {
+   "quand": "Dim. 13 déc.",
+   "quoi": "Lyon – OM (14e journée de Ligue 1)"
+  }
+ ]
+}
