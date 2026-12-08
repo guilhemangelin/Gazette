@@ -1,0 +1,374 @@
+{
+ "date": "2026-12-08",
+ "numero": 4,
+ "genere_le": "2026-12-08T06:23:32+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 346,75",
+   "variation": "-0,01 %",
+   "note": "clôture lundi, séance à plat malgré la chute des semi-conducteurs"
+  },
+  {
+   "label": "Tesla",
+   "valeur": "365 $",
+   "variation": "-11 %",
+   "note": "après l'abandon de la fusion avec SpaceX"
+  },
+  {
+   "label": "Plan Lecornu",
+   "valeur": "500 M€",
+   "variation": "",
+   "note": "coût estimé pour 2027 des mesures lycéens-étudiants"
+  },
+  {
+   "label": "PSG",
+   "valeur": "13 pts",
+   "variation": "",
+   "note": "2e de la phase de ligue avant Aston Villa"
+  }
+ ],
+ "une": {
+  "rubrique": "Économie",
+  "titre": "Tesla et SpaceX : Musk ne parvient pas à se marier avec lui-même",
+  "chapo": "Les comités spéciaux des deux géants d'Elon Musk ont échoué à s'entendre sur la valorisation. La fusion à quelque 3 400 milliards de dollars, évoquée depuis octobre, est enterrée. Wall Street sanctionne Tesla.",
+  "corps": [
+   "C'est par un simple dépôt auprès du gendarme boursier américain, lundi, que Tesla a officialisé la fin des discussions avec SpaceX. Les comités indépendants mis en place par les deux conseils d'administration n'ont pas trouvé de terrain d'entente sur les termes de l'opération, et d'abord sur la parité entre les deux sociétés. SpaceX était valorisée autour de 1 700 à 1 800 milliards de dollars, Tesla un peu au-dessus de 1 600 milliards : l'ensemble aurait pesé entre 3 400 et 3 600 milliards.",
+   "L'idée avait été poussée par Elon Musk lui-même en octobre, lors de la présentation des résultats trimestriels de SpaceX, quelques mois après une introduction en Bourse record (85,7 milliards de dollars levés en juin) et l'absorption de xAI, payée en actions. La présidente de Tesla, Robyn Denholm, avait prévenu les actionnaires jeudi dernier à Austin que rien n'était acquis.",
+   "Le marché a tranché sans ménagement : Tesla a perdu environ 11 % à Wall Street, à 365 dollars, et cède désormais 18 % depuis le début de l'année, tandis que SpaceX gagnait de 1 à 3 %. Les investisseurs de Tesla misaient sur l'adossement à l'empire spatial pour soutenir une valorisation de plus en plus difficile à justifier par les seules voitures.",
+   "Angle intégration : l'échec illustre la limite des fusions entre sociétés sœurs contrôlées par un même actionnaire. Quand le dirigeant siège des deux côtés, ce sont les comités d'administrateurs indépendants qui portent la négociation — et la question de la parité d'échange, impossible à arbitrer à l'amiable, suffit à tout faire dérailler."
+  ],
+  "sources": [
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/07/spacex-et-tesla-abandonnent-leur-projet-de-fusion-a-3-400-milliards-de-dollars"
+   },
+   {
+    "nom": "Moneyvox",
+    "url": "https://www.moneyvox.fr/bourse/actualites/111598/cac-40-a-equilibre-nvidia-le-journal-de-la-bourse-du-lundi-7-decembre-2026"
+   },
+   {
+    "nom": "Boursorama",
+    "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-finit-a-plat-la-fed-et-nvidia-donnent-le-la-eae1a4dbc7bcc04b48725e3f553556a1"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Éducation",
+     "titre": "Lecornu sort le carnet de chèques pour calmer lycéens et étudiants",
+     "chapo": "100 000 boursiers de plus, 60 000 places dans le supérieur d'ici 2029 et la fin annoncée de Parcoursup : le Premier ministre a dévoilé lundi un plan chiffré à 500 millions d'euros pour 2027.",
+     "corps": [
+      "Face à la mobilisation qui secoue lycées et universités, Sébastien Lecornu a déroulé un catalogue copieux. Les plafonds de ressources des bourses seront relevés pour ouvrir l'aide à 100 000 étudiants supplémentaires, issus selon lui d'une partie de la classe moyenne (coût : 150 millions d'euros). Le supérieur doit gagner 60 000 places d'ici 2029, avec environ un millier de postes à la clé.",
+      "Côté lycée, un projet de loi remplacera Parcoursup à partir de la rentrée 2028, avec un débat parlementaire attendu dès janvier. Le poids du contrôle continu en première sera allégé, le nombre de combinaisons de spécialités ramené de 420 à 20, et les classes de seconde plafonnées à 28 élèves en commençant par les établissements les plus défavorisés. 200 millions d'euros iront à la rénovation du bâti scolaire.",
+      "L'exécutif espère ainsi couper l'herbe sous le pied des oppositions, qui l'accusaient de jouer le pourrissement du mouvement. Reste à savoir si les organisations lycéennes et étudiantes jugeront l'effort suffisant."
+     ],
+     "sources": [
+      {
+       "nom": "Public Sénat",
+       "url": "https://www.publicsenat.fr/actualites/education/refonte-de-parcoursup-60-000-places-supplementaires-dans-le-superieur-100-000-nouveaux-boursiers-les-reponses-de-sebastien-lecornu-au-mouvement-lyceen"
+      }
+     ]
+    },
+    {
+     "surtitre": "Israël",
+     "titre": "Eisenkot joue la carte du gouvernement minoritaire",
+     "chapo": "Sans majorité à la Knesset, l'ancien chef d'état-major affirme pouvoir former un gouvernement pour tourner la page Netanyahu.",
+     "corps": [
+      "Six semaines après les législatives du 27 octobre, Gadi Eisenkot assure qu'il est en mesure de bâtir un exécutif minoritaire pour remplacer Benyamin Netanyahou. Son bloc ne compte que 48 sièges sur 120, contre 53 pour la coalition sortante : il lui faut donc le soutien, au moins extérieur, des partis arabes.",
+      "Le pari est risqué : Avigdor Liberman a promis de voter contre un gouvernement adossé aux formations arabes, et quelque 2 000 manifestants se sont rassemblés devant la Knesset pour s'y opposer. Netanyahou, lui, plaide pour un gouvernement d'union nationale en brandissant la menace iranienne."
+     ],
+     "sources": [
+      {
+       "nom": "Euronews",
+       "url": "https://fr.euronews.com/video/2026/12/07/linfo-du-jour-7-decembre-2026-soir"
+      },
+      {
+       "nom": "Le360 (AFP)",
+       "url": "https://fr.le360.ma/monde/israel-eisenkot-se-dit-en-passe-de-presenter-un-gouvernement-apres-avoir-rallie-son-bloc_VB2URVYGQJAZLDVILPVIN2F3X4"
+      },
+      {
+       "nom": "The Times of Israel",
+       "url": "https://fr.timesofisrael.com/eisenkot-je-formerai-un-gouvernement-durgence-en-labsence-dune-large-coalition/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Justice",
+     "titre": "Vincent Bolloré enfin à la barre pour l'affaire togolaise",
+     "chapo": "Treize ans après l'ouverture de l'information judiciaire, le milliardaire est jugé à Paris pour corruption d'agent public étranger.",
+     "corps": [
+      "Le procès s'est ouvert lundi devant le tribunal correctionnel de Paris, et l'arrivée de Vincent Bolloré a été marquée par une gifle reçue à l'entrée du tribunal. Il comparaît avec Gilles Alix, alors directeur général du groupe. L'accusation leur reproche d'avoir facturé à prix d'ami des prestations de communication lors de la présidentielle togolaise de 2010, en échange d'avantages sur la concession du port de Lomé.",
+      "Le groupe Bolloré avait réglé son cas en 2021 par une convention judiciaire d'intérêt public à 12 millions d'euros, mais le tribunal avait refusé le « plaider-coupable » proposé aux dirigeants, ouvrant la voie à ce procès classique. Ils encourent jusqu'à dix ans de prison."
+     ],
+     "sources": [
+      {
+       "nom": "Le Club des juristes",
+       "url": "https://www.leclubdesjuristes.com/justice/affaire-bollore-au-togo-le-proces-pour-corruption-dagent-public-etranger-arrive-a-bon-port-18572/"
+      },
+      {
+       "nom": "Euronews",
+       "url": "https://fr.euronews.com/video/2026/12/07/linfo-du-jour-7-decembre-2026-soir"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Élysée.",
+     "texte": "Emmanuel Macron réunit ce mardi matin un Conseil de politique nucléaire, au lendemain de l'inauguration des nouveaux vitraux contemporains de Notre-Dame.",
+     "source": {
+      "nom": "Élysée",
+      "url": "https://www.elysee.fr/agenda"
+     }
+    },
+    {
+     "titre": "Opioïdes.",
+     "texte": "La Commission européenne propose d'interdire deux opioïdes de synthèse liés à plus de 30 décès.",
+     "source": {
+      "nom": "Euronews",
+      "url": "https://fr.euronews.com/video/2026/12/07/linfo-du-jour-7-decembre-2026-soir"
+     }
+    },
+    {
+     "titre": "Scala.",
+     "texte": "La Scala de Milan a ouvert sa saison avec l'Otello de Verdi, sous la baguette de Myung-whun Chung.",
+     "source": {
+      "nom": "Euronews",
+      "url": "https://fr.euronews.com/video/2026/12/07/linfo-du-jour-7-decembre-2026-soir"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "Luxe · M&A",
+     "titre": "Lalique s'apprête à revenir sous pavillon français",
+     "chapo": "Le suisse Lalique Group négocie en exclusivité la cession de 100 % de Lalique SA à C4 Industries, le groupe de Pascal Cagni.",
+     "corps": [
+      "Silvio Denz, actionnaire majoritaire depuis 2008 et désormais septuagénaire, organise lui-même sa succession. C4 a remis une offre ferme et s'est engagé, via une promesse d'achat, à reprendre l'intégralité du capital si le vendeur le souhaite. Le prix n'est pas divulgué ; la finalisation est envisagée début 2027, après consultation des salariés.",
+      "Le périmètre comprend la cristallerie de Wingen-sur-Moder, où l'on travaille le cristal depuis 1922, les équipes parisiennes, le réseau de boutiques et le Château Hochberg. Restent chez Lalique Group les parfums et la plupart des actifs hôteliers, dont la Villa René Lalique.",
+      "Angle intégration : Lalique rejoindrait C4 Manufactures aux côtés de Gien, Lelièvre et Duvivier. Un carve-out classique, avec des accords de transition à prévoir sur la marque, partagée avec les parfums restés chez le vendeur."
+     ],
+     "sources": [
+      {
+       "nom": "Journal du Luxe",
+       "url": "https://www.journalduluxe.fr/fr/business/lalique-vers-retour-sous-pavillon-francais-avec-c4-industries"
+      },
+      {
+       "nom": "FashionUnited (AFP)",
+       "url": "https://fashionunited.fr/actualite/business/lalique-group-entame-des-negociations-exclusives-avec-c4-industries-en-vue-de-la-cession-envisagee-de-lalique-sa/2026112743704"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech · ERP",
+     "titre": "SAP veut faire payer l'IA à l'usage",
+     "chapo": "Le directeur financier Dominik Asam a détaillé à la conférence tech d'UBS comment l'éditeur allemand compte monétiser ses agents.",
+     "corps": [
+      "Le cloud de SAP progresse d'environ 26 % par trimestre et le groupe vise 400 agents standard d'ici la fin de l'année, avec Joule Work et Joule Studio désormais disponibles. Neuf sur dix des cinquante plus gros projets RISE intègrent déjà des briques d'IA et de Business Data Cloud.",
+      "Le vrai virage est commercial : la part de revenus facturés à la consommation devrait passer d'environ 10 % à 30 % d'ici la fin de la décennie. En parallèle, les quelque 10 milliards d'euros annuels de maintenance, surtout sur ECC et R/3, doivent fondre d'ici 2030, et la maintenance étendue augmentera d'environ 10 % au 1er janvier 2028. Un signal clair pour les clients qui repoussent encore leur migration S/4HANA."
+     ],
+     "sources": [
+      {
+       "nom": "Investing.com",
+       "url": "https://fr.investing.com/news/transcripts/sap-a-la-conference-tech-ubs--lia-en-avant-prudence-de-mise-93CH-3718573"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Nvidia fait trembler les puces, le CAC 40 fait du surplace",
+     "chapo": "Le géant des GPU a reporté son rapport trimestriel en signalant des faiblesses de contrôle interne. Paris termine à l'équilibre.",
+     "corps": [
+      "Nvidia n'a pas déposé à temps son 10-Q et a reconnu des « faiblesses importantes » dans ses contrôles, sur fond d'enquête interne visant notamment des relations de Jensen Huang. Le groupe assure que ses comptes publiés ne sont pas faux, mais le titre a chuté d'environ 7 % en séance et le recul a contaminé STMicroelectronics (-4,9 %), lanterne rouge du CAC 40.",
+      "L'indice parisien finit à 8 346,75 points (-0,01 %), soutenu par Société Générale (+2,9 %) après un rachat d'actions de 1,25 milliard d'euros, Bouygues (+1,7 %) et Orange (+1,5 %). Hermès (-2,5 %) a pâti d'une dégradation de Deutsche Bank. Tous les regards se tournent vers la Fed mercredi, où une hausse de 0,25 point est attendue."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama",
+       "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-finit-a-plat-la-fed-et-nvidia-donnent-le-la-eae1a4dbc7bcc04b48725e3f553556a1"
+      },
+      {
+       "nom": "Moneyvox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111598/cac-40-a-equilibre-nvidia-le-journal-de-la-bourse-du-lundi-7-decembre-2026"
+      },
+      {
+       "nom": "Unite.AI",
+       "url": "https://www.unite.ai/fr/nvidia-delays-10-q-over-financial-reporting-control-weaknesses/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Verizon – Fidium",
+     "texte": "L'opérateur américain rachète le spécialiste de la fibre Fidium pour 6,5 Md$ et s'offre en parallèle des fréquences pour 1,5 Md$.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-5dc5f41d301c35ea6e76b16a66be4a3b"
+     }
+    },
+    {
+     "titre": "New York Times – Letterboxd",
+     "texte": "Le quotidien new-yorkais met la main sur le réseau social des cinéphiles pour 330 M$ en numéraire.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-5dc5f41d301c35ea6e76b16a66be4a3b"
+     }
+    },
+    {
+     "titre": "Brighthouse – Aquarian",
+     "texte": "L'assureur-vie américain renonce à son retrait de la cote, un accord valorisé 4,1 Md$.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-507c89f92b0cdd653863b8a49dcb53da"
+     }
+    },
+    {
+     "titre": "Sonatel – Comium Gambia",
+     "texte": "La filiale sénégalaise d'Orange prend 35 % de l'opérateur gambien et vise à terme le contrôle total.",
+     "source": {
+      "nom": "Socialnetlink",
+      "url": "https://www.socialnetlink.org/2026/12/07/sonatel-comium-gambie-35-pourcent/"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "Ligue des champions",
+     "titre": "Le PSG à Villa Park pour viser le top 8",
+     "chapo": "Deuxième de la phase de ligue avec 13 points, Paris peut faire un grand pas vers les huitièmes directs ce mardi soir (21 h, Canal+) chez Aston Villa.",
+     "corps": [
+      "Les deux dernières éditions ont montré qu'il fallait 16 points pour finir dans le top 8 : une victoire en Angleterre mettrait donc le PSG au seuil, à deux journées de la fin. Mais Luis Enrique devra faire sans Désiré Doué ni Khvicha Kvaratskhelia, touchés au genou ; Fabian Ruiz reste incertain selon les sources. En face, l'équipe d'Unai Emery, 11e avec 9 points, a besoin de points pour assurer sa place en barrages.",
+      "Mercredi, à 21 h, ce sera le tour des Nordistes en danger : Lens (34e, 3 points) reçoit Bodø/Glimt et Lille (29e, 4 points) se déplace à Stuttgart. Pour viser les barrages, les deux clubs doivent quasiment tout gagner."
+     ],
+     "sources": [
+      {
+       "nom": "Befoot",
+       "url": "https://www.befoot.net/ligue-des-champions-psg-lens-lille-classement-seuils/"
+      },
+      {
+       "nom": "Paris Fans",
+       "url": "https://www.parisfans.fr/coupes/ldc/aston-villa-psg-le-groupe-parisien-avec-4-absents-923308.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "OM",
+     "titre": "Un Vélodrome vide jeudi, une DNCG qui guette",
+     "chapo": "Après le derby gagné, l'OM prépare la réception du Celta Vigo à huis clos, sanction provisoire de l'UEFA après les incidents face au Levski Sofia.",
+     "corps": [
+      "Bruno Genesio dit ne pas être surpris par la sanction et l'accepte, tout en prévenant qu'un stade muet rappellera « de mauvais souvenirs avec le Covid ». Il demande à ses joueurs de puiser leur motivation dans l'enjeu de la qualification en Ligue Europa.",
+      "Le coût est loin d'être symbolique : selon La Marseillaise, le huis clos pourrait priver le club d'au moins 2 millions d'euros de billetterie et d'hospitalités. Un manque à gagner mal venu avant le passage devant la DNCG prévu mi-décembre, alors que l'OM a déjà réduit sa masse salariale de plus de 30 %. Dimanche, cap sur Lyon pour la 14e journée."
+     ],
+     "sources": [
+      {
+       "nom": "Football Club de Marseille",
+       "url": "https://www.footballclubdemarseille.fr/om-actualites/om-huis-clos-celta-vigo-pire-moment-avant-dncg.html"
+      },
+      {
+       "nom": "Foot Sur 7",
+       "url": "https://www.foot-sur7.fr/799068-om-celta-genesio-prepare-ses-joueurs-a-une-soiree-tres-particuliere"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Ligue des champions, mardi :",
+     "texte": "Aston Villa – PSG à 21 h (Canal+).",
+     "source": {
+      "nom": "Paris Fans",
+      "url": "https://www.parisfans.fr/coupes/ldc/aston-villa-psg-le-groupe-parisien-avec-4-absents-923308.html"
+     }
+    },
+    {
+     "titre": "Ligue des champions, mercredi :",
+     "texte": "Lens – Bodø/Glimt et Stuttgart – Lille, tous deux à 21 h (Canal+).",
+     "source": {
+      "nom": "Actu Alt Plus",
+      "url": "https://www.actu-alt-plus.com/le-cri-joyeux/lens-bodo-glimt-stuttgart-lille-heure-chaine-9-decembre-2026/44596/"
+     }
+    },
+    {
+     "titre": "Ligue Europa, jeudi :",
+     "texte": "OM – Celta Vigo à huis clos au Vélodrome.",
+     "source": {
+      "nom": "Foot Sur 7",
+      "url": "https://www.foot-sur7.fr/799068-om-celta-genesio-prepare-ses-joueurs-a-une-soiree-tres-particuliere"
+     }
+    },
+    {
+     "titre": "Ligue 1, dimanche :",
+     "texte": "Lyon – OM, 14e journée.",
+     "source": {
+      "nom": "Football Club de Marseille",
+      "url": "https://www.footballclubdemarseille.fr/om-actualites/om-huis-clos-celta-vigo-pire-moment-avant-dncg.html"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "8 décembre 1991 : l'URSS rayée de la carte à Viskouli",
+     "chapo": "Il y a 35 ans, trois dirigeants slaves réunis en Biélorussie constataient la disparition de l'Union soviétique.",
+     "corps": [
+      "Ce jour-là, dans le village biélorusse de Viskouli, Boris Eltsine (Russie), Leonid Kravtchouk (Ukraine) et Stanislav Chouchkevitch (Biélorussie) signent un accord dont le préambule acte que l'URSS, en tant que sujet de droit international et réalité géopolitique, n'existe plus. À sa place naît la Communauté des États indépendants (CEI), dont le siège des organes de coordination est fixé à Minsk.",
+      "Mikhaïl Gorbatchev, mis devant le fait accompli, finit par capituler. Le 21 décembre à Alma-Ata, huit autres républiques rejoignent la CEI, et l'année 1991 s'achève avec la mort de l'Union et la démission de son président. Un rappel utile alors que l'Ukraine, signataire de ce texte, vit sa cinquième année de guerre contre la Russie."
+     ],
+     "sources": [
+      {
+       "nom": "Larousse – Journal de l'année",
+       "url": "https://www.larousse.fr/archives/journaux_annee/1992/57/urss_l_annee_de_la_decomposition"
+      },
+      {
+       "nom": "Bibliothèque présidentielle Eltsine",
+       "url": "https://www.prlib.ru/en/node/619792"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Mar. 8 · 21 h",
+   "quoi": "Aston Villa – PSG (Ligue des champions, Canal+)"
+  },
+  {
+   "quand": "Mer. 9 · 20 h",
+   "quoi": "Décision de la Fed ; vote du Sénat sur le budget 2027 ; Lens et Lille en C1 à 21 h"
+  },
+  {
+   "quand": "Jeu. 10 déc.",
+   "quoi": "OM – Celta Vigo à huis clos (Ligue Europa) ; inflation américaine ; nouvelle composition du CAC 40"
+  },
+  {
+   "quand": "Ven. 11 déc.",
+   "quoi": "Inflation définitive de novembre en France"
+  },
+  {
+   "quand": "Dim. 13 déc.",
+   "quoi": "Lyon – OM (14e journée de Ligue 1)"
+  },
+  {
+   "quand": "Mi-décembre",
+   "quoi": "Passage de l'OM devant la DNCG"
+  }
+ ]
+}
