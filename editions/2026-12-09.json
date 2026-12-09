@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-09",
+ "numero": 5,
+ "genere_le": "2026-12-09T06:19:24+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 310,46",
+   "variation": "-0,43 %",
+   "note": "clôture mardi, troisième baisse d'affilée avant la Fed"
+  },
+  {
+   "label": "Stellantis",
+   "valeur": "2,96 €",
+   "variation": "-5,99 %",
+   "note": "plus bas historique depuis la naissance du groupe en 2021"
+  },
+  {
+   "label": "Déficit de la Sécu",
+   "valeur": "14 Md€",
+   "variation": "",
+   "note": "visé pour 2027 dans le texte passé au 49.3, contre 21,8 Md€ en 2026"
+  },
+  {
+   "label": "Réacteurs EPR2",
+   "valeur": "14",
+   "variation": "",
+   "note": "six déjà programmés + huit annoncés mardi par Emmanuel Macron"
+  }
+ ],
+ "une": {
+  "rubrique": "Actualités",
+  "titre": "Budget de la Sécu : Lecornu dégaine le premier 49.3, la censure en embuscade",
+  "chapo": "Le Premier ministre a engagé mardi la responsabilité de son gouvernement sur le budget de la Sécurité sociale. Deux motions de censure suivent, et ce n'est que le début d'une série qui doit s'achever avant Noël. Le Sénat, lui, vote ce mercredi sur le budget de l'État.",
+  "corps": [
+   "Il aura fallu attendre la nouvelle lecture à l'Assemblée pour que Sébastien Lecornu sorte l'arme constitutionnelle. Mardi, le chef du gouvernement a engagé sa responsabilité sur la première partie du projet de loi de financement de la Sécurité sociale pour 2027. Le texte comptant trois parties, deux autres 49.3 sont déjà attendus, chacun ouvrant la porte à une censure. Les socialistes ont annoncé leur propre motion ; LFI, les Écologistes et les communistes en déposent une autre. Elles devraient être débattues vendredi.",
+   "Sur le fond, l'exécutif revendique un déficit de la Sécurité sociale ramené à 14 milliards d'euros, contre 21,8 milliards cette année, ce qu'il présente comme la plus forte baisse depuis 1996. Mais l'objectif de dépenses d'assurance maladie a été relevé à +2,2 % (contre +2 % dans la copie initiale) et la mesure la plus explosive, le gel de l'indexation de deux tiers des pensions, a été abandonnée. L'objectif de déficit public reste fixé à 5 % du PIB.",
+   "Reste l'inconnue du Rassemblement national. Marine Le Pen, qui disait lundi préférer un mauvais budget à pas de budget du tout, n'a pas tranché sur la censure mais promet un amendement pour rétablir entièrement l'abattement fiscal des retraités, que le gouvernement voulait plafonner à 1 000 euros. Elle parle de « racket fiscal ».",
+   "Le calendrier est serré. Le Sénat se prononce ce mercredi après-midi sur l'ensemble du budget de l'État, et l'échec d'une commission mixte paritaire est attendu dans la foulée. Le texte reviendra à l'Assemblée dès vendredi, avec un nouveau 49.3 probable. La date butoir constitutionnelle tombe le 17 décembre à minuit : au-delà, le gouvernement pourrait passer par ordonnances, et une loi spéciale reste la roue de secours pour lever l'impôt au 1er janvier."
+  ],
+  "sources": [
+   {
+    "nom": "Boursorama (AFP)",
+    "url": "https://www.boursorama.com/actualite-economique/actualites/budget-de-la-secu-lecornu-engage-la-responsabilite-du-gouvernement-premier-49-3-d-une-longue-serie-93a85518dd577095e72a3e66c3208450"
+   },
+   {
+    "nom": "NosParlementaires",
+    "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Nucléaire",
+     "titre": "Huit EPR2 de plus : Macron dévoile la deuxième vague",
+     "chapo": "Le Blayais, Chinon, Creys-Mépieu et Nogent-sur-Seine accueilleront chacun deux réacteurs. Bruxelles donne un premier feu vert au financement des six premiers.",
+     "corps": [
+      "À l'issue d'un Conseil de politique nucléaire mardi à l'Élysée, Emmanuel Macron a confirmé la construction de huit EPR2 supplémentaires, qui s'ajoutent aux six déjà prévus à Penly, Gravelines et au Bugey : quatorze réacteurs au total. Les nouveaux, implantés par paires sur des sites existants, entreraient en service à partir de 2050. EDF devra en outre étudier d'ici 2030 six autres unités à Belleville, Tricastin et Golfech. Le président a parlé d'un « choix de la souveraineté ».",
+      "Côté financement, la Commission européenne a adressé une lettre de confort sur le montage des six premiers réacteurs, chiffrés à 72,8 milliards d'euros (valeur 2020), avec un prêt de l'État pouvant couvrir 60 % du coût. La décision formelle de Bruxelles n'est attendue qu'en 2027, et le conseil d'administration d'EDF doit se prononcer jeudi sur sa décision finale d'investissement. À gauche, Jean-Luc Mélenchon a dénoncé un choix « irresponsable »."
+     ],
+     "sources": [
+      {
+       "nom": "Public Sénat",
+       "url": "https://www.publicsenat.fr/actualites/politique/cest-le-choix-de-la-souverainete-emmanuel-macron-annonce-huit-epr2-supplementaires-bruxelles-donne-son-feu-vert-le-financement-des-six-premiers"
+      },
+      {
+       "nom": "Boursorama (Reuters)",
+       "url": "https://www.boursorama.com/bourse/actualites/france-macron-devoile-les-sites-retenus-pour-construire-huit-nouveaux-reacteurs-nucleaires-cb31540e4ecb5e0842d385620885d12c"
+      }
+     ]
+    },
+    {
+     "surtitre": "Allemagne",
+     "titre": "L'AfD décroche son premier Land",
+     "chapo": "Ulrich Siegmund, 36 ans, a été élu mardi ministre-président de Saxe-Anhalt au second tour. Une première pour l'extrême droite en Allemagne depuis 1945.",
+     "corps": [
+      "Il lui manquait une voix au premier tour (41 sur 42 requises). Au second, Ulrich Siegmund a recueilli 44 suffrages, contre 25 à la candidate CDU Tamara Zieschang, soutenue par le SPD et les Verts, et 9 à Eva von Angern (Die Linke). L'AfD ne disposant que de 39 sièges sur 83, au moins cinq élus d'autres bancs ont voté pour lui à bulletin secret, sans que l'on sache lesquels.",
+      "Le coup est rude pour Friedrich Merz, déjà affaibli par les revers de son camp dans le Mecklembourg et à Berlin. Le chancelier exclut de démissionner, ce que l'AfD réclame désormais à cor et à cri."
+     ],
+     "sources": [
+      {
+       "nom": "Toute l'Europe",
+       "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/allemagne-le-candidat-du-parti-d-extreme-droite-afd-elu-ministre-president-du-land-de-saxe-anhalt-moment-historique/"
+      },
+      {
+       "nom": "Euronews",
+       "url": "https://fr.euronews.com/video/2026/12/08/linfo-du-jour-8-decembre-2026-matin"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ukraine",
+     "titre": "Kiev entre frappes russes et menaces de Washington",
+     "chapo": "Une frappe russe a fait au moins trois morts dans le centre du pays, tandis que Donald Trump agite la menace d'un désengagement si le Congrès ne règle pas son budget.",
+     "corps": [
+      "Au moins trois personnes ont été tuées et treize blessées dans une frappe russe sur le centre de l'Ukraine. Sur le front diplomatique, des militaires américains, ukrainiens et européens doivent se retrouver à Bruxelles dans les prochains jours.",
+      "À Washington, Donald Trump menace de réduire encore l'aide à Kiev, voire la présence militaire américaine en Europe, si le Congrès n'évite pas un blocage budgétaire avant le 11 décembre. Une pression de plus sur des Européens déjà en première ligne."
+     ],
+     "sources": [
+      {
+       "nom": "Euronews",
+       "url": "https://fr.euronews.com/video/2026/12/08/linfo-du-jour-8-decembre-2026-matin"
+      },
+      {
+       "nom": "Yahoo Actualités (20 Minutes)",
+       "url": "https://fr.news.yahoo.com/sport/direct-guerre-ukraine-zelensky-juge-034425258.html"
+      },
+      {
+       "nom": "Moneyvox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111620/cac-40-a-8-310-points-fed-dot-plot-le-journal-de-la-bourse-du-mardi-8-decembre-2026"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Neige et verglas.",
+     "texte": "Une trentaine de départements, du Grand Est à Auvergne-Rhône-Alpes, sont exposés ce mercredi matin à la neige en plaine et aux pluies verglaçantes, avant un redoux par le sud-ouest l'après-midi.",
+     "source": {
+      "nom": "Planet",
+      "url": "https://www.planet.fr/neige-et-verglas-la-liste-des-30-departements-concernes-ce-mercredi-9-decembre-2026.3000754.817025.html"
+     }
+    },
+    {
+     "titre": "Embargo.",
+     "texte": "La Russie aurait exporté pour 500 millions d'euros de carburant vers l'UE malgré les sanctions.",
+     "source": {
+      "nom": "Euronews",
+      "url": "https://fr.euronews.com/video/2026/12/08/linfo-du-jour-8-decembre-2026-matin"
+     }
+    },
+    {
+     "titre": "Serbie.",
+     "texte": "Le PPE a exclu de ses rangs le SNS, le parti du président serbe Aleksandar Vučić.",
+     "source": {
+      "nom": "Euronews",
+      "url": "https://fr.euronews.com/video/2026/12/08/linfo-du-jour-8-decembre-2026-matin"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "Fusions-acquisitions",
+     "titre": "Manchester United dans le viseur d'un consortium saoudien",
+     "chapo": "Des investisseurs saoudiens étudient une offre sur les Red Devils, valorisés entre 8 et 10 milliards de dollars selon la presse. L'action a bondi d'environ 12 % mardi.",
+     "corps": [
+      "Selon plusieurs médias, un consortium basé en Arabie saoudite, mêlant particuliers et fonds, examine un rachat de Manchester United, sur une base de 6,2 à 7,7 milliards de livres. Aucune offre n'a été déposée et on ignore s'il viserait le contrôle total, ce qui reviendrait à évincer les Glazer et l'INEOS de Jim Ratcliffe, ou une simple participation.",
+      "Le timing interroge : le club traîne une dette supérieure à 1,1 milliard de livres, flirte avec la zone de relégation et vient de perdre son directeur du football, Jason Wilcox. Angle finance : avec une gouvernance déjà partagée entre deux actionnaires, l'arrivée d'un troisième bloc imposerait un pacte d'actionnaires très serré pour ne pas ajouter de la paralysie à la crise sportive."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama (Reuters)",
+       "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-c0a250097d5f9057676e50b2f6e27883"
+      },
+      {
+       "nom": "Goal",
+       "url": "https://goal.com/fr/news/un-consortium-saoudien-etudie-le-rachat-de-manchester-united-david-beckham-pressenti-pour-un-retour-retentissant/blt07e44b2726ceb88a"
+      }
+     ]
+    },
+    {
+     "surtitre": "Services numériques",
+     "titre": "Sopra Steria perd son patron un an après l'avoir nommé",
+     "chapo": "Le directeur général Rajesh Krishnamurthy quitte l'ESN avec effet immédiat. Le titre a d'abord plongé de 6 % avant de limiter la casse.",
+     "corps": [
+      "Remaniement surprise mardi chez le spécialiste français des services informatiques : Rajesh Krishnamurthy, nommé il y a un an, part sur-le-champ. Éric Pasquier assure l'intérim et Hervé Forestier est pressenti pour lui succéder, avec une nomination prévue d'ici mai 2027. Le groupe maintient ses objectifs 2026.",
+      "L'action a fini en repli de près de 2 %, à 199,40 euros. Pour les clients engagés dans des programmes de transformation ERP ou de migration cloud, la question est la continuité : une ESN en transition managériale a tout intérêt à verrouiller ses équipes projets et ses grands comptes pendant l'intérim."
+     ],
+     "sources": [
+      {
+       "nom": "Moneyvox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111620/cac-40-a-8-310-points-fed-dot-plot-le-journal-de-la-bourse-du-mardi-8-decembre-2026"
+      },
+      {
+       "nom": "Boursorama",
+       "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-poursuit-sa-glissade-a-la-veille-de-la-fed-66d1ec0253d91695753354c50fc248ba"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Le CAC 40 recule, Stellantis touche le fond avant la Fed",
+     "chapo": "La Bourse de Paris a cédé 0,43 % mardi, à 8 310 points. Tous les regards sont tournés vers la Fed, qui devrait relever ses taux ce soir.",
+     "corps": [
+      "Troisième séance de baisse d'affilée pour le CAC 40, plombé par Stellantis (-6 %) : le constructeur passe sous les 3 euros, un plus bas historique, après le passage à « négative » de la perspective de sa note par Moody's. Capgemini (+2,6 %) et Dassault Aviation (+2,7 %, relevé à l'achat par JPMorgan) ont limité les dégâts, de même que M6 (+4,4 %).",
+      "La Réserve fédérale rend sa décision ce mercredi à 20 h : une hausse d'un quart de point est jouée à 95 % par les marchés. Les investisseurs guetteront surtout le « dot plot » et le ton de Kevin Warsh en conférence de presse."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama",
+       "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-poursuit-sa-glissade-a-la-veille-de-la-fed-66d1ec0253d91695753354c50fc248ba"
+      },
+      {
+       "nom": "Moneyvox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111620/cac-40-a-8-310-points-fed-dot-plot-le-journal-de-la-bourse-du-mardi-8-decembre-2026"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Gold Fields – Northern Star",
+     "texte": "L'australien rejette l'offre relevée du sud-africain, 39,3 Md A$ (25,9 Md$), qu'il juge très en deçà de sa valeur.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-c0a250097d5f9057676e50b2f6e27883"
+     }
+    },
+    {
+     "titre": "GFL – Secure Waste",
+     "texte": "Le rachat à 6,4 Md C$ reste sous enquête du Bureau de la concurrence canadien après une ordonnance judiciaire.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-ced36dcf0fcde6c8898568c89b15be6e"
+     }
+    },
+    {
+     "titre": "UPL – Upswing",
+     "texte": "Le groupe indien rachète les parts d'Upswing dans ses activités de protection des cultures pour environ 656 M$, et renonce à sa restructuration.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-ced36dcf0fcde6c8898568c89b15be6e"
+     }
+    },
+    {
+     "titre": "Richemont – De Beers",
+     "texte": "Le groupe de luxe réexamine sa place dans le consortium favori pour reprendre la majorité du diamantaire.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-c0a250097d5f9057676e50b2f6e27883"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "Ligue des champions",
+     "titre": "Pacho sauve Paris au bout du suspense",
+     "chapo": "Dominé à Villa Park, le PSG a arraché le nul (1-1) grâce à une tête de William Pacho à la 88e minute. Il reste invaincu en C1 en 2026 et pointe provisoirement au 3e rang.",
+     "corps": [
+      "Les Parisiens ont longtemps subi. Leon Goretzka a ouvert le score pour Aston Villa à la 35e sur un contre, et sans plusieurs parades de Safonov face à McGinn, Jackson ou Manzambi, l'addition aurait pu s'alourdir. Entré à la pause, Ferran Torres a cru égaliser, mais son but a été annulé pour un hors-jeu d'Achraf Hakimi.",
+      "C'est finalement Pacho, sur un centre de Vitinha, qui a trouvé la faille à deux minutes du terme. Un point précieux qui maintient le PSG dans le top 8 avant les deux dernières journées de janvier, même si le contenu inquiète."
+     ],
+     "sources": [
+      {
+       "nom": "Maxifoot",
+       "url": "https://www.maxifoot.fr/football/article-66803.htm"
+      },
+      {
+       "nom": "Foot Sur 7",
+       "url": "https://www.foot-sur7.fr/799833-ldc-tenu-en-echec-par-aston-villa-le-psg-ny-arrive-plus"
+      }
+     ]
+    },
+    {
+     "surtitre": "OM",
+     "titre": "Contre le Celta, l'OM joue sa survie européenne dans le silence",
+     "chapo": "24e de la Ligue Europa avec 6 points, l'OM reçoit jeudi (18 h 45) un Celta Vigo à la dérive, dans un Vélodrome à huis clos.",
+     "corps": [
+      "Les Marseillais occupent la dernière place qualificative pour les barrages. Une victoire les porterait à 9 points avant les déplacements au Celtic (21 janvier) puis la réception d'Anderlecht (28 janvier). En face, le Celta, 32e avec 3 points, reste sur cinq défaites de rang, dont une élimination en Coupe du Roi contre un club de quatrième division, et devrait être privé de son capitaine Iago Aspas, touché à la cuisse.",
+      "Côté mercato, Bruno Genesio veut garder son effectif cet hiver malgré les spéculations autour de Gouiri, Paixão ou Højbjerg, l'OM devant tenir ses engagements devant la DNCG. Le nom de Ludovic Ajorque, en fin de contrat à Brest en 2027, circule pour l'attaque."
+     ],
+     "sources": [
+      {
+       "nom": "Le Méridional",
+       "url": "https://lemeridional.com/a-la-une/ligue-europa-j6-om-celta-vigo/"
+      },
+      {
+       "nom": "Football Club de Marseille",
+       "url": "https://www.footballclubdemarseille.fr/om-actualites/om-ce-qu-il-faut-savoir-sur-le-celta-vigo-10-decembre-2026.html"
+      },
+      {
+       "nom": "Football Club de Marseille",
+       "url": "https://www.footballclubdemarseille.fr/om-actualites/ajorque-genesio-celta-vigo-les-3-infos-om-de-ce-soir.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ligue des champions",
+     "titre": "Lens et Lille sous pression ce soir",
+     "chapo": "Les Sang et Or reçoivent Bodø/Glimt, Lille se déplace à Stuttgart. Deux matchs à 21 h aux enjeux très différents.",
+     "corps": [
+      "Lens, avec 3 points et quatre défaites consécutives (un record pour le club), n'a plus le droit à l'erreur face aux Norvégiens (7 points) : une victoire le ramènerait à une longueur. Didier Digard, troisième entraîneur de la saison, est en poste depuis le 13 novembre et doit d'abord colmater une défense qui a encaissé 19 buts.",
+      "Lille, de son côté, défie Stuttgart à la même heure. Dans la même soirée, un choc Arsenal – Real Madrid attirera tous les regards."
+     ],
+     "sources": [
+      {
+       "nom": "Médi@terranée",
+       "url": "https://www.mediaterranee.com/0342026-battre-bodoglimt-ramenerait-lens-un-point-des-norvegiens-mercredi.html"
+      },
+      {
+       "nom": "UEFA",
+       "url": "https://fr.uefa.com/uefachampionsleague/news/02ac-223abde42b81-f3f07a04e5c7-1000--ligue-des-champions-journee-6-les-faits-et-stats-de-lens-/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Ligue des champions, mercredi :",
+     "texte": "Lens – Bodø/Glimt, Stuttgart – Lille et Arsenal – Real Madrid, à 21 h.",
+     "source": {
+      "nom": "Médi@terranée",
+      "url": "https://www.mediaterranee.com/0342026-battre-bodoglimt-ramenerait-lens-un-point-des-norvegiens-mercredi.html"
+     }
+    },
+    {
+     "titre": "Ligue Europa, jeudi :",
+     "texte": "OM – Celta Vigo à 18 h 45, à huis clos (Canal+ Foot).",
+     "source": {
+      "nom": "Le Méridional",
+      "url": "https://lemeridional.com/a-la-une/ligue-europa-j6-om-celta-vigo/"
+     }
+    },
+    {
+     "titre": "Ligue 1, dimanche :",
+     "texte": "Lyon – OM, 14e journée.",
+     "source": {
+      "nom": "Le Méridional",
+      "url": "https://lemeridional.com/a-la-une/ligue-europa-j6-om-celta-vigo/"
+     }
+    },
+    {
+     "titre": "Discipline :",
+     "texte": "Le huis clos d'OM – Celta reste une mesure conservatoire ; la sanction définitive de l'UEFA après les incidents face au Levski Sofia est encore attendue.",
+     "source": {
+      "nom": "Le Phocéen",
+      "url": "https://www.lephoceen.fr/infos-om/autour-de-l-om/om-les-raisons-du-huis-clos-total-contre-le-celta-vigo-239908"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "9 décembre 1905 : le jour où la République a quitté l'Église",
+     "chapo": "Il y a 121 ans, la loi de séparation des Églises et de l'État mettait fin au Concordat napoléonien. Chaque 9 décembre, l'école célèbre la journée de la laïcité.",
+     "corps": [
+      "Portée par le député socialiste Aristide Briand, 43 ans, la loi clôt un quart de siècle de bras de fer entre la IIIe République et l'Église catholique, et abolit le Concordat de 1801. Son article 1er garantit la liberté de conscience et le libre exercice des cultes ; l'article 2 pose que la République « ne reconnaît, ne salarie ni ne subventionne aucun culte ».",
+      "Concrètement, les prêtres, pasteurs et rabbins cessent d'être payés par l'État, et les édifices religieux deviennent propriété publique, mis gratuitement à disposition des fidèles. Détail qui surprend encore : l'Alsace et la Moselle, alors allemandes, n'ont jamais été concernées et vivent toujours sous le régime concordataire."
+     ],
+     "sources": [
+      {
+       "nom": "Hérodote",
+       "url": "https://www.herodote.net/9_decembre_1905-evenement-19051209.php"
+      },
+      {
+       "nom": "Larousse",
+       "url": "https://www.larousse.fr/encyclopedie/divers/loi_de_s%C3%A9paration_des_%C3%89glises_et_de_l%C3%89tat/143934"
+      },
+      {
+       "nom": "info.gouv.fr",
+       "url": "https://www.info.gouv.fr/actualite/une-journee-nationale-pour-faire-vivre-la-laicite"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Mer. 9 · 16 h 30",
+   "quoi": "Vote du Sénat sur l'ensemble du budget 2027, puis commission mixte paritaire"
+  },
+  {
+   "quand": "Mer. 9 · 20 h",
+   "quoi": "Décision de la Fed ; Lens – Bodø/Glimt et Stuttgart – Lille à 21 h"
+  },
+  {
+   "quand": "Jeu. 10 déc.",
+   "quoi": "OM – Celta Vigo à huis clos (18 h 45) ; inflation américaine ; décision d'investissement d'EDF sur les EPR2"
+  },
+  {
+   "quand": "Ven. 11 déc.",
+   "quoi": "Motions de censure sur le budget de la Sécu ; budget de l'État de retour à l'Assemblée"
+  },
+  {
+   "quand": "Dim. 13 déc.",
+   "quoi": "Lyon – OM (14e journée de Ligue 1)"
+  },
+  {
+   "quand": "Jeu. 17 déc.",
+   "quoi": "Date limite constitutionnelle pour l'adoption du budget 2027"
+  }
+ ]
+}
