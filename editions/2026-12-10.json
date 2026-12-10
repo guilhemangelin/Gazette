@@ -1,0 +1,397 @@
+{
+ "date": "2026-12-10",
+ "numero": 6,
+ "genere_le": "2026-12-10T06:18:20+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 375,78",
+   "variation": "+0,79 %",
+   "note": "clôture mercredi, fin d'une série de trois baisses"
+  },
+  {
+   "label": "Nexans",
+   "valeur": "98,60 €",
+   "variation": "-20,61 %",
+   "note": "le marché sanctionne le rachat de Viakable à 4,4 Md$"
+  },
+  {
+   "label": "Valorisation de M6",
+   "valeur": "1,9 Md€",
+   "variation": "",
+   "note": "avant synergies, soit 36 % de prime sur la capitalisation"
+  },
+  {
+   "label": "Tencent chez Ubisoft",
+   "valeur": "448 M€",
+   "variation": "",
+   "note": "dont 350 M€ pour la filiale Vantage Studios"
+  }
+ ],
+ "une": {
+  "rubrique": "Économie",
+  "titre": "TF1 et M6, deuxième round : Bouygues remet le couvert pour 1,9 milliard",
+  "chapo": "Quatre ans après l'échec de 2022, Bouygues, TF1 et RTL Group signent un protocole de négociations exclusives : TF1 rachèterait M6, valorisée 1,9 Md€ avant synergies. Bouclage visé au second semestre 2028.",
+  "corps": [
+   "Le feuilleton télévisuel le plus long du capitalisme français reprend. Mercredi soir, les conseils de Bouygues, de TF1 et de RTL Group ont approuvé l'entrée en négociations exclusives pour l'acquisition de M6 par TF1. La chaîne de Neuilly est valorisée 1,9 Md€ hors synergies, soit une prime de 36 % sur sa capitalisation moyenne d'un mois (environ 1,4 Md€). En comptant les synergies, les parties évoquent une prime qui pourrait dépasser 70 %. L'ensemble pèserait environ 3,5 Md€ de chiffre d'affaires.",
+   "Le montage se fait en deux temps. Bouygues et TF1 reprendraient d'abord le bloc d'environ 49,5 % détenu par RTL Group, payé en partie en numéraire (200 M€ chacun, sur la base de 16 € par action M6) et surtout en titres : 0,368 action Bouygues ou 2 actions TF1 par action M6. Une offre publique obligatoire suivrait sur le reste du capital, aux mêmes conditions et sans retrait de la cote. À l'arrivée, Bouygues garderait le contrôle exclusif avec environ 45 % de TF1, RTL Group en conserverait près de 15 %. Rodolphe Belmer présiderait le conseil, David Larramendy, l'actuel patron de M6, prendrait la direction générale.",
+   "L'argument a changé depuis 2022 : il s'agit désormais de résister au recul de la publicité linéaire et de bâtir une plateforme de streaming gratuite capable de faire face aux géants américains, avec plus de 60 000 heures de catalogue. Les synergies sont chiffrées à environ 300 M€ par an, moitié dans le numérique, moitié en coûts, pleinement atteintes trois ans après la clôture. Mais le calendrier est long : contrat de cession visé au premier trimestre 2027, assemblées générales dans l'année, rachat du bloc RTL vers fin juin 2028, date butoir au 31 décembre 2028.",
+   "Le vrai juge reste le régulateur. En 2022, l'Autorité de la concurrence avait fait capoter le projet par crainte d'une flambée des tarifs publicitaires. Cette fois, il faudra aussi l'aval de Bruxelles et de l'Arcom, qui devra statuer sur les fréquences de Gulli, W9, 6ter et Paris Première. TF1 versera 150 M€ à M6 si les autorisations ne sont pas obtenues. Angle intégration : avec deux régies, deux applications (TF1+ et M6+, séparées jusqu'au closing) et deux cultures maison, la création de valeur se jouera moins sur le prix que sur la capacité à fusionner l'offre numérique sans perdre d'audience pendant trois ans de procédure."
+  ],
+  "sources": [
+   {
+    "nom": "Boursorama / Reuters",
+    "url": "https://www.boursorama.com/bourse/actualites/tf1-en-negociation-pour-le-rachat-de-m6-pour-1-9-md-d-euros-41d133b885a1af04f1cfd972802479ad"
+   },
+   {
+    "nom": "The Media Leader",
+    "url": "https://fr.themedialeader.com/tf1-et-m6-relancent-leur-fusion-bouygues-prend-le-controle-de-m6-pour-19-milliard-deuros/"
+   },
+   {
+    "nom": "Stéphane Larue",
+    "url": "https://stephanelarue.com/fusion-tf1-m6-larcom-devra-trancher-pour-gulli-w9-6ter-et-paris-premiere/"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Budget 2027",
+     "titre": "Le Sénat vote sa copie, la CMP échoue, l'Assemblée reprend la main",
+     "chapo": "Adopté au Sénat par 188 voix contre 123, le budget de l'État n'a pas trouvé de compromis en commission mixte paritaire mercredi soir. Retour au Palais-Bourbon, sous la menace de la censure.",
+     "corps": [
+      "Les sénateurs ont adopté mercredi l'ensemble du projet de loi de finances 2027 dans une version largement remaniée : plafond de l'abattement de 10 % sur les pensions abaissé à 1 000 €, non-remplacement d'un fonctionnaire sur deux partant à la retraite (hors régalien et Éducation nationale), trois jours de carence pour les agents de l'État en arrêt maladie. Le texte prévoit un déficit public de 5,1 % du PIB en 2027, un peu au-dessus de la cible de 5 % du gouvernement.",
+      "Dans la soirée, la commission mixte paritaire (7 députés, 7 sénateurs) a constaté son désaccord. La nouvelle lecture partira de la version du Sénat. En parallèle, les deux motions de censure déposées après le 49.3 sur le budget de la Sécu, l'une par LFI, les écologistes et les communistes, l'autre par le PS, doivent être votées vendredi. Le PS refuse de voter le texte de ses voisins de gauche, et plusieurs socialistes, dont François Hollande, ont annoncé qu'ils ne censureraient pas. Le délai constitutionnel de 70 jours expire le 17 décembre à minuit."
+     ],
+     "sources": [
+      {
+       "nom": "Libnanews",
+       "url": "https://libnanews.com/budget-2027-le-senat-adopte-un-texte-remanie-par-188-voix-contre-123/"
+      },
+      {
+       "nom": "Libnanews",
+       "url": "https://libnanews.com/budget-2027-echec-de-la-commission-mixte-paritaire-le-texte-revient-a-lassemblee/"
+      },
+      {
+       "nom": "Stéphane Larue",
+       "url": "https://stephanelarue.com/budget-2027-le-senat-vote-sa-version-une-cmp-reunie-des-mercredi-soir/"
+      },
+      {
+       "nom": "Plurielle",
+       "url": "https://plurielle.info/49-3-apres-le-ps-le-rn-au-secours-du-gouvernement-lecornu/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ukraine",
+     "titre": "Diplomatie en visioconférence, garanties de sécurité en chantier",
+     "chapo": "Ukrainiens, Américains et Européens ont fait le point mercredi sur la reprise des pourparlers avec Moscou, pendant que l'Europe durcit le ton.",
+     "corps": [
+      "Le chef de la délégation ukrainienne, Roustem Oumerov, a indiqué que la réunion hebdomadaire avait porté sur la relance des négociations, les garanties de sécurité et un « plan de prospérité » pour l'après-guerre. La veille, les émissaires de Donald Trump, Steve Witkoff et Jared Kushner, avaient discuté avec le Kremlin d'un vaste échange de prisonniers, décidé lors de la reprise des pourparlers à Abou Dhabi le mois dernier.",
+      "L'UE, l'OTAN et cinq grands pays européens, dont la France, pressent la Russie de négocier sans délai. Mark Rutte a prévenu que le dispositif de l'Alliance en Europe de l'Est ne serait pas sur la table. Le projet de conclusions du sommet européen des 17 et 18 décembre réclame une trêve sur les infrastructures énergétiques ukrainiennes."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama / Reuters",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/ukrainiens-americains-et-europeens-echangent-sur-le-processus-de-negociations-avec-moscou-f8e3c6984272bc30e98763d3338086d8"
+      },
+      {
+       "nom": "L'Économiste Maghrébin",
+       "url": "https://www.leconomistemaghrebin.com/2026/12/09/europe-russie-bras-de-fer-diplomatique-et-tensions-militaires-autour-de-lukraine/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Israël",
+     "titre": "Eisenkot face à la Knesset pour tourner la page Netanyahu",
+     "chapo": "Le Parlement israélien se prononce ce jeudi sur le gouvernement de Gadi Eisenkot, avec vote de confiance et prestation de serment dans la foulée.",
+     "corps": [
+      "L'ancien chef d'état-major a annoncé le 6 décembre au président Isaac Herzog, à quelques heures de l'expiration de son mandat, avoir réuni une coalition baptisée « Bloc du changement ». La séance plénière est convoquée à 14 h, heure locale. Si la confiance est accordée, Benyamin Netanyahu cédera le pouvoir à son ancien partenaire du cabinet de guerre."
+     ],
+     "sources": [
+      {
+       "nom": "Anadolu",
+       "url": "https://www.aa.com.tr/fr/politique/isra%C3%ABl-la-knesset-doit-se-prononcer-jeudi-sur-le-gouvernement-de-gadi-eisenkot/4152706"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Nobel.",
+     "texte": "Remise des prix ce jeudi : à Oslo, le prix de la paix revient à la juriste sud-africaine Navi Pillay ; à Stockholm, la médecine récompense les pionniers de l'optogénétique.",
+     "source": {
+      "nom": "Particle",
+      "url": "https://particle.news/story/nobel-prizes-presented-in-oslo-and-stockholm-as-questions-rise-over-committee-independence"
+     }
+    },
+    {
+     "titre": "Guerre hybride.",
+     "texte": "La ministre déléguée aux Armées, Alice Rufo, met en garde contre une multiplication des sabotages, survols de drones et campagnes de désinformation russes cet hiver.",
+     "source": {
+      "nom": "L'Économiste Maghrébin",
+      "url": "https://www.leconomistemaghrebin.com/2026/12/09/europe-russie-bras-de-fer-diplomatique-et-tensions-militaires-autour-de-lukraine/"
+     }
+    },
+    {
+     "titre": "Spotify.",
+     "texte": "La plateforme supprime 400 emplois et ferme son bureau néerlandais.",
+     "source": {
+      "nom": "Euronews",
+      "url": "https://fr.euronews.com/video/2026/12/09/linfo-du-jour-9-decembre-2026-mi-journee"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "Câbles",
+     "titre": "Nexans s'offre le Mexique pour 4,4 milliards de dollars… et chute de 20 %",
+     "chapo": "Le câblier français rachète Viakable, sa plus grosse acquisition à ce jour. La Bourse n'a pas aimé la facture.",
+     "corps": [
+      "Nexans reprend en numéraire l'intégralité de Viakable, câblier mexicain fondé en 1956 et propriété du groupe familial Xignux (4 900 salariés, environ 3,4 Md€ de ventes, 65 % de l'activité aux États-Unis). Le prix représente environ 11 fois l'Ebitda ajusté 2026, 7,8 fois après synergies, estimées à 150 M€ par an d'ici 2030. L'Amérique du Nord passerait de 24 % à environ 43 % du chiffre d'affaires du groupe.",
+      "C'est le financement qui a fait plonger le titre de 20,61 % : un crédit-relais de 4,4 Md$ à refinancer par une augmentation de capital d'environ 2,1 Md€ et autant d'obligations, avec un levier qui grimperait à 2,8 fois l'Ebitda. Angle intégration : AlphaValue juge le morceau gros à digérer, avec des risques d'exécution bien supérieurs à ceux du rachat de Republic Wire (680 M€) ; tout repose sur les synergies."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama",
+       "url": "https://www.boursorama.com/bourse/actualites/nexans-plonge-le-marche-digere-mal-le-financement-de-l-acquisition-de-viakable-2c6a2fc2b43906e9ab9709b67f590f98"
+      },
+      {
+       "nom": "Boursorama / Reuters",
+       "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-2a7e7a98f95b9a608e1a6a8211fe6358"
+      },
+      {
+       "nom": "Moneyvox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111641/nexans-et-inventiva-chutent-suspense-pour-les-taux-directeurs-americains-les-infos-bourse-du-9-decembre-2026"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech & jeu vidéo",
+     "titre": "Tencent remet 448 millions dans Ubisoft",
+     "chapo": "Le géant chinois renfloue l'éditeur français, qui doit faire face à ses échéances de dette.",
+     "corps": [
+      "L'opération combine une augmentation de capital et des obligations convertibles : 350 M€ pour Vantage Studios, la filiale qui regroupe Assassin's Creed, Far Cry et Rainbow Six, et 98 M€ pour la maison mère. Tencent portera sa part dans Vantage à 29,56 % (32,53 % après conversion), Ubisoft gardant le contrôle. Le groupe chinois y avait déjà injecté 1,16 Md€ en 2025.",
+      "Ubisoft, qui a perdu 254,5 M€ au premier semestre et vu son cours fondre de plus de moitié depuis janvier, vise un retour à un flux de trésorerie positif dès l'exercice 2027-2028 et annonce un second volet de financement. La transformation passe par une restructuration lourde : fermetures de studios et environ 1 100 postes en moins sur six mois. Le modèle de la filiale cantonnée, ouverte à un investisseur minoritaire, reste un cas d'école de carve-out financier."
+     ],
+     "sources": [
+      {
+       "nom": "Bourse Direct / AFP",
+       "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/tencent-offre-une-bouffee-d-oxygene-a-ubisoft-avec-un-nouvel-investissement-afp-535214d20b8d0802e617f43c20c19cff40cd2e7b"
+      },
+      {
+       "nom": "ABC Bourse",
+       "url": "https://www.abcbourse.com/marches/ubisoft-obtient-448-millions-d-euros-de-tencent-pour-financer-ses-prochains-jeux_707375"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Le CAC 40 rebondit, la Fed serre la vis",
+     "chapo": "La Bourse de Paris a repris 0,79 % avant la décision américaine, qui a vu la Réserve fédérale relever ses taux d'un quart de point.",
+     "corps": [
+      "Après trois séances de baisse, le CAC 40 a fini à 8 375,78 points mercredi, sans parvenir à tenir les 8 400. Safran (+3,63 %) a mené la hausse ; Nexans (-20,61 %) et Inventiva (-84,62 %) ont subi les plus lourdes chutes du SBF 120.",
+      "Le soir, la Fed a relevé ses taux de 25 points de base, comme anticipé. La surprise est venue des projections, qui laissent entrevoir 50 points de hausse supplémentaires en 2027 et un retour de l'inflation à la cible pas avant 2028. Wall Street a terminé quasi stable, l'or a gagné 2 %."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama / AFP",
+       "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-la-fed-2a219add4a0e8f31fe49d098bf723355"
+      },
+      {
+       "nom": "Boursorama / Reuters",
+       "url": "https://boursorama.com/bourse/actualites/la-fed-met-les-gaz-08efb9ebc01ebba586ec22e0dab74b32"
+      },
+      {
+       "nom": "Moneyvox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111641/nexans-et-inventiva-chutent-suspense-pour-les-taux-directeurs-americains-les-infos-bourse-du-9-decembre-2026"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Samsung – Modexus",
+     "texte": "Samsung Electronics rachète Modexus Solutions pour 14,5 Md$, plus grosse acquisition à l'étranger d'un groupe sud-coréen.",
+     "source": {
+      "nom": "Boursorama / Reuters",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-2a7e7a98f95b9a608e1a6a8211fe6358"
+     }
+    },
+    {
+     "titre": "Advent & Bain – Melrose",
+     "texte": "Le consortium vise le propriétaire de GKN Aerospace pour 8,79 Md£ ; Melrose devrait recommander une offre ferme.",
+     "source": {
+      "nom": "Boursorama / Reuters",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-2a7e7a98f95b9a608e1a6a8211fe6358"
+     }
+    },
+    {
+     "titre": "I Squared & InfraVia – Ströer",
+     "texte": "Projet de rachat de l'afficheur allemand pour environ 2,5 Md€.",
+     "source": {
+      "nom": "Boursorama / Reuters",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-2a7e7a98f95b9a608e1a6a8211fe6358"
+     }
+    },
+    {
+     "titre": "Roche – Progentos",
+     "texte": "Le suisse met jusqu'à 1,45 Md$ sur un traitement oral visant à réparer la myéline dans la sclérose en plaques.",
+     "source": {
+      "nom": "Boursorama / Reuters",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-2a7e7a98f95b9a608e1a6a8211fe6358"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "Ligue des champions",
+     "titre": "Lens et Lille gardent la tête hors de l'eau",
+     "chapo": "Large succès lensois contre Bodø/Glimt (4-0), victoire lilloise à Stuttgart (0-1) : les deux clubs nordistes restent en course pour les barrages.",
+     "corps": [
+      "À Bollaert, Florian Thauvin a été l'homme du soir : un doublé (20e, 69e) et deux passes décisives pour Ivanovic et Bulatovic. De quoi stopper une série de quatre revers européens, dont le 1-9 à Côme. Lens, 30e avec 6 points, pointe à une longueur de la 24e place ; il reste Manchester City à domicile puis Liverpool.",
+      "Lille a fait la différence dès la 3e minute par Ueda, profitant d'une erreur allemande, puis a tenu bon. Avec 7 points, les Dogues sont 27e, dans un peloton de six équipes à égalité ; réception du Slovan Bratislava puis voyage à Rome pour conclure."
+     ],
+     "sources": [
+      {
+       "nom": "Footeo",
+       "url": "https://news.footeo.com/2026/12/09/ligue-des-champions-lens-etrille-bodo-glimt-4-0-grace-a-un-grand-thauvin-lille-simpose-a-stuttgart-0-1-19788"
+      },
+      {
+       "nom": "Foot01",
+       "url": "https://www.foot01.com/ligue-des-champions/lens-et-lille-font-le-plein-et-restent-en-vie"
+      }
+     ]
+    },
+    {
+     "surtitre": "OM",
+     "titre": "Huis clos et pas de géant : l'OM reçoit le Celta",
+     "chapo": "Ce soir (18 h 45), Marseille affronte le Celta Vigo dans un Vélodrome vide. Une victoire porterait l'OM à 9 points en Ligue Europa.",
+     "corps": [
+      "Bruno Genesio ne voit aucun avantage à jouer sans public, sanction conservatoire de l'UEFA après les incidents contre le Levski Sofia : « le football est fait pour être joué devant des supporters ». L'entraîneur estime que 10 points devraient suffire pour le top 24 et prévient qu'un succès ce soir ne qualifierait pas encore l'OM, mais le rapprocherait nettement.",
+      "Seuls Emerson et Derek Cornelius sont indisponibles ; Koum est rétabli et Weah, victime de crampes à Nice, assure être prêt. Des rotations sont possibles avant le déplacement à Lyon dimanche, alors que l'OM est 2e de Ligue 1 après sa victoire 1-0 contre Nice."
+     ],
+     "sources": [
+      {
+       "nom": "Le Méridional",
+       "url": "https://lemeridional.com/a-la-une/om-celta-vigo-genesio-weah-conf/"
+      },
+      {
+       "nom": "Foot Sur 7",
+       "url": "https://www.foot-sur7.fr/799068-om-celta-genesio-prepare-ses-joueurs-a-une-soiree-tres-particuliere"
+      }
+     ]
+    },
+    {
+     "surtitre": "Biathlon",
+     "titre": "Les Bleus ont régné sur Hochfilzen",
+     "chapo": "Avant les fêtes, le biathlon français a frappé fort en Autriche : Julia Simon, Éric Perrot et le relais féminin victorieux.",
+     "corps": [
+      "Julia Simon a remporté la poursuite, 20e succès de sa carrière en Coupe du monde, Éric Perrot celle des hommes. Dimanche, le relais Bened-Michelon-Braisaz-Bouchet-Simon s'est imposé devant la Norvège. Océane Michelon porte le dossard jaune ; le relais masculin, pénalisé au tir, a fini 5e."
+     ],
+     "sources": [
+      {
+       "nom": "Ski-nordique.net",
+       "url": "https://www.ski-nordique.net/biathlon-aujourdhui-coupe-du-monde-hochfilzen-2026-resultats-et-suivi-live.6757662-138913.html"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Ligue Europa, jeudi :",
+     "texte": "OM – Celta Vigo à 18 h 45, à huis clos.",
+     "source": {
+      "nom": "Le Méridional",
+      "url": "https://lemeridional.com/a-la-une/om-celta-vigo-genesio-weah-conf/"
+     }
+    },
+    {
+     "titre": "Champions Cup, week-end :",
+     "texte": "2e journée : Glasgow – Pau et Stade Français – Northampton vendredi (21 h), Lions – Toulouse samedi (14 h), Bordeaux-Bègles – Stormers dimanche (16 h 15, France 2).",
+     "source": {
+      "nom": "Actu Alt Plus",
+      "url": "https://www.actu-alt-plus.com/le-cri-joyeux/champions-cup-2026-2027-calendrier-poules-clubs-francais-chaine/44027/"
+     }
+    },
+    {
+     "titre": "Ligue 1, dimanche :",
+     "texte": "Lyon – OM.",
+     "source": {
+      "nom": "Le Méridional",
+      "url": "https://lemeridional.com/a-la-une/om-celta-vigo-genesio-weah-conf/"
+     }
+    },
+    {
+     "titre": "C1, janvier :",
+     "texte": "Lens – Manchester City puis Liverpool – Lens ; Lille – Slovan Bratislava puis Roma – Lille.",
+     "source": {
+      "nom": "Footeo",
+      "url": "https://news.footeo.com/2026/12/09/ligue-des-champions-lens-etrille-bodo-glimt-4-0-grace-a-un-grand-thauvin-lille-simpose-a-stuttgart-0-1-19788"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "10 décembre 1948 : Paris, berceau des droits universels",
+     "chapo": "Il y a 78 ans, au palais de Chaillot, l'ONU adoptait la Déclaration universelle des droits de l'homme. C'est pour cela que le 10 décembre est la Journée des droits de l'homme.",
+     "corps": [
+      "Les 58 États membres de l'Assemblée générale siégeaient alors à Paris, pour la dernière fois avant de s'installer à New York. Le texte de trente articles, préparé en moins de deux ans par une commission présidée par Eleanor Roosevelt et largement inspiré par le juriste français René Cassin, a été adopté par 50 voix, sans opposition, mais avec 8 abstentions : le bloc soviétique, l'Afrique du Sud de l'apartheid et l'Arabie saoudite.",
+      "René Cassin recevra le prix Nobel de la paix en 1968. Clin d'œil du calendrier : c'est aussi le 10 décembre, anniversaire de la mort d'Alfred Nobel, que sont remis chaque année les prix Nobel, dont celui de la paix attribué cette année à Navi Pillay, ancienne haute-commissaire de l'ONU aux droits de l'homme."
+     ],
+     "sources": [
+      {
+       "nom": "Hérodote",
+       "url": "https://www.herodote.net/10_decembre_1948-evenement-19481210.php"
+      },
+      {
+       "nom": "info.gouv.fr",
+       "url": "https://www.info.gouv.fr/actualite/le-jour-ou-fut-adoptee-la-declaration-universelle-des-droits-de-lhomme"
+      },
+      {
+       "nom": "Particle",
+       "url": "https://particle.news/story/nobel-prizes-presented-in-oslo-and-stockholm-as-questions-rise-over-committee-independence"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Jeu. 10 · 18 h 45",
+   "quoi": "OM – Celta Vigo à huis clos (Ligue Europa) ; remise des prix Nobel à Oslo et Stockholm ; vote de confiance à la Knesset"
+  },
+  {
+   "quand": "Ven. 11 déc.",
+   "quoi": "Vote des motions de censure sur le budget de la Sécu ; nouvelle lecture du budget de l'État à l'Assemblée"
+  },
+  {
+   "quand": "Sam. 12 · 14 h",
+   "quoi": "Lions – Stade Toulousain (Champions Cup, Ellis Park)"
+  },
+  {
+   "quand": "Dim. 13 déc.",
+   "quoi": "Lyon – OM (Ligue 1) ; Bordeaux-Bègles – Stormers (Champions Cup, 16 h 15)"
+  },
+  {
+   "quand": "Jeu. 17 déc.",
+   "quoi": "Fin du délai de 70 jours pour le budget 2027 ; ouverture du sommet européen (17-18 déc.)"
+  }
+ ]
+}
