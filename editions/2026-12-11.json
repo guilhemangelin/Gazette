@@ -1,0 +1,384 @@
+{
+ "date": "2026-12-11",
+ "numero": 7,
+ "genere_le": "2026-12-11T06:45:00+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 260,81",
+   "variation": "-1,37 %",
+   "note": "clôture jeudi, sous les 8 300 points après la hausse de taux de la Fed"
+  },
+  {
+   "label": "Ubisoft",
+   "valeur": "3,52 €",
+   "variation": "+16,62 %",
+   "note": "en tête du palmarès parisien jeudi, portée par l'argent de Tencent"
+  },
+  {
+   "label": "Vote de confiance à la Knesset",
+   "valeur": "58 voix contre 50",
+   "variation": "",
+   "note": "Gadi Eisenkot devient le 15e Premier ministre d'Israël"
+  },
+  {
+   "label": "Inflation américaine",
+   "valeur": "3,7 %",
+   "variation": "",
+   "note": "sur un an en novembre, de quoi garder la Fed sur ses gardes"
+  }
+ ],
+ "une": {
+  "rubrique": "International",
+  "titre": "Israël tourne la page Netanyahu : Eisenkot prend les commandes",
+  "chapo": "Par 58 voix contre 50, la Knesset a investi jeudi l'ancien chef d'état-major Gadi Eisenkot. Son gouvernement minoritaire, qui va de la gauche à la droite nationaliste et s'appuie sur des partis arabes, met fin à l'ère Netanyahu.",
+  "corps": [
+   "La scène était attendue depuis les législatives de fin octobre, elle a eu lieu jeudi 10 décembre : la Knesset a accordé sa confiance au gouvernement de Gadi Eisenkot, 66 ans, par 58 voix pour et 50 contre. Le score est en dessous de la majorité absolue de 61 sièges, mais suffisant grâce au jeu des absences et des abstentions. Ancien chef d'état-major entré en politique en 2022, le chef du parti Yashar devient le 15e Premier ministre de l'histoire du pays.",
+   "Sa coalition est un assemblage inédit : elle réunit des formations de gauche, du centre, de la droite nationaliste, le parti ultraorthodoxe Judaïsme unifié de la Torah et bénéficie du soutien extérieur des huit députés du parti arabe Ra'am. Les concessions faites aux ultraorthodoxes sur l'exemption de service militaire des étudiants en yeshiva ont déjà provoqué des grincements, jusque dans les rangs de Yashar. L'extrême droite a manifesté contre un gouvernement soutenu par des partis arabes.",
+   "Eisenkot a fixé trois chantiers : restaurer l'image d'Israël à l'étranger, lancer dans les prochaines semaines une commission d'enquête sur le 7 octobre 2023 et définir sous cinq mois une nouvelle stratégie face au programme nucléaire iranien. Washington a réaffirmé son soutien à la sécurité d'Israël, tandis que Téhéran a salué publiquement le départ de Netanyahu.",
+   "Ce dernier ne désarme pas. Le chef du Likoud promet que la nouvelle majorité s'effondrera « bien plus tôt que vous ne le pensez » et prépare déjà sa contre-offensive. Avec une coalition minoritaire et hétéroclite, chaque vote à la Knesset sera un test pour le nouveau Premier ministre."
+  ],
+  "sources": [
+   {
+    "nom": "Infodujour",
+    "url": "https://infodujour.fr/societe/geopolitique/88524-eisenkot-chasse-netanyahu-comment-un-novice-a-brise-20-ans-de-pouvoir"
+   },
+   {
+    "nom": "JNS",
+    "url": "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu"
+   },
+   {
+    "nom": "Ici Beyrouth",
+    "url": "https://icibeyrouth.com/articles/1345548/ici-le-jt-10-decembre-2026"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/video/2026/12/10/linfo-du-jour-10-decembre-2026-soir"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Assemblée nationale",
+     "titre": "Budget de la Sécu : jour de censure, mais pas de chute annoncée",
+     "chapo": "Les députés examinent ce vendredi les deux motions de censure déposées par la gauche après le 49.3 de Sébastien Lecornu sur le budget de la Sécurité sociale.",
+     "corps": [
+      "Il faut 288 voix pour renverser le gouvernement. Les quatre groupes de gauche n'en totalisent que 193 : tout dépend donc des 120 députés du RN, dont les dirigeants ont laissé entendre qu'ils ne joindraient pas leurs voix à celles de la gauche, tout en réclamant de revenir sur le plafonnement de l'abattement fiscal des retraités.",
+      "Si les motions échouent, la première partie du texte sera considérée comme adoptée. Deux autres 49.3 seront nécessaires avant le passage au Sénat, puis une lecture définitive à l'Assemblée attendue autour du 18 décembre. En cas de censure, le gouvernement tomberait et une loi spéciale prendrait le relais."
+     ],
+     "sources": [
+      {
+       "nom": "LCP",
+       "url": "https://lcp.fr/actualites/motions-de-censure-sur-le-budget-de-la-secu-date-d-examen-conditions-pour-renverser-le"
+      }
+     ]
+    },
+    {
+     "surtitre": "Union européenne",
+     "titre": "Bruxelles avance sur l'euro numérique, bloque sur les sanctions",
+     "chapo": "Journée contrastée jeudi pour les Vingt-Sept : accord de principe sur la monnaie numérique, mais nouveau paquet de sanctions contre la Russie au point mort.",
+     "corps": [
+      "Les Européens se sont entendus sur la création d'un euro numérique, ainsi que sur des mesures facilitant le déplacement des troupes sur le continent. En revanche, la Bulgarie et le Danemark ont bloqué le nouveau paquet de sanctions visant Moscou, au moment où Vladimir Poutine refuse d'évoquer la fin de la guerre en Ukraine et assure que l'économie russe tient bon."
+     ],
+     "sources": [
+      {
+       "nom": "Euronews",
+       "url": "https://fr.euronews.com/video/2026/12/10/linfo-du-jour-10-decembre-2026-soir"
+      }
+     ]
+    },
+    {
+     "surtitre": "Diplomatie",
+     "titre": "Paris demande à Pékin d'aider à éviter l'escalade en Ukraine",
+     "chapo": "Le chef de la diplomatie française a appelé la Chine à peser pour éviter une escalade du conflit, sur fond de convergence franco-chinoise affichée sur l'IA.",
+     "corps": [
+      "Dans le même temps, un ministre français a assuré que Paris et Pékin partagent l'objectif d'une intelligence artificielle qui reste « maîtrisable ». Sur le terrain, les frappes russes continuent : à Tchernihiv, une femme a été retrouvée morte sous les décombres d'un centre commercial."
+     ],
+     "sources": [
+      {
+       "nom": "Ici Beyrouth",
+       "url": "https://icibeyrouth.com/articles/1345548/ici-le-jt-10-decembre-2026"
+      },
+      {
+       "nom": "Euronews",
+       "url": "https://fr.euronews.com/video/2026/12/10/linfo-du-jour-10-decembre-2026-soir"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Yémen.",
+     "texte": "La coalition menée par l'Arabie saoudite a lancé des frappes massives dans le pays.",
+     "source": {
+      "nom": "Euronews",
+      "url": "https://fr.euronews.com/video/2026/12/10/linfo-du-jour-10-decembre-2026-soir"
+     }
+    },
+    {
+     "titre": "Colombie.",
+     "texte": "Le président annonce 20 morts dans le bombardement d'un camp d'un groupe armé.",
+     "source": {
+      "nom": "Ici Beyrouth",
+      "url": "https://icibeyrouth.com/articles/1345548/ici-le-jt-10-decembre-2026"
+     }
+    },
+    {
+     "titre": "Jeu vidéo.",
+     "texte": "« GTA VI » a été sacré jeu de l'année aux Game Awards.",
+     "source": {
+      "nom": "Ici Beyrouth",
+      "url": "https://icibeyrouth.com/articles/1345548/ici-le-jt-10-decembre-2026"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "Fusions & acquisitions",
+     "titre": "Mediawan et Lionsgate, un mariage franco-hollywoodien à l'étude",
+     "chapo": "Le producteur français, adossé à KKR, discute d'une fusion avec le studio de « Hunger Games », valorisé autour de 4,1 milliards de dollars.",
+     "corps": [
+      "Selon des sources citées par Reuters, l'opération prendrait la forme d'une fusion avec une composante en numéraire d'environ 2 milliards de dollars, apportée par des investisseurs extérieurs, fonds de capital-investissement ou fonds souverains. L'ensemble resterait coté. L'action Lionsgate a bondi jusqu'à 10 % en séance avant de refluer. Ni KKR ni Mediawan n'ont commenté.",
+      "Fondé par Pierre-Antoine Capton, Xavier Niel et Matthieu Pigasse, Mediawan a quitté la Bourse de Paris fin 2020. Lionsgate attire d'autres convoitises : Banijay et Bolloré avaient été cités cet été, Legendary aurait fait une offre en octobre.",
+      "Angle intégration : rapprocher un catalogue de films américain et un réseau de sociétés de production européennes suppose de gérer des cultures créatives très différentes ; la clé sera de garder les labels autonomes tout en mutualisant distribution et droits."
+     ],
+     "sources": [
+      {
+       "nom": "France Épargne",
+       "url": "https://france-epargne.fr/news/mediawan-adosse-a-kkr-discute-dune-fusion-avec-lionsgate-le-studio-de-hunger-games"
+      },
+      {
+       "nom": "Boursorama",
+       "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-15866416b6e11a4a8dc7f634a5b14535"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech & IA",
+     "titre": "SAP pousse ses agents IA, la Bourse doute du financement de l'IA",
+     "chapo": "Pendant que l'éditeur allemand promet une croissance cloud solide portée par l'IA, les marchés s'inquiètent du coût des infrastructures.",
+     "corps": [
+      "Devant les investisseurs d'UBS, le directeur financier de SAP, Dominik Asam, a annoncé une croissance du cloud d'environ 24 % au quatrième trimestre et un objectif de 400 agents IA standards d'ici la fin de l'année. Selon lui, 90 % des 50 plus gros projets de migration RISE intègrent désormais de l'IA. L'éditeur prépare aussi une passerelle, attendue au premier trimestre 2027, pour encadrer l'accès des agents tiers à son ERP.",
+      "Le contexte boursier est moins serein : jeudi, la suspension par Nscale d'un campus de centres de données destiné notamment à Anthropic, le temps de boucler son financement, a pesé sur les valeurs technologiques. À Paris, Capgemini a perdu 3,46 %. Pour les directions financières en pleine migration S/4HANA, le message est clair : l'IA arrive dans l'ERP, mais par la porte de SAP."
+     ],
+     "sources": [
+      {
+       "nom": "Investing.com",
+       "url": "https://fr.investing.com/news/transcripts/sap-a-la-conference-tech-ubs--lia-en-avant-prudence-de-mise-93CH-3718573"
+      },
+      {
+       "nom": "InformatiqueNews",
+       "url": "https://www.informatiquenews.fr/sap-ouvre-portes-de-son-erp-aux-agents-ia-251064"
+      },
+      {
+       "nom": "BFM Bourse",
+       "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-wall-street-et-les-craintes-sur-l-ia-le-cac-40-recule-de-14-1175408.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "La Fed refroidit Paris : le CAC 40 lâche 1,37 %",
+     "chapo": "Au lendemain d'une hausse de taux américaine, l'indice parisien est repassé sous les 8 300 points.",
+     "corps": [
+      "Le CAC 40 a clôturé jeudi à 8 260,81 points. La Réserve fédérale a relevé ses taux d'un quart de point et envisage deux nouvelles hausses en 2027, alors que l'inflation américaine atteint 3,7 % sur un an. Donald Trump a accusé la banque centrale de vouloir étouffer l'économie.",
+      "Ubisoft a flambé de 16,62 % après l'arrivée de 448 millions d'euros de Tencent, Nexans a rebondi de 5 % et Air France-KLM a gagné 3,7 %. M6, en hausse de près de 10 % à l'ouverture après l'offre de TF1, a fini en repli de 1,1 %. Teleperformance (-4,4 %) et Fnac Darty (-4,2 %) ferment la marche."
+     ],
+     "sources": [
+      {
+       "nom": "Moneyvox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111667/recul-du-cac-40-fusion-tf1-m6-le-journal-de-la-bourse-du-jeudi-10-decembre-2026"
+      },
+      {
+       "nom": "BFM Bourse",
+       "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-wall-street-et-les-craintes-sur-l-ia-le-cac-40-recule-de-14-1175408.html"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Iceye – Avio",
+     "texte": "Le spécialiste finlandais des satellites radar met 2 milliards d'euros sur la table pour l'italien Avio, fabricant des lanceurs Vega ; Leonardo compte monter au capital.",
+     "source": {
+      "nom": "Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-15866416b6e11a4a8dc7f634a5b14535"
+     }
+    },
+    {
+     "titre": "Bristol Myers Squibb – Halia Therapeutics",
+     "texte": "Accord à 1,8 milliard de dollars en numéraire, avec des paiements complémentaires possibles.",
+     "source": {
+      "nom": "Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-15866416b6e11a4a8dc7f634a5b14535"
+     }
+    },
+    {
+     "titre": "Vinci Energies – Infratech",
+     "texte": "Rachat finalisé d'un spécialiste des réseaux électriques du sud-est des États-Unis (300 salariés, environ 100 M$ de revenus) ; marque et direction conservées.",
+     "source": {
+      "nom": "Media24",
+      "url": "https://media24.fr/2026/12/10/une-opportunite-commerciale-a-1-190-milliards-deuros-aux-etats-unis-et-le-geant-francais-vinci-compte-bien-en-profiter-avec-ce-rachat-dinfratech/"
+     }
+    },
+    {
+     "titre": "Couche-Tard – Żabka",
+     "texte": "Le groupe canadien détient désormais 95,58 % du distributeur polonais à l'issue de son offre publique.",
+     "source": {
+      "nom": "Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-15866416b6e11a4a8dc7f634a5b14535"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "Ligue Europa",
+     "titre": "L'OM accroché par le Celta, la qualification renvoyée à janvier",
+     "chapo": "Dans un Vélodrome à huis clos, Marseille a concédé le nul (1-1) et s'accroche à la 24e place, la dernière qualificative pour les barrages.",
+     "corps": [
+      "Jeffrey de Lange a longtemps tenu l'OM à flot en repoussant un penalty de Borja Iglesias, puis sa reprise, en première période. Hugo Álvarez a ouvert le score pour le Celta à la 70e minute, avant qu'Igor Paixão n'égalise sur penalty quatre minutes plus tard. Amine Gouiri a manqué la balle de match. C'est le premier nul de l'ère Genesio.",
+      "Avec 7 points, l'OM devra aller chercher sa place en janvier, au Celtic le 21, puis contre Anderlecht. Rennes, vainqueur du Dinamo Zagreb (2-1), et Lyon, tenu par l'Union Saint-Gilloise (2-2), comptent 9 points."
+     ],
+     "sources": [
+      {
+       "nom": "Stéphane Larue",
+       "url": "https://stephanelarue.com/om-24e-de-ligue-europa-apres-le-nul-contre-le-celta-tout-se-jouera-en-janvier/"
+      },
+      {
+       "nom": "Footeo",
+       "url": "https://news.footeo.com/2026/12/10/ligue-europa-les-resultats-et-le-classement-lom-24eme-rennes-et-lyon-dans-la-zone-des-barrages-19864"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ligue 1",
+     "titre": "OL – OM : Genesio retrouve Lyon dimanche soir",
+     "chapo": "L'Olympico clôt la 14e journée dimanche à 20 h 45, au Groupama Stadium, entre deux clubs sortis frustrés de leur soirée européenne.",
+     "corps": [
+      "Ancien entraîneur de l'OL, Bruno Genesio n'a gagné qu'une fois en quatre visites à Lyon depuis son départ en 2019. Les Lyonnais, à un point du podium avant le week-end, peuvent doubler les Marseillais en cas de victoire. Le week-end s'ouvre vendredi avec Auxerre – Toulouse et propose samedi le derby PSG – Paris FC."
+     ],
+     "sources": [
+      {
+       "nom": "Lyon Foot",
+       "url": "https://www.lyonfoot.com/article/15096/ol-om-quand-bruno-genesio-revient-a-lyon-que-se-passe-t-il"
+      },
+      {
+       "nom": "Quel Match Ce Soir",
+       "url": "https://www.quelmatchcesoir.fr/guides/programme-foot-week-end-11-13-decembre-2026"
+      }
+     ]
+    },
+    {
+     "surtitre": "Rugby",
+     "titre": "Champions Cup : huit clubs français en piste pour la 2e journée",
+     "chapo": "Du Stade Français ce vendredi à Bordeaux-Bègles dimanche, le Top 14 enchaîne les rendez-vous européens.",
+     "corps": [
+      "Le Stade Français reçoit Northampton et la Section paloise se déplace à Glasgow ce vendredi à 21 h. Samedi, le Stade Toulousain défie les Lions à Johannesburg (14 h), puis Clermont va à Leicester, Montpellier accueille les Bulls et La Rochelle se rend chez les Saracens. Dimanche, l'UBB reçoit les Stormers (16 h 15) et le Racing 92 accueille Gloucester (18 h 30)."
+     ],
+     "sources": [
+      {
+       "nom": "beIN Sports",
+       "url": "https://www.beinsports.com/fr-fr/rugby/champions-cup/articles/champions-cup-lions-toulouse-ubb-stormers-le-programme-complet-de-la-deuxi%C3%A8me-journ%C3%A9e-2026-12-09"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Ligue 1, samedi :",
+     "texte": "PSG – Paris FC à 17 h 15 ; Nice – Lens et Angers – Strasbourg à 20 h 45.",
+     "source": {
+      "nom": "Quel Match Ce Soir",
+      "url": "https://www.quelmatchcesoir.fr/guides/programme-foot-week-end-11-13-decembre-2026"
+     }
+    },
+    {
+     "titre": "Ligue 1, dimanche :",
+     "texte": "Rennes – Monaco à 17 h 15, OL – OM à 20 h 45.",
+     "source": {
+      "nom": "Quel Match Ce Soir",
+      "url": "https://www.quelmatchcesoir.fr/guides/programme-foot-week-end-11-13-decembre-2026"
+     }
+    },
+    {
+     "titre": "NBA Cup, samedi :",
+     "texte": "Touché à un genou, Victor Wembanyama est incertain pour la finale des Spurs face aux Celtics.",
+     "source": {
+      "nom": "Ouest-France",
+      "url": "https://www.ouest-france.fr/sport/basket/nba/coupe-nba-touche-a-un-genou-victor-wembanyama-pourrait-manquer-la-finale-face-aux-boston-celtics-699c9b82-f4d5-11f1-9da8-b471bf7a4477"
+     }
+    },
+    {
+     "titre": "Coupe intercontinentale, mercredi 16 :",
+     "texte": "Finale du PSG à 17 h, en clair sur M6 et sur beIN Sports.",
+     "source": {
+      "nom": "Quel Match Ce Soir",
+      "url": "https://www.quelmatchcesoir.fr/guides/programme-foot-week-end-11-13-decembre-2026"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "11 décembre 1997 : Kyoto, le premier pacte mondial pour le climat",
+     "chapo": "Il y a 29 ans, au Japon, la communauté internationale adoptait le premier accord chiffré pour réduire les émissions de gaz à effet de serre.",
+     "corps": [
+      "Signé à Kyoto au terme d'une conférence de l'ONU sur le climat, le protocole imposait pour la première fois aux pays industrialisés des objectifs contraignants de baisse de leurs émissions. Il a fallu attendre 2005 pour que suffisamment d'États le ratifient et qu'il entre en vigueur.",
+      "Le texte a eu ses limites, les États-Unis ne l'ayant jamais ratifié et les grands pays émergents n'étant pas soumis à des objectifs. Mais il a posé les bases des marchés du carbone et ouvert la voie à l'accord de Paris de 2015, son successeur."
+     ],
+     "sources": [
+      {
+       "nom": "SBS Français",
+       "url": "https://www.sbs.com.au/language/french/fr/podcast-episode/cest-arrive-un-11-decembre-1997-la-signature-du-protocole-de-kyoto/4oamf46y2"
+      },
+      {
+       "nom": "CCNUCC",
+       "url": "https://unfccc.int/fr/process-and-meetings/the-kyoto-protocol/what-is-the-kyoto-protocol"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Ven. 11 déc.",
+   "quoi": "Examen des motions de censure sur le budget de la Sécu ; Stade Français – Northampton (Champions Cup, 21 h) ; Auxerre – Toulouse (Ligue 1, 20 h 45)"
+  },
+  {
+   "quand": "Sam. 12 · 14 h",
+   "quoi": "Lions – Stade Toulousain (Champions Cup) ; PSG – Paris FC à 17 h 15 ; finale de la NBA Cup Spurs – Celtics"
+  },
+  {
+   "quand": "Dim. 13 · 20 h 45",
+   "quoi": "OL – OM (Ligue 1) ; Bordeaux-Bègles – Stormers à 16 h 15"
+  },
+  {
+   "quand": "Mer. 16 · 17 h",
+   "quoi": "Finale de la Coupe intercontinentale du PSG (M6, beIN Sports)"
+  },
+  {
+   "quand": "Jeu. 17 déc.",
+   "quoi": "Ouverture du sommet européen (17-18 déc.)"
+  },
+  {
+   "quand": "Ven. 18 déc.",
+   "quoi": "Lecture définitive attendue du budget de la Sécu à l'Assemblée"
+  }
+ ]
+}
