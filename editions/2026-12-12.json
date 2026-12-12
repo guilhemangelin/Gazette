@@ -1,0 +1,414 @@
+{
+ "date": "2026-12-12",
+ "numero": 8,
+ "genere_le": "2026-12-12T06:23:41+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 230,29",
+   "variation": "-0,37 %",
+   "note": "clôture vendredi ; -1,6 % sur la semaine"
+  },
+  {
+   "label": "Brent",
+   "valeur": "85,32 $",
+   "variation": "-5,5 %",
+   "note": "le baril dévisse sur les espoirs de paix au Proche-Orient et les craintes de ralentissement"
+  },
+  {
+   "label": "Effort budgétaire 2027",
+   "valeur": "58 Md€",
+   "variation": "+4 Md€",
+   "note": "Lecornu ajoute 4 milliards d'économies, objectif de déficit maintenu à 5 %"
+  },
+  {
+   "label": "Visiteurs Merlin Entertainments",
+   "valeur": "60 millions / an",
+   "variation": "",
+   "note": "l'empire des Legoland passe entièrement sous pavillon de la famille Lego"
+  }
+ ],
+ "une": {
+  "rubrique": "International",
+  "titre": "Trêve des fêtes : Zelensky dit oui au plan Trump",
+  "chapo": "Après un échange avec Vladimir Poutine, Donald Trump propose des cessez-le-feu pour Noël et le Nouvel An. Kiev soutient l'initiative, Moscou se dit attaché au dialogue à trois. Trois fenêtres sont sur la table.",
+  "corps": [
+   "La guerre en Ukraine pourrait connaître ses premières pauses de l'hiver. Après une conversation téléphonique avec Vladimir Poutine, Donald Trump a proposé une série de cessez-le-feu pour la période des fêtes. Selon les informations relayées vendredi, le président russe aurait accepté le principe d'une trêve de trois jours autour du Nouvel An, sans qu'une déclaration ferme du Kremlin vienne encore le confirmer.",
+   "Trois créneaux sont étudiés : du 24 au 26 décembre pour le Noël occidental, du 31 décembre au 2 janvier pour le passage à 2027, puis du 6 au 8 janvier pour le Noël orthodoxe. Le calendrier a été pensé pour parler aux deux camps, dont les populations célèbrent Noël à des dates différentes.",
+   "Volodymyr Zelensky a apporté son soutien vendredi 11 décembre sur X : « Le président américain a proposé un cessez-le-feu, et l'Ukraine le soutient ». Le président ukrainien espère que ces jours de calme ne seront pas une simple parenthèse, mais l'amorce d'une négociation vers une paix durable.",
+   "Côté russe, le porte-parole du Kremlin, Dmitri Peskov, a redit que le format de discussion à trois, entre Washington, Moscou et Kiev, restait à ses yeux « très précieux et nécessaire », en assurant que la position russe n'avait « pas changé du tout ». Autrement dit : Moscou accepte de parler et de suspendre les armes quelques jours, sans rien céder sur le fond. Reste à voir si la première fenêtre, dans moins de deux semaines, sera respectée sur le terrain."
+  ],
+  "sources": [
+   {
+    "nom": "Entrevue",
+    "url": "https://entrevue.fr/monde/guerres-et-conflits/ukraine-zelensky-favorable-a-une-treve-des-fetes-trois-fenetres-de-cessez/"
+   },
+   {
+    "nom": "Quartz (fr)",
+    "url": "https://fr.qz.com/zelenskyy-supports-holiday-ceasefire-plan-trump-call-121126"
+   },
+   {
+    "nom": "LaPresse",
+    "url": "https://ma.lapresse.it/etranger/2026/12/11/ukraine-kremlin-le-format-trilateral-des-negociations-est-precieux-et-necessaire/"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Assemblée nationale",
+     "titre": "Budget de la Sécu : Lecornu passe la censure… et dégaine un nouveau 49.3",
+     "chapo": "Les deux motions de la gauche ont été largement repoussées vendredi, faute du soutien du RN. Le gouvernement enchaîne aussitôt sur la suite du texte.",
+     "corps": [
+      "Le gouvernement a survécu sans trembler. Vendredi 11 décembre, la motion déposée par LFI, les Écologistes et les communistes n'a recueilli que 125 voix, celle des socialistes 172, loin des 288 nécessaires pour renverser Sébastien Lecornu. Le RN, satisfait de l'abandon de la désindexation partielle des pensions, n'a voté ni l'une ni l'autre.",
+      "Le débat a été vif : la gauche a dénoncé un texte trop proche des positions du RN, notamment le délai d'un an imposé à certains étrangers avant de toucher des prestations. Le Premier ministre a défendu un budget qui n'est, selon lui, pas « austéritaire », tout en reconnaissant un « chemin de crête » fragile. Il a annoncé dans la foulée un nouveau recours au 49.3 sur la deuxième partie du projet de loi de financement de la Sécurité sociale, ouvrant la voie à de nouvelles motions."
+     ],
+     "sources": [
+      {
+       "nom": "LCP",
+       "url": "https://lcp.fr/actualites/budget-de-la-securite-sociale-les-motions-de-censure-de-gauche-rejetees-par-l-assemblee"
+      }
+     ]
+    },
+    {
+     "surtitre": "Budget 2027",
+     "titre": "Quatre milliards d'économies de plus, mais des cadeaux sur les donations et le PTZ",
+     "chapo": "L'effort budgétaire grimpe à 58 milliards d'euros. La croissance attendue pour 2027 est divisée par deux.",
+     "corps": [
+      "Sébastien Lecornu a annoncé jeudi 4 milliards d'euros d'économies supplémentaires, ce qui porte l'effort total du budget 2027 à 58 milliards, contre 54 jusqu'ici. L'objectif d'un déficit public à 5 % du PIB l'an prochain est maintenu, mais la prévision de croissance est ramenée de 1 % à 0,5 %.",
+      "En parallèle, l'exécutif assouplit deux dispositifs : le plafond des dons familiaux exonérés passe à 70 000 euros (contre 31 865 aujourd'hui) et la limite d'âge de 80 ans pour le donateur disparaît ; le prêt à taux zéro s'ouvre aux moins de 35 ans qui achètent dans l'ancien, y compris en zone tendue. Le Premier ministre y voit « un vrai pacte entre générations ». Un séminaire gouvernemental se tient ce samedi."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama (AFP)",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/budget-2027-sebastien-lecornu-annonce-4-milliards-d-economies-supplementaires-mais-facilite-les-donations-et-le-ptz-31e255145dcd419aad59de5c0c3641dc"
+      }
+     ]
+    },
+    {
+     "surtitre": "Télévision",
+     "titre": "Miss France 2027 couronnée ce soir au Futuroscope",
+     "chapo": "Trente et une candidates se disputent la succession d'Hinaupoko Devèze, en direct sur TF1.",
+     "corps": [
+      "C'est le rendez-vous télévisé de décembre : l'élection de Miss France 2027 se déroule ce samedi 12 décembre au Futuroscope, près de Poitiers, en direct sur TF1. Trente et une candidates régionales sont en lice pour succéder à la Tahitienne Hinaupoko Devèze, couronnée il y a un an."
+     ],
+     "sources": [
+      {
+       "nom": "Série News",
+       "url": "https://www.serie-news.com/tnt/tf1/74972-miss-france-2027-sur-tf1-lelection-en-direct-du-futuroscope-le-12-decembre-24-11-2026/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Kremlin.",
+     "texte": "Dmitri Peskov juge toujours « précieux » le format de négociation à trois avec Washington et Kiev.",
+     "source": {
+      "nom": "LaPresse",
+      "url": "https://ma.lapresse.it/etranger/2026/12/11/ukraine-kremlin-le-format-trilateral-des-negociations-est-precieux-et-necessaire/"
+     }
+    },
+    {
+     "titre": "ADP.",
+     "texte": "Le groupe aéroportuaire a signé avec l'État son contrat de régulation économique pour 2027-2034 ; le titre a pris 2,9 %.",
+     "source": {
+      "nom": "ABC Bourse",
+      "url": "https://www.abcbourse.com/marches/l-europe-acheve-la-semaine-dans-le-rouge-les-petrolieres-au-tapis_707532"
+     }
+    },
+    {
+     "titre": "Stellantis.",
+     "texte": "Le constructeur renonce à vendre son usine canadienne de Brampton, avec à la clé jusqu'à 330 millions de dollars canadiens d'aides publiques sur trois ans.",
+     "source": {
+      "nom": "ABC Bourse",
+      "url": "https://www.abcbourse.com/marches/l-europe-acheve-la-semaine-dans-le-rouge-les-petrolieres-au-tapis_707532"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "Fusions & acquisitions",
+     "titre": "La famille Lego rachète tout Merlin, l'empire des Legoland",
+     "chapo": "Kirkbi reprend les 52,5 % de Merlin Entertainments détenus par Blackstone et le fonds de pension canadien CPP Investments. Prix non dévoilé.",
+     "corps": [
+      "Les briques retrouvent leurs parcs. Lego Holding, contrôlé par la holding familiale danoise Kirkbi, a annoncé vendredi le rachat des 52,5 % de Merlin Entertainments qu'il ne possédait pas encore : 32 % détenus par Blackstone et 15,5 % par CPP Investments. Le montant n'a pas été communiqué ; la finalisation est attendue au premier semestre 2027.",
+      "Merlin, c'est onze Legoland, Madame Tussauds, Sea Life, le London Eye ou Alton Towers : 131 attractions dans 22 pays et plus de 60 millions de visiteurs par an. Mais l'ensemble est lourdement endetté : 3,85 milliards de livres de dette externe nette fin 2025, une perte nette de 406 millions de livres l'an dernier et une dépréciation de 262 millions sur Madame Tussauds, pour 2 milliards de livres de chiffre d'affaires.",
+      "Angle intégration : l'enjeu n'est pas tant de fusionner que de recentrer. Avec un actionnaire unique et patient, Kirkbi peut alléger le levier, arbitrer entre la marque Legoland, qui tire la croissance notamment en Amérique du Nord, et des actifs moins alignés comme Madame Tussauds, puis aligner pleinement licence, contenus et parcs sous une même gouvernance."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama (Reuters)",
+       "url": "https://boursorama.com/bourse/actualites/la-famille-proprietaire-de-lego-acquiert-la-totalite-de-merlin-entertainments-33aafa6211d13c43f14cf6b6e598af28"
+      },
+      {
+       "nom": "Skift",
+       "url": "https://skift.com/2026/12/11/legos-owners-buy-merlin-taking-full-control-of-a-struggling-theme-park-empire/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech & IA",
+     "titre": "Macron veut faire de Mistral AI un « bien public européen »",
+     "chapo": "Devant l'École de guerre, le chef de l'État appelle l'Europe à garantir financement et débouchés au champion français de l'IA.",
+     "corps": [
+      "Jeudi 10 décembre, pour les 150 ans de l'École de guerre, Emmanuel Macron a demandé aux Européens de « faire bloc » derrière Mistral AI, présentée comme le meilleur espoir du continent pour atteindre un modèle d'IA de frontière, face aux États-Unis et à la Chine. Il plaide pour que l'Europe sécurise son financement et lui ouvre des marchés, notamment publics, en échange d'une approche souveraine.",
+      "Pour les entreprises, le message rejoint un mouvement de fond : les éditeurs comme SAP ouvrent leurs ERP aux agents IA tiers tout en gardant la main sur les données et les processus, avec une passerelle de contrôle annoncée pour le premier trimestre 2027. Le choix du modèle, et de sa souveraineté, devient un sujet d'architecture autant que de politique industrielle."
+     ],
+     "sources": [
+      {
+       "nom": "Bourse Direct (AFP)",
+       "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/macron-appelle-l-europe-a-soutenir-mistral-ai-bien-public-europeen-afp-8208961cf16809d7d515c88e6718ba6d9bf55eb1"
+      },
+      {
+       "nom": "InformatiqueNews",
+       "url": "https://www.informatiquenews.fr/sap-ouvre-portes-de-son-erp-aux-agents-ia-251064"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Semaine rouge à Paris, le pétrole plonge",
+     "chapo": "Le CAC 40 finit à 8 230,29 points vendredi et cède 1,6 % sur la semaine. Les pétrolières trinquent.",
+     "corps": [
+      "Nouvelle séance de repli (-0,37 %) pour l'indice parisien, toujours plombé par les doutes sur la rentabilité des investissements dans l'IA et la fermeté de la Fed. La suspension par le britannique Nscale d'un grand projet de centre de données aux États-Unis, faute de financement, a pesé sur les valeurs du secteur.",
+      "Le Brent a chuté de 5,5 % à 85,32 dollars, sur fond de craintes de ralentissement et d'espoirs de détente au Proche-Orient. TotalEnergies (-4,6 %), Vallourec (-5,8 %) et Viridien (-6,6 %) ferment la marche, quand Ubisoft (+9,9 %) poursuit sur sa lancée et Aravel Group, ex-Air France-KLM, profite de la baisse du kérosène (+7,2 %)."
+     ],
+     "sources": [
+      {
+       "nom": "ABC Bourse",
+       "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-termine-a-nouveau-en-repli-vendredi-et-perd-1-6-sur_707529"
+      },
+      {
+       "nom": "ABC Bourse",
+       "url": "https://www.abcbourse.com/marches/l-europe-acheve-la-semaine-dans-le-rouge-les-petrolieres-au-tapis_707532"
+      },
+      {
+       "nom": "Moneyvox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111693/sale-fin-de-semaine-pour-le-cac-40-le-journal-de-la-bourse-du-vendredi-11-decembre-2026"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Altria & Japan Tobacco – Imperial Brands",
+     "texte": "Selon Nikkei Asia, les deux cigarettiers préparent une offre conjointe sur le britannique, qui gagne 3,3 % ; JT prendrait les États-Unis, Altria l'Europe.",
+     "source": {
+      "nom": "BFM Bourse",
+      "url": "https://www.tradingsat.com/actualites/informations-societes/imperial-brands-susciterait-la-convoitise-de-japan-tobacco-et-d-altria-1175481.html"
+     }
+    },
+    {
+     "titre": "BNP Paribas – Cetelem Espagne",
+     "texte": "BNP Paribas renonce à céder sa filiale espagnole de crédit à la consommation : les offres de CaixaBank et ING étaient sous le milliard d'euros espéré.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-8559433711e8d419b454d0cedc119dfe"
+     }
+    },
+    {
+     "titre": "Messer – Lhyfe",
+     "texte": "L'industriel allemand des gaz investit 21 millions d'euros pour 30 % de quatre sites de production d'hydrogène vert de Lhyfe, avec un contrat d'achat de dix ans.",
+     "source": {
+      "nom": "Moneyvox",
+      "url": "https://www.moneyvox.fr/bourse/actualites/111693/sale-fin-de-semaine-pour-le-cac-40-le-journal-de-la-bourse-du-vendredi-11-decembre-2026"
+     }
+    },
+    {
+     "titre": "SMSP – Koniambo Nickel",
+     "texte": "La société minière calédonienne reprend les 49 % de Glencore dans l'usine du Nord, à l'arrêt, premier pas vers un éventuel redémarrage.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-84a144eb5e9465223196e1706a692f3d"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "OM",
+     "titre": "OL – OM : l'Olympico avec un doute sur Hojbjerg",
+     "chapo": "Dimanche à 20 h 45 au Groupama Stadium, les Marseillais tentent de confirmer leur belle série. Le milieu danois, absent jeudi, reste incertain.",
+     "corps": [
+      "Accroché par le Celta Vigo (1-1) jeudi en Ligue Europa, l'OM doit vite basculer sur l'Olympico de la 14e journée. Les Marseillais arrivent avec sept victoires lors de leurs huit derniers matchs de championnat et deux rencontres de L1 sans encaisser de but. Pierre-Emile Hojbjerg, qui a eu un problème la veille du Celta, sera évalué ce samedi à l'entraînement ; Amine Gouiri, ancien Lyonnais, en est déjà à neuf buts.",
+      "En face, l'OL de Carlos Vicens se cherche encore et doit composer avec plusieurs absents. Bruno Genesio, lui, n'a pas un bilan flatteur à Décines : une seule victoire en quatre visites en Ligue 1 depuis son départ de Lyon en 2019. Vendredi, Auxerre a arraché le nul face à Toulouse (1-1)."
+     ],
+     "sources": [
+      {
+       "nom": "Football Club de Marseille",
+       "url": "https://www.footballclubdemarseille.fr/om-actualites/om-olympico-haute-tension-confirmer-dynamique-marseillaise.html"
+      },
+      {
+       "nom": "Footeo",
+       "url": "https://news.footeo.com/2026/12/11/om-un-cadre-de-bruno-genesio-plus-quincertain-pour-de-deplacement-a-lyon-19911"
+      },
+      {
+       "nom": "Lyon Foot",
+       "url": "https://www.lyonfoot.com/article/15096/ol-om-quand-bruno-genesio-revient-a-lyon-que-se-passe-t-il"
+      },
+      {
+       "nom": "Eurosport",
+       "url": "https://www.eurosport.fr/football/ligue-1/2026-2027/aj-auxerre-toulouse-fc_mtc21875724/live-commentary.shtml"
+      }
+     ]
+    },
+    {
+     "surtitre": "Rugby",
+     "titre": "Champions Cup : le Stade Français sombre encore, Toulouse en Afrique du Sud",
+     "chapo": "Battus 31-38 par Northampton, les Parisiens sauvent le bonus défensif. Dupont, capitaine, mène le Stade Toulousain à Johannesburg ce samedi.",
+     "corps": [
+      "Dix essais à Jean-Bouin et une deuxième défaite en deux matchs : le Stade Français s'est incliné 31-38 face aux Saints vendredi, malgré un doublé de Leota. Les deux essais d'Hutchinson en six minutes ont fait la différence ; la pénalité finale de Louis Carbonel rapporte un bonus défensif, premier point européen des Parisiens après la gifle subie chez les Bulls (56-20). La qualification paraît compromise.",
+      "Ce samedi à 14 h, le Stade Toulousain défie les Lions à l'Ellis Park avec Antoine Dupont titulaire et capitaine, Thomas Ramos à l'ouverture et Anthony Jelonch replacé en deuxième ligne. Romain Ntamack est absent."
+     ],
+     "sources": [
+      {
+       "nom": "Rugbyscope",
+       "url": "https://www.rugbyscope.fr/champions-cup-le-stade-francais-sincline-face-a-northampton-mais-arrache-le-bonus-defensif/"
+      },
+      {
+       "nom": "beIN Sports",
+       "url": "https://www.beinsports.com/fr-fr/rugby/champions-cup/articles-video/champions-cup-le-stade-fran%C3%A7ais-encore-d%C3%A9fait-par-les-saints-2026-12-11"
+      },
+      {
+       "nom": "Le Rugbynistère",
+       "url": "https://www.lerugbynistere.fr/news/titulaire-et-capitaine-antoine-dupont-guidera-le-stade-toulousain-face-aux-lions-en-afrique-du-sud-la-composition-de-toulouse/"
+      }
+     ]
+    },
+    {
+     "surtitre": "NBA",
+     "titre": "Wembanyama impuissant, Boston s'offre la NBA Cup",
+     "chapo": "Les Celtics battent les Spurs 94-84 en finale. Le Français signe 30 points et 14 rebonds, mais San Antonio échoue encore.",
+     "corps": [
+      "Pour la deuxième année de suite, les Spurs repartent bredouilles de la finale de la NBA Cup. Victor Wembanyama, incertain en début de semaine à cause d'un genou, a tenu sa place avec 30 points et 14 rebonds, mais son équipe a manqué d'adresse. Côté Boston, Paul George (22 points) et Derrick White (19) ont fait la différence, et Jayson Tatum a compilé 14 points, 18 rebonds et 7 passes."
+     ],
+     "sources": [
+      {
+       "nom": "KSAT (AP)",
+       "url": "https://www.ksat.com/sports/2026/12/12/celtics-deny-victor-wembanyama-in-another-trophy-bid-top-spurs-94-84-for-nba-cup-title/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Ligue 1, samedi :",
+     "texte": "PSG – Paris FC à 17 h 15 ; Nice – Lens et Angers – Strasbourg à 20 h 45.",
+     "source": {
+      "nom": "Quel Match Ce Soir",
+      "url": "https://www.quelmatchcesoir.fr/guides/programme-foot-week-end-11-13-decembre-2026"
+     }
+    },
+    {
+     "titre": "Ligue 1, dimanche :",
+     "texte": "Rennes – Monaco à 17 h 15, OL – OM à 20 h 45.",
+     "source": {
+      "nom": "Quel Match Ce Soir",
+      "url": "https://www.quelmatchcesoir.fr/guides/programme-foot-week-end-11-13-decembre-2026"
+     }
+    },
+    {
+     "titre": "Champions Cup, dimanche :",
+     "texte": "Bordeaux-Bègles reçoit les Stormers à 16 h 15.",
+     "source": {
+      "nom": "AllRugby",
+      "url": "https://www.allrugby.com/news/champions-cup-2027-j2-compos-3938.html"
+     }
+    },
+    {
+     "titre": "Coupe intercontinentale, mercredi 16 :",
+     "texte": "Finale du PSG à 17 h, sur M6 et beIN Sports.",
+     "source": {
+      "nom": "Quel Match Ce Soir",
+      "url": "https://www.quelmatchcesoir.fr/guides/programme-foot-week-end-11-13-decembre-2026"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "12 décembre 1901 : trois points en Morse traversent l'Atlantique",
+     "chapo": "Il y a 125 ans, Guglielmo Marconi captait à Terre-Neuve un signal envoyé de Cornouailles. La radio venait de franchir un océan.",
+     "corps": [
+      "Ce jour-là, le jeune Italien de 27 ans réussit la première transmission radio transatlantique : un message émis depuis sa station de Poldhu, en Cornouailles, est capté à Saint-Jean de Terre-Neuve. Le signal est minimaliste — la lettre S en Morse, soit trois brèves — mais il démontre que les ondes peuvent suivre la courbure de la Terre sur des milliers de kilomètres.",
+      "Marconi s'appuyait sur les travaux d'autres pionniers, dont le Français Édouard Branly et son radioconducteur ; la paternité de la radio reste d'ailleurs disputée avec Nikola Tesla. Il recevra le prix Nobel de physique en 1909. Et cinq ans après l'exploit de Terre-Neuve, en 1906, une conférence à Berlin adoptera un autre signal en trois lettres promis à la célébrité : SOS."
+     ],
+     "sources": [
+      {
+       "nom": "Herodote.net",
+       "url": "https://www.herodote.net/12_decembre_1901-evenement-19011212.php"
+      },
+      {
+       "nom": "L'Encyclopédie canadienne",
+       "url": "https://www.thecanadianencyclopedia.ca/fr/article/guglielmo-marconi"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "Les canards vernis de Lego : « Seul le meilleur est assez bon »",
+     "chapo": "Au moment où la famille Lego rachète ses parcs, retour sur la leçon de qualité qui a forgé l'entreprise de Billund.",
+     "corps": [
+      "Dans les années 1930, à Billund, au Danemark, le menuisier Ole Kirk Christiansen fabrique des jouets en bois. Son fils Godtfred, adolescent, livre à la gare deux caisses de canards en bois destinés à la coopérative danoise. Fier de lui, il annonce à son père avoir économisé en ne passant que deux couches de vernis au lieu de trois. Réponse d'Ole : il retourne chercher les caisses, passe la dernière couche, remballe et réexpédie, même s'il doit y passer la nuit. Godtfred grave ensuite sur des panneaux de bois la devise maison : « Seul le meilleur est assez bon ».",
+      "La nuance : l'histoire est avérée au sens où elle vient de Godtfred lui-même, qui la racontait comme un souvenir fondateur, et le groupe Lego la reprend dans son histoire officielle. Mais elle n'est connue que par ce témoignage, sans date précise ni document d'époque, et les détails varient selon les versions (gare ferroviaire ou non, nuit blanche ou non). C'est un récit d'entreprise, sincère mais forcément un peu poli par la mémoire. Quant au nom LEGO, contraction du danois « leg godt » (« joue bien »), il ne sera adopté qu'à la fin de 1935.",
+      "Quand la placer : en réunion de projet, quand quelqu'un propose de rogner sur la qualité pour tenir un délai ou un budget, ou lors d'une revue post-intégration. Phrase prête à dire : « Chez Lego, le fondateur a renvoyé son fils revernir toute une livraison de canards parce qu'il avait sauté une couche. Économiser une couche aujourd'hui, c'est souvent repayer toute la livraison demain. »"
+     ],
+     "sources": [
+      {
+       "nom": "LEGO Group – Histoire",
+       "url": "https://www.lego.com/en-gb/history/articles/b-the-beginning-of-the-lego-group"
+      },
+      {
+       "nom": "LEGO Group – Godtfred Kirk Christiansen",
+       "url": "https://lego.com/en-gb/history/articles/a-godtfred-kirk-christiansen"
+      },
+      {
+       "nom": "La Libre Belgique",
+       "url": "https://www.lalibre.be/lifestyle/magazine/2025/12/07/comment-un-village-du-jutland-a-bati-lempire-lego-immersion-dans-les-coulisses-dune-legende-du-jouet-MT6UIRP47RGBFBS6HTGOXSXGGE/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Sam. 12 · 14 h",
+   "quoi": "Lions – Stade Toulousain (Champions Cup) ; PSG – Paris FC à 17 h 15 ; élection de Miss France 2027 sur TF1 en soirée"
+  },
+  {
+   "quand": "Dim. 13 · 20 h 45",
+   "quoi": "OL – OM (Ligue 1) ; Bordeaux-Bègles – Stormers à 16 h 15"
+  },
+  {
+   "quand": "Mer. 16 · 17 h",
+   "quoi": "Finale de la Coupe intercontinentale du PSG (M6, beIN Sports)"
+  },
+  {
+   "quand": "Jeu. 17 déc.",
+   "quoi": "Ouverture du sommet européen (17-18 déc.)"
+  },
+  {
+   "quand": "Ven. 18 déc.",
+   "quoi": "Lecture définitive attendue du budget de la Sécu à l'Assemblée"
+  },
+  {
+   "quand": "24-26 déc.",
+   "quoi": "Première fenêtre de trêve des fêtes envisagée en Ukraine"
+  }
+ ]
+}
