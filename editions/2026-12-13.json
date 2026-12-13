@@ -1,0 +1,405 @@
+{
+ "date": "2026-12-13",
+ "numero": 9,
+ "genere_le": "2026-12-13T06:19:20+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 230,29",
+   "variation": "-0,4 %",
+   "note": "dernière séance (vendredi) ; -1,4 % sur la semaine avant la BCE de jeudi"
+  },
+  {
+   "label": "Effort budgétaire belge",
+   "valeur": "10 Md€",
+   "variation": "",
+   "note": "économies à trouver d'ici 2029 : faute d'accord, Bart De Wever a démissionné"
+  },
+  {
+   "label": "Échange de prisonniers",
+   "valeur": "3 404",
+   "variation": "",
+   "note": "1 702 de chaque côté entre Kiev et Moscou, envisagé les 15 et 16 décembre"
+  },
+  {
+   "label": "Prêts IA garantis pour les PME",
+   "valeur": "130 M€",
+   "variation": "",
+   "note": "effet de levier attendu des 27,5 M€ du fonds de garantie France Num"
+  }
+ ],
+ "une": {
+  "rubrique": "International",
+  "titre": "Belgique : Bart De Wever jette l'éponge, le gouvernement tombe sur le budget",
+  "chapo": "Faute d'accord entre ses cinq partenaires sur près de 10 milliards d'économies, le Premier ministre belge a remis samedi sa démission au roi Philippe, qui l'a cette fois acceptée. Le royaume replonge dans les affaires courantes.",
+  "corps": [
+   "Le scénario que Bart De Wever avait réussi à repousser en novembre s'est finalement imposé. Samedi 12 décembre, après un nouvel échec des négociations budgétaires, le Premier ministre nationaliste flamand (N-VA) a présenté sa démission au roi Philippe. Au terme d'un entretien de près de deux heures, le Palais a fait savoir que le souverain l'acceptait. Le gouvernement est désormais chargé d'expédier les affaires courantes.",
+   "Au cœur du blocage : la trajectoire des finances publiques. Avec un déficit supérieur à 5 % du PIB, la coalition devait trouver environ 10 milliards d'euros d'ici 2029. Les libéraux francophones du MR voulaient limiter au maximum les nouvelles recettes, quand les socialistes flamands de Vooruit réclamaient un effort fiscal accru des hauts revenus et la préservation de l'indexation automatique des salaires. Dans un message à ses partenaires relayé par Le Soir, De Wever a reconnu qu'aucun « accord de principe » n'avait pu être trouvé la veille.",
+   "La chute n'est pas une surprise totale. Début novembre, le chef du gouvernement avait déjà proposé de partir ; le roi avait refusé et De Wever s'était donné jusqu'à la fin de l'année pour boucler un budget. La coalition, qui réunit N-VA, CD&V, Vooruit, MR et Les Engagés, n'aura donc pas tenu deux ans : il avait fallu environ sept mois après les élections de juin 2024 pour la former.",
+   "La suite reste floue : nouvelle majorité, gouvernement de transition ou retour aux urnes, rien n'est tranché. Le parallèle avec Paris saute aux yeux : de l'autre côté de la frontière, un autre exécutif fragile tente lui aussi de faire passer des économies sans majorité solide. Pour les marchés, la Belgique ajoute une source d'instabilité dans une zone euro où la BCE s'apprête à relever ses taux."
+  ],
+  "sources": [
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/12/belgique-le-premier-ministre-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire"
+   },
+   {
+    "nom": "La Libre Belgique (AFP)",
+    "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/chute-du-gouvernement-belge-faute-daccord-sur-le-budget-AJYN36WY4ZA5NL7T46POKBLGT4/"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Serbie",
+     "titre": "Explosions en chaîne dans une usine d'armement près de Belgrade",
+     "chapo": "Au moins onze morts et près de 1 800 personnes venues se faire soigner : la Serbie décrète trois jours de deuil national.",
+     "corps": [
+      "Les explosions ont commencé tôt samedi matin dans l'usine Prva Iskra, un site de l'industrie de défense installé à Barič, aux portes de Belgrade. Selon les autorités, au moins onze personnes ont été tuées, dont un sapeur-pompier d'Obrenovac, et le bilan pourrait encore s'alourdir. Plus de 1 600 personnes ont sollicité une aide médicale, le Premier ministre par intérim Djuro Macut évoquant même un chiffre supérieur à 1 700.",
+      "Tout le village de Barič a été évacué, l'incendie menaçant d'atteindre une partie du site où sont stockées des centaines de tonnes d'explosifs. L'origine du drame n'est pas établie : erreur humaine, défaillance technique ou sabotage, aucune piste n'est écartée, et le ministre de la Défense Bratislav Gašić a promis une enquête complète. Trois jours de deuil national ont été décrétés."
+     ],
+     "sources": [
+      {
+       "nom": "Euronews",
+       "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
+      },
+      {
+       "nom": "Boursorama (AFP)",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/ukraine-25-morts-dans-des-frappes-russes-treves-de-noel-en-discussion-309b6fd2515cbaa13222b6fff5052108"
+      }
+     ]
+    },
+    {
+     "surtitre": "Espagne",
+     "titre": "Puigdemont rentre en Catalogne après neuf ans d'exil",
+     "chapo": "L'ancien président indépendantiste a été accueilli par des milliers de partisans puis ovationné au Parlement de Barcelone.",
+     "corps": [
+      "Carles Puigdemont a quitté Bruxelles samedi matin pour Barcelone, où il a atterri peu après 10 heures. Après une traversée à pied du parc de la Ciutadella, au milieu de milliers de sympathisants, il a fait son entrée au Parlement catalan vers midi, reçu par le président de l'assemblée Josep Rull. Les anciens présidents Pujol, Mas, Torra et Aragonès étaient là, tout comme Oriol Junqueras.",
+      "Les indépendantistes (Junts, ERC, CUP) et les Comuns étaient présents ; les socialistes du PSC, le PP et Vox ont boudé la cérémonie. Le président de la Generalitat, le socialiste Salvador Illa, doit le recevoir à une date non fixée. Une page se tourne, neuf ans après le référendum de 2017 qui l'avait poussé à fuir en Belgique."
+     ],
+     "sources": [
+      {
+       "nom": "Catalan News",
+       "url": "https://www.catalannews.com/politics/item/carles-puigdemont-returns-to-catalonia-december-12-2026"
+      },
+      {
+       "nom": "Euronews",
+       "url": "https://fr.euronews.com/video/2026/12/12/linfo-du-jour-12-decembre-2026-soir"
+      }
+     ]
+    },
+    {
+     "surtitre": "Union européenne",
+     "titre": "Von der Leyen fixe sa date de départ : ce sera 2029",
+     "chapo": "La présidente de la Commission exclut un troisième mandat. La course à sa succession est lancée, avec trois ans d'avance.",
+     "corps": [
+      "Ursula von der Leyen ne briguera pas de troisième mandat à la tête de la Commission européenne. Elle l'a annoncé jeudi 10 décembre lors d'un événement organisé par Politico, en expliquant avoir besoin de plus de temps pour sa famille. Son second mandat s'achève le 31 octobre 2029.",
+      "Les traités ne limitent pourtant pas le nombre de mandats. Son successeur sera proposé par le Conseil européen, puis validé par le Parlement. L'annonce intervient à quelques jours du sommet européen des 17 et 18 décembre."
+     ],
+     "sources": [
+      {
+       "nom": "Toute l'Europe",
+       "url": "https://www.touteleurope.eu/institutions/il-est-temps-de-passer-a-autre-chose-ursula-von-der-leyen-ne-briguera-pas-de-troisieme-mandat/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Ukraine.",
+     "texte": "Au moins 25 civils ont été tués vendredi à Zaporijjia par deux frappes russes sur un bus et un taxi collectif, et une voiture piégée a tué quatre personnes, dont trois officiers, à Kiev. Le Kremlin confirme deux courtes trêves (31 déc.-2 janv. et 6-8 janv.) et un échange de 3 404 prisonniers.",
+     "source": {
+      "nom": "La Libre Belgique (AFP)",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/ukraine-25-morts-dans-des-frappes-russes-a-zaporijjia-quatre-dans-un-attentat-a-kiev-K7BLYPT7WJBGFERIGKTEMBLRRM/"
+     }
+    },
+    {
+     "titre": "Miss France.",
+     "texte": "Shana Mendes, Miss Nord-Pas-de-Calais, 19 ans, étudiante en langues étrangères, a été élue Miss France 2027 samedi soir à l'Arena Futuroscope. Miss Côte d'Azur est première dauphine.",
+     "source": {
+      "nom": "HuffPost via Yahoo Actualités",
+      "url": "https://fr.news.yahoo.com/sport/miss-france-2027-shana-mendes-235606462.html"
+     }
+    },
+    {
+     "titre": "Médias.",
+     "texte": "Une manifestation nationale contre CNews est partie samedi des Invalides vers Javel, à l'appel du collectif Désarmer Bolloré, pour demander à l'Arcom de retirer sa fréquence TNT. Des rassemblements étaient aussi prévus à Marseille.",
+     "source": {
+      "nom": "Sortiraparis",
+      "url": "https://www.sortiraparis.com/en/news/in-paris/articles/360928-protest-against-cnews-in-paris-this-saturday-december-12-route-revealed"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "Fusions & acquisitions",
+     "titre": "Rossel boucle le rachat de Sud Ouest et devient n°3 de la presse régionale",
+     "chapo": "Le groupe belge prend 80 % du quotidien bordelais et, dans la foulée, 100 % de 20 Minutes. Un nouvel ensemble d'environ 400 millions d'euros de chiffre d'affaires.",
+     "corps": [
+      "C'est fait depuis jeudi 10 décembre : Rossel détient désormais 80 % du groupe Sud Ouest, racheté à la famille Lemoine, actionnaire depuis 1944. Les 20 % restants demeurent entre les mains des sociétés de salariés. Le prix n'a pas été communiqué. L'opération, entrée en négociations exclusives début septembre, avait reçu le feu vert sans condition de l'Autorité de la concurrence le 24 novembre.",
+      "Quelques jours plus tôt, le groupe belge avait aussi racheté à SIPA Ouest-France ses 50 % de 20 Minutes, dont il devient seul propriétaire. Avec environ 400 millions d'euros de chiffre d'affaires, Rossel se hisse au troisième rang de la presse régionale française, derrière SIPA Ouest-France (525 M€) et EBRA (479 M€).",
+      "Angle intégration : la logique est d'abord commerciale, avec une offre publicitaire unique mêlant audiences locales et nationales. Le vrai test sera de mutualiser régie, outils numériques et fonctions support entre titres aux cultures très différentes, sans fragiliser des rédactions dont l'ancrage local fait la valeur."
+     ],
+     "sources": [
+      {
+       "nom": "Business Times",
+       "url": "https://business-times.fr/rossel-sud-ouest-rachat-finalise-20-minutes/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech & IA",
+     "titre": "« Osez l'IA » : l'État garantit 130 millions de prêts aux PME",
+     "chapo": "Bercy mobilise l'intégralité du fonds de garantie France Num pour lever le frein du financement des projets d'IA dans les petites entreprises.",
+     "corps": [
+      "Roland Lescure, ministre de l'Économie, et Anne Le Hénanff, ministre déléguée à l'IA et au Numérique, ont détaillé le dispositif : les 27,5 millions d'euros du fonds de garantie France Num serviront à couvrir une partie du risque des banques sur les prêts destinés à des investissements en intelligence artificielle. Effet de levier visé : plus de 130 millions d'euros de crédits pour les entreprises de moins de 250 salariés, sur des durées de deux à cinq ans, à partir du premier trimestre 2027.",
+      "La mesure s'ajoute à d'autres briques du plan « Osez l'IA » : 2 000 diagnostics « Data IA » menés par Bpifrance sur deux ans, trois nouvelles promotions d'accélérateurs IA d'ici fin 2027 et un objectif de 80 % de PME et ETI équipées en 2030. Pour les projets de transformation (ERP augmenté, automatisation de la finance, agents IA), la question du financement des premiers pilotes trouve ainsi une réponse bancaire classique."
+     ],
+     "sources": [
+      {
+       "nom": "Les Petites Affiches",
+       "url": "https://www.petitesaffiches.fr/actualites,069/economie,045/ia-en-entreprise-l-etat-mobilise,48231.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Après la Fed, la BCE : une semaine décisive pour les taux",
+     "chapo": "Le CAC 40 a cédé 1,4 % en cinq séances. Jeudi, Francfort devrait à son tour relever ses taux d'un quart de point.",
+     "corps": [
+      "La Bourse de Paris a fini la semaine sur un nouveau recul vendredi (-0,4 %, à 8 230,29 points), plombée par TotalEnergies dans le sillage d'un pétrole en chute libre. Sur la semaine, Accor, Thales et Safran ont tiré leur épingle du jeu, quand TotalEnergies, Hermès et Air Liquide ont perdu près de 5 % chacun.",
+      "Tous les regards se tournent désormais vers jeudi 17 décembre : la BCE annoncera sa décision à 14 h 15, une semaine après la hausse de la Fed (fourchette portée à 4,00-4,25 %). Le marché anticipe un relèvement de 25 points de base, alors que l'inflation de la zone euro atteint 3,1 %. La Banque d'Angleterre et la Banque de Norvège se prononcent le même jour, la Banque du Japon vendredi."
+     ],
+     "sources": [
+      {
+       "nom": "Upside",
+       "url": "https://www.upside24.com/articles/semaine-cac-40-totalenergies-perd-avec-brent"
+      },
+      {
+       "nom": "ABC Bourse",
+       "url": "https://www.abcbourse.com/marches/newsContent/707529"
+      },
+      {
+       "nom": "ABC Bourse – agenda",
+       "url": "https://www.abcbourse.com/marches/agenda-du-14-au-18-decembre-apres-la-fed-c-est-au-tour-de-la-bce-de-monter-sur_707526"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Apollo et CVC – Melrose",
+     "texte": "Les deux fonds étudient séparément le rachat de certaines activités aéronautiques du britannique Melrose Industries, selon le Financial Times.",
+     "source": {
+      "nom": "Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-8559433711e8d419b454d0cedc119dfe"
+     }
+    },
+    {
+     "titre": "Chevron – West Qurna 2",
+     "texte": "Le pétrolier américain récupère la participation de Lukoil dans ce champ géant irakien ; les discussions avec Bagdad se poursuivent.",
+     "source": {
+      "nom": "Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-8559433711e8d419b454d0cedc119dfe"
+     }
+    },
+    {
+     "titre": "MMG – Anglo American",
+     "texte": "Le minier sino-australien envisage de revendre jusqu'à un tiers des actifs de nickel brésiliens d'Anglo American pour satisfaire Bruxelles.",
+     "source": {
+      "nom": "Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-8559433711e8d419b454d0cedc119dfe"
+     }
+    },
+    {
+     "titre": "Bausch Health – Vanda",
+     "texte": "Le canadien a soumis une proposition non engageante à 7 dollars par action en numéraire pour le laboratoire américain.",
+     "source": {
+      "nom": "Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-83cf886d12419c695d13d26e54e13dba"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "OM",
+     "titre": "OL – OM : l'Olympico pour garder la deuxième place au chaud",
+     "chapo": "Deuxième avec 24 points, l'OM se déplace ce soir (20 h 45) chez un Lyon quatrième à une longueur. Gouiri retrouve son club formateur.",
+     "corps": [
+      "Le dernier rendez-vous de l'année en Ligue 1 a des allures de sommet. Ce dimanche à 20 h 45, au Groupama Stadium, l'OM de Bruno Genesio (24 points) défie l'OL de Carlos Vicens (23 points). Les Marseillais arrivent avec deux succès sans encaisser de but en championnat, à Auxerre (2-0) puis face à Nice (1-0), mais aussi avec le nul de jeudi contre le Celta Vigo en Ligue Europa (1-1). Lyon reste sur une victoire contre Troyes (2-1) en championnat et un nul (2-2) face à l'Union Saint-Gilloise en Europe.",
+      "Côté infirmerie, Cornelius et Emerson sont forfaits et Pierre-Emile Højbjerg reste incertain, Kondogbia se tenant prêt. Lyon doit composer avec une longue liste d'absents, dont Morton, Sulc et Openda. L'arme olympienne s'appelle Amine Gouiri, passé par le centre de formation lyonnais et auteur de neuf buts en treize journées.",
+      "L'enjeu est clair : avec le succès du PSG samedi, Paris compte onze points d'avance sur l'OM, qui doit gagner pour rester seul dauphin à la trêve. L'historique est serré (44 victoires lyonnaises, 42 marseillaises, 41 nuls), mais l'OM a remporté six des dix derniers duels, dont le dernier au Vélodrome en mars (3-2)."
+     ],
+     "sources": [
+      {
+       "nom": "But! Football Club",
+       "url": "https://www.butfootballclub.fr/1719611-pronostic-ol-om-13-12-prono-cotes-et-compos/"
+      },
+      {
+       "nom": "Football Club de Marseille",
+       "url": "https://www.footballclubdemarseille.fr/om-actualites/lyon-marseille-om-dynamique-olympico-13-decembre-2026.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ligue 1",
+     "titre": "Le PSG maîtrise le derby face au Paris FC",
+     "chapo": "Vitinha et Ndjantou ont réglé l'affaire avant la pause (2-0). Les Parisiens passent les fêtes en tête avec 35 points.",
+     "corps": [
+      "Le derby de la capitale n'a pas tenu la promesse d'un duel serré. Samedi, le PSG s'est imposé 2-0 face au Paris FC grâce à un penalty de Vitinha à la 10e minute, retiré après un premier arrêt, puis à Quentin Ndjantou juste avant la mi-temps (42e).",
+      "Leader avec 35 points en quatorze matches, le PSG ne retrouvera le championnat que le 3 janvier, à Lens. Le Paris FC reste bloqué à 24 points. Avant cela, les Parisiens disputent mercredi la finale de la Coupe intercontinentale."
+     ],
+     "sources": [
+      {
+       "nom": "But! Football Club",
+       "url": "https://www.butfootballclub.fr/1721149-psg-paris-fc-le-psg-soffre-le-derby-les-notes-des-parisiens/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Rugby",
+     "titre": "Toulouse dompte les Lions à Ellis Park",
+     "chapo": "Bonus offensif, quatre essais, un Ramos parfait : le Stade Toulousain enchaîne un deuxième succès en Champions Cup (28-7).",
+     "corps": [
+      "Après un départ retardé d'une vingtaine de minutes par un orage, les Toulousains ont fait la différence avant la pause à Johannesburg. Roumat, sur un coup de pied à suivre d'Antoine Dupont, puis Gourgues et Mauvaka ont marqué, Thomas Ramos transformant tout (4 sur 4 au total).",
+      "Les Lions ont réduit l'écart par Mahashe, mais Dupont a scellé le bonus offensif à huit minutes de la fin, malgré un carton jaune tardif pour Castro Ferreira. Deux matches, deux victoires : les Rouge et Noir sont bien lancés dans cette Champions Cup."
+     ],
+     "sources": [
+      {
+       "nom": "Rugby Scope",
+       "url": "https://www.rugbyscope.fr/champions-cup-toulouse-assure-lessentiel-et-repart-de-johannesburg-avec-le-bonus-offensif/"
+      },
+      {
+       "nom": "Vibrez Rugby",
+       "url": "https://vibrez-rugby.com/champions-cup-le-stade-toulousain-maitrise-les-lions-et-arrache-le-bonus-offensif/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Biathlon, samedi :",
+     "texte": "Au Grand-Bornand, Océane Michelon a pris la 3e place de la poursuite gagnée par Maren Kirkeeide ; chez les hommes, Éric Perrot, déclassé, termine 4e derrière le vainqueur Sturla Laegreid.",
+     "source": {
+      "nom": "Ouest-France",
+      "url": "https://www.ouest-france.fr/sport/biathlon/direct-biathlon-suivez-la-poursuite-hommes-de-la-troisieme-manche-de-coupe-du-monde-au-grand-bornand-en-live-da612b79-52e3-42f8-9b8f-9c80ed4397f7"
+     }
+    },
+    {
+     "titre": "Biathlon, dimanche :",
+     "texte": "Mass starts au Grand-Bornand : femmes à 12 h 15, hommes à 14 h 45 (La Chaîne L'Équipe, Eurosport).",
+     "source": {
+      "nom": "Animapro",
+      "url": "https://www.animapro.fr/actualites/biathlon-grand-bornand-coupe-du-monde-decembre-2026-programme-francais-tv.html"
+     }
+    },
+    {
+     "titre": "Ligue 1, dimanche :",
+     "texte": "Rennes – Monaco à 17 h 15, OL – OM à 20 h 45 (Ligue 1+).",
+     "source": {
+      "nom": "Quel Match Ce Soir",
+      "url": "https://www.quelmatchcesoir.fr/guides/programme-foot-week-end-11-13-decembre-2026"
+     }
+    },
+    {
+     "titre": "Champions Cup, dimanche :",
+     "texte": "Bordeaux-Bègles reçoit les Stormers à 16 h 15.",
+     "source": {
+      "nom": "AllRugby",
+      "url": "https://www.allrugby.com/news/champions-cup-2027-j2-compos-3938.html"
+     }
+    },
+    {
+     "titre": "Coupe intercontinentale, mercredi 16 :",
+     "texte": "Finale du PSG à 17 h, sur M6 et beIN Sports.",
+     "source": {
+      "nom": "Quel Match Ce Soir",
+      "url": "https://www.quelmatchcesoir.fr/guides/programme-foot-week-end-11-13-decembre-2026"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "13 décembre 1642 : Abel Tasman aperçoit la Nouvelle-Zélande",
+     "chapo": "Il y a 384 ans, un navigateur néerlandais devenait le premier Européen à voir les côtes néo-zélandaises. Il les baptisa « Staten Landt ».",
+     "corps": [
+      "Parti de Batavia (l'actuelle Jakarta) le 14 août 1642 avec 110 hommes répartis sur deux navires, le Heemskerck et le Zeehaen, Abel Tasman cherche un grand continent austral. Après avoir longé la Tasmanie, qu'il nomme terre de Van Diemen, il aperçoit vers midi, le 13 décembre, « une grande terre, haute et dressée », probablement au large de Punakaiki, sur la côte ouest de l'île du Sud.",
+      "Cinq jours plus tard, ses navires mouillent dans l'actuelle Golden Bay, où une rencontre violente avec des Māori tourne au drame. Tasman repart sans avoir posé le pied à terre. Il baptise le pays Staten Landt. Les dessins de l'artiste du bord, Isaack Gilsemans, sont les premières images européennes du pays."
+     ],
+     "sources": [
+      {
+       "nom": "NZ History (ministère de la Culture néo-zélandais)",
+       "url": "https://nzhistory.govt.nz/abel-tasman-sights-the-southern-alps-becoming-the-first-european-to-see-nz"
+      },
+      {
+       "nom": "Te Ara, encyclopédie de Nouvelle-Zélande",
+       "url": "https://teara.govt.nz/en/european-discovery-of-new-zealand/page-2?setlang=en"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "Drake et sa partie de boules : « Finir la partie, puis battre les Espagnols »",
+     "chapo": "Le 13 décembre 1577, Francis Drake quittait Plymouth pour son tour du monde. Onze ans plus tard naissait, sur la même rade, la légende du sang-froid absolu.",
+     "corps": [
+      "Juillet 1588, sur le Hoe, la colline qui domine le port de Plymouth. On annonce à Sir Francis Drake, vice-amiral de la flotte anglaise, que l'Invincible Armada vient d'être repérée au large des Cornouailles. Drake, en pleine partie de boules (le bowling sur gazon anglais), aurait répondu qu'on avait tout le temps de finir la partie, puis de battre les Espagnols. L'Armada sera effectivement défaite dans les semaines suivantes. Le corsaire n'en était pas à son coup d'essai : le 13 décembre 1577, il avait appareillé de Plymouth avec cinq navires et 164 marins pour un tour du monde achevé en septembre 1580.",
+      "La nuance : la scène n'est attestée par aucun témoignage fiable, rappellent les Royal Museums Greenwich. Le récit apparaît dans un ouvrage imprimé en 1624, Phoenix Britannicus, soit 36 ans après les faits, et les dates diffèrent selon les versions (19 ou 20 juillet). Si l'épisode est vrai, il a une explication très rationnelle : la marée et le vent empêchaient alors la flotte anglaise de quitter le port. Le flegme de Drake aurait donc été, avant tout, une lecture lucide de la situation.",
+      "Quand la placer : en réunion de crise, quand une mauvaise nouvelle tombe et que tout le monde veut agir dans la minute, ou quand une équipe s'affole avant d'avoir les éléments pour décider. Phrase prête à dire : « Quand on lui a annoncé l'Armada, Drake aurait fini sa partie de boules : la marée ne lui permettait pas de sortir. Avant de courir, vérifions si la marée nous laisse vraiment sortir. »"
+     ],
+     "sources": [
+      {
+       "nom": "Royal Museums Greenwich",
+       "url": "https://www.rmg.co.uk/discover/explore/sir-francis-drake-0"
+      },
+      {
+       "nom": "Visit Plymouth",
+       "url": "https://visitplymouth.co.uk/explore/sir-francis-drake"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Dim. 13 · 20 h 45",
+   "quoi": "OL – OM (Ligue 1) ; mass starts du Grand-Bornand à 12 h 15 et 14 h 45 ; Bordeaux-Bègles – Stormers à 16 h 15"
+  },
+  {
+   "quand": "Lun. 14 – mar. 15",
+   "quoi": "Sommet du G20 à Miami ; résultats d'Oracle lundi soir"
+  },
+  {
+   "quand": "15-16 déc.",
+   "quoi": "Échange de 3 404 prisonniers entre l'Ukraine et la Russie, date provisoire selon le Kremlin"
+  },
+  {
+   "quand": "Mer. 16 · 17 h",
+   "quoi": "Finale de la Coupe intercontinentale du PSG (M6, beIN Sports) ; PMI flash en zone euro le matin"
+  },
+  {
+   "quand": "Jeu. 17 · 14 h 15",
+   "quoi": "Décision de taux de la BCE (conférence de Lagarde à 14 h 45) ; ouverture du sommet européen (17-18 déc.)"
+  },
+  {
+   "quand": "Ven. 18 déc.",
+   "quoi": "Lecture définitive attendue du budget de la Sécu à l'Assemblée ; décision de la Banque du Japon"
+  }
+ ]
+}
