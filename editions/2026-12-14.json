@@ -1,0 +1,382 @@
+{
+ "date": "2026-12-14",
+ "numero": 10,
+ "genere_le": "2026-12-14T06:30:00+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 230,29",
+   "variation": "-0,4 %",
+   "note": "dernière séance (vendredi 11) ; -1,6 % sur la semaine"
+  },
+  {
+   "label": "Rachat de Rhythm par AstraZeneca",
+   "valeur": "10 Md$",
+   "variation": "",
+   "note": "montant évoqué par le Financial Times, environ 15 % au-dessus de la capitalisation"
+  },
+  {
+   "label": "Carnet de commandes d'Oracle",
+   "valeur": "664 Md$",
+   "variation": "",
+   "note": "fin du 1er trimestre fiscal ; résultats du 2e trimestre ce soir"
+  },
+  {
+   "label": "Effort demandé à l'État en 2027",
+   "valeur": "11 Md€",
+   "variation": "",
+   "note": "dont 1 800 postes supprimés en administration centrale, selon Roland Lescure"
+  }
+ ],
+ "une": {
+  "rubrique": "International",
+  "titre": "G20 de Miami : Trump reçoit le monde chez lui, Poutine en visio, Zelensky à la porte",
+  "chapo": "Le sommet des vingt premières économies s'ouvre ce lundi au golf de Doral, propriété du président américain. Ukraine, commerce avec Pékin et Moyen-Orient au menu de deux jours sous haute tension.",
+  "corps": [
+   "C'est un G20 pas comme les autres qui s'ouvre ce lundi 14 décembre à Doral, près de Miami : le complexe de golf appartient à Donald Trump, et une immense statue dorée à son effigie y accueille les délégations. Arrivé samedi en Floride, le président américain recevra lundi soir les dirigeants pour le traditionnel dîner, non pas sur place mais à Mar-a-Lago, sa résidence de Palm Beach, à une centaine de kilomètres. Emmanuel Macron et Xi Jinping faisaient partie des chefs d'État attendus dimanche soir ; le prince héritier saoudien Mohammed ben Salmane a, lui, annulé sa venue.",
+   "Le dossier ukrainien plane sur toute la rencontre. Vladimir Poutine y participera à distance : « Il participera par Zoom », a résumé Donald Trump. Volodymyr Zelensky, lui, n'a pas été convié, au motif que son pays n'est pas membre du G20. Selon le président américain, Moscou a accepté deux courtes trêves sur l'ensemble de la ligne de front, du 31 décembre au 2 janvier puis du 6 au 8 janvier ; Kiev réclame en plus une pause du 24 au 26 décembre. Aucune trêve n'était toutefois confirmée dimanche soir.",
+   "Sur le terrain, la semaine a été meurtrière : au moins 25 civils ont été tués dans deux frappes russes visant des bus, et un attentat à la voiture piégée a coûté la vie vendredi à Kiev à quatre personnes, dont le général Serguiï Sirtchenko, chef du commandement opérationnel Nord. Le Kremlin évoque par ailleurs un échange de 3 404 prisonniers, le plus important depuis le début de la guerre, qui pourrait avoir lieu les 15 et 16 décembre sous égide américaine.",
+   "Le volet économique n'est pas moins sensible. La trêve commerciale entre Washington et Pékin expire en janvier et la Maison-Blanche ne promet aucune annonce ; un dîner Trump-Xi est néanmoins prévu mardi après le sommet. Un accord commercial avec le Vietnam doit être signé lundi, un autre avec l'Inde reste possible. Dernier invité surprise : la météo, avec des orages et des tornades annoncés sur le sud de la Floride."
+  ],
+  "sources": [
+   {
+    "nom": "LFM (Keystone-ATS)",
+    "url": "https://www.lfm.ch/actualite/international/les-dirigeants-du-g20-arrivent-a-miami-poutine-en-visioconference/"
+   },
+   {
+    "nom": "La Libre (AFP)",
+    "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2026/12/13/guerre-en-ukraine-a-lapproche-des-fetes-les-armes-continuent-de-parler-7KQSKCNEZRBC7M5QSNZJ5KLP5A/"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Assemblée nationale",
+     "titre": "Quatre motions de censure ce lundi, sans grand suspense",
+     "chapo": "La gauche répond aux nouveaux 49.3 sur le budget de la Sécu et celui de l'État. Faute du soutien du RN, Sébastien Lecornu devrait passer l'obstacle.",
+     "corps": [
+      "Les députés se retrouvent dès 9 heures ce lundi pour examiner deux motions de censure visant le budget de la Sécurité sociale, puis deux autres, à la mi-journée, contre le budget de l'État. La première série est portée d'un côté par les écologistes, LFI et les communistes, de l'autre par les socialistes. Vendredi, les deux précédentes motions n'avaient recueilli que 125 et 172 voix, loin des 288 requises.",
+      "Le Rassemblement national ne votera pas la censure, estimant avoir obtenu des concessions, notamment sur la fiscalité de certains nouveaux retraités. Jordan Bardella renvoie la sanction à l'élection présidentielle d'avril. Le gouvernement vise une adoption définitive des deux budgets vendredi 18 décembre, après un ultime passage au Sénat et de nouveaux 49.3 mercredi.",
+      "Côté chiffres, Roland Lescure évoque environ 4 milliards d'économies supplémentaires. L'État fournirait 11 milliards d'effort, avec 1 800 postes supprimés en administration centrale et 3 000 chez les opérateurs ; MaPrimeRénov' perdrait près d'un milliard. Objectif affiché : un déficit public ramené à 5 % en 2027."
+     ],
+     "sources": [
+      {
+       "nom": "La Libre (AFP)",
+       "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/budget-quatre-motions-de-censure-pour-le-prix-dune-lecornu-attendu-sur-les-depenses-SDYE4GL4UJDLDAW3N6QBXEZ5NE/"
+      },
+      {
+       "nom": "Politique Matin",
+       "url": "https://www.politiquematin.fr/plfss-2027-motions-censure-14-decembre"
+      }
+     ]
+    },
+    {
+     "surtitre": "Cuba",
+     "titre": "Trump écarte une action militaire immédiate, mais entretient la menace",
+     "chapo": "Le président américain assure que « quelque chose va se passer » sur l'île, alors que Washington aurait proposé l'exil à des dirigeants cubains.",
+     "corps": [
+      "Interrogé samedi, Donald Trump a affirmé ne pas envisager d'intervention armée à Cuba « pour l'instant », tout en jugeant l'île en très grande difficulté, étranglée par une crise énergétique et le blocus pétrolier américain. Il a ajouté qu'un événement se produirait dans un futur proche, sans plus de précision.",
+      "Selon le New York Times, Washington a proposé à au moins trois responsables cubains, peut-être six, parmi lesquels le président Miguel Díaz-Canel et Raúl Castro, de s'exiler en Turquie. Le magazine The Atlantic évoque même une opération possible avant la fin de l'année. La Havane, de son côté, jugerait la menace peu crédible."
+     ],
+     "sources": [
+      {
+       "nom": "Watson",
+       "url": "https://www.watson.ch/fr/international/politique/801663325-cuba-donald-trump-n-envisage-pas-d-action-militaire-pour-l-instant"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ukraine",
+     "titre": "Kiev frappée en plein cœur avant les fêtes",
+     "chapo": "Un attentat à la voiture piégée a tué trois hauts gradés vendredi, tandis que les discussions sur des trêves de fin d'année piétinent.",
+     "corps": [
+      "Le général de brigade Serguiï Sirtchenko, 51 ans, nommé cette année à la tête du commandement opérationnel Nord et décoré « Héros de l'Ukraine » en 2023, figure parmi les quatre victimes de l'explosion survenue vendredi dans la capitale. Deux autres officiers supérieurs ont été tués.",
+      "Ces derniers jours, deux frappes russes sur des bus ont fait au moins 25 morts civils. Les calendriers de trêve divergent toujours : Moscou accepterait deux pauses début janvier, Kiev voudrait y ajouter Noël. L'échange géant de prisonniers, lui, pourrait se tenir dès demain."
+     ],
+     "sources": [
+      {
+       "nom": "La Libre (AFP)",
+       "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2026/12/13/guerre-en-ukraine-a-lapproche-des-fetes-les-armes-continuent-de-parler-7KQSKCNEZRBC7M5QSNZJ5KLP5A/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "IA et administration.",
+     "texte": "L'Inspection générale de l'administration autorise ses inspecteurs à utiliser l'IA en mission, à condition d'en vérifier les résultats, mais l'exclut de la rédaction finale des rapports (charte publiée dimanche au Journal officiel).",
+     "source": {
+      "nom": "Politique Matin",
+      "url": "https://www.politiquematin.fr/inspection-generale-administration-charte-ia-rapports-decembre-2026"
+     }
+    },
+    {
+     "titre": "Emploi.",
+     "texte": "Un jeune de 15 à 24 ans sur cinq est au chômage, et il faut en moyenne sept mois pour décrocher un premier emploi, selon une étude relayée par BFM Business.",
+     "source": {
+      "nom": "Presse Évasion (revue de presse)",
+      "url": "https://www.presse-evasion.fr/article/revue-presse-13-12-2026"
+     }
+    },
+    {
+     "titre": "G20.",
+     "texte": "Le prince héritier saoudien Mohammed ben Salmane a renoncé à se rendre à Miami ; un accord commercial américano-vietnamien doit être signé lundi en marge du sommet.",
+     "source": {
+      "nom": "LFM (Keystone-ATS)",
+      "url": "https://www.lfm.ch/actualite/international/les-dirigeants-du-g20-arrivent-a-miami-poutine-en-visioconference/"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "Fusions & acquisitions",
+     "titre": "AstraZeneca tout près de s'offrir Rhythm pour 10 milliards de dollars",
+     "chapo": "Le géant britannique de la pharmacie relèverait son offre sur la biotech américaine spécialisée dans l'obésité d'origine génétique, selon le Financial Times.",
+     "corps": [
+      "D'après le Financial Times, AstraZeneca serait sur le point de racheter Rhythm Pharmaceuticals pour environ 10 milliards de dollars, sans confirmation officielle à ce stade. Rhythm valait près de 8,7 milliards en Bourse à la clôture de vendredi (125,67 dollars par action), soit une prime d'environ 15 %. En octobre, une première offre à 124 dollars, pouvant monter à 134 dollars avec des paiements conditionnels, avait été remise.",
+      "La biotech commercialise l'Imcivree (setmélanotide), dont les ventes ont presque doublé au troisième trimestre à 92,1 millions de dollars, mais elle reste déficitaire. L'opération passerait par Alexion, la filiale maladies rares d'AstraZeneca rachetée 39 milliards en 2021.",
+      "Angle intégration : rattacher Rhythm à Alexion plutôt qu'au groupe permet de brancher un produit de niche sur un réseau commercial maladies rares déjà rodé. Les synergies se joueront sur l'accès aux marchés hors États-Unis, plus que sur les coûts."
+     ],
+     "sources": [
+      {
+       "nom": "France Épargne",
+       "url": "https://www.france-epargne.fr/news/astrazeneca-proche-dun-rachat-de-rhythm-pharmaceuticals-pour-10-milliards-de-dollars"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech & IA",
+     "titre": "Oracle, crash-test de la bulle IA ce soir",
+     "chapo": "L'éditeur de l'ERP Fusion publie ses comptes trimestriels après une chute de plus de 50 % de son titre en 2026. Les marchés veulent savoir si le cloud paie les milliards investis.",
+     "corps": [
+      "Oracle dévoile ce lundi 14 décembre, après la clôture de Wall Street, les résultats de son deuxième trimestre fiscal. Le consensus attend un chiffre d'affaires en hausse d'environ 33 %, à 21,3 milliards de dollars, mais un bénéfice par action en recul d'environ 27 %, à 1,53 dollar : la croissance coûte cher.",
+      "Le groupe affiche un carnet de commandes record de 664 milliards de dollars, porté par les contrats d'infrastructure pour l'IA. Mais ses investissements ont atteint 28,5 milliards au premier trimestre, son flux de trésorerie est négatif et sa note de crédit S&P est tombée à BBB-, dernier cran de la catégorie investissement. Le titre a perdu plus de la moitié de sa valeur depuis janvier, sa pire année depuis 2001.",
+      "Pour les DSI, l'enjeu dépasse la Bourse : Oracle pousse ses agents IA dans Fusion (comptabilité, fournisseurs, paiements). Un éditeur sous pression financière pourrait accélérer la facturation de ces briques ou ralentir leur feuille de route."
+     ],
+     "sources": [
+      {
+       "nom": "Invezz",
+       "url": "https://invezz.com/news/2026/12/08/oracle-stock-down-50-in-2026-while-analysts-slash-pts-can-earnings-spark-a-rebound/"
+      },
+      {
+       "nom": "IG",
+       "url": "https://www.ig.com/uk/news-and-trade-ideas/oracle-results-preview--can-explosive-ai-cloud-growth-justify-the-huge-investment-bill-261202"
+      }
+     ]
+    },
+    {
+     "surtitre": "Énergie",
+     "titre": "BP quitte la mer du Nord britannique au profit de Serica",
+     "chapo": "Le pétrolier cède quatre actifs historiques à un acteur indépendant qui veut tripler sa production.",
+     "corps": [
+      "BP a annoncé dimanche la vente à Serica Energy d'ETAP, au centre de la mer du Nord, ainsi que de Glen Lyon, Clair et Clair Ridge, à l'ouest des Shetland. La finalisation est prévue d'ici fin 2027 et environ un millier de salariés sont concernés ; le montant n'a pas été communiqué. Le champ d'Andrew, dont l'arrêt est programmé au premier trimestre 2027, reste en dehors du périmètre.",
+      "Serica, qui avait déjà repris à BP les champs de Bruce, Keith et Rhum en 2018, disposerait de sept pôles de production. Le bassin britannique, lourdement taxé (jusqu'à 78 % au taux marginal), a vu sa production chuter de plus de 70 % depuis 1999. Angle finance : un classique transfert d'actifs matures d'une major vers un spécialiste, qui misera sur la prolongation de leur durée de vie."
+     ],
+     "sources": [
+      {
+       "nom": "L'EnerGeek",
+       "url": "https://lenergeek.com/2026/12/14/mer-du-nord-bp-serica-production-petrole-gaz/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Nexstar – Tegna",
+     "texte": "Une cour d'appel américaine maintient le gel de la fusion à 6,2 milliards de dollars entre les deux groupes de télévision, en attendant un procès.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-8559433711e8d419b454d0cedc119dfe"
+     }
+    },
+    {
+     "titre": "Arthur J. Gallagher – Robins Row",
+     "texte": "Le courtier américain rachète Robins Row Insurance Holdings, nouvelle acquisition dans une stratégie de croissance externe soutenue.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-8559433711e8d419b454d0cedc119dfe"
+     }
+    },
+    {
+     "titre": "NBC – Absa Bank Tanzania",
+     "texte": "National Bank of Commerce reprend les activités tanzaniennes d'Absa ; l'ensemble deviendra la troisième banque du pays.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-8559433711e8d419b454d0cedc119dfe"
+     }
+    },
+    {
+     "titre": "JSW – MG Motor India",
+     "texte": "Le conglomérat indien monte de 35 % à 47,5 % dans sa coentreprise automobile avec le chinois SAIC.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-8559433711e8d419b454d0cedc119dfe"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "OM",
+     "titre": "Gouiri fait tomber Lyon, l'OM seul dauphin",
+     "chapo": "Un doublé de l'ancien Lyonnais offre l'Olympico à Marseille (1-2) et trois points d'avance sur le Paris FC avant la trêve.",
+     "corps": [
+      "Au Groupama Stadium dimanche soir, tout s'est joué en première période. Amine Gouiri a ouvert le score à la 19e minute en profitant d'une relance lyonnaise ratée, avant qu'Athekame n'égalise d'une lourde frappe (27e). L'attaquant marseillais a ensuite transformé un penalty consécutif à une faute de Tagliafico (35e).",
+      "En seconde période, l'OL a touché le montant et Jeffrey de Lange, auteur d'un match solide, a tenu bon jusqu'au bout. Avec 27 points, l'OM conforte sa deuxième place, à huit longueurs du PSG mais trois devant le Paris FC. Prochain rendez-vous : un 32e de finale de Coupe de France chez l'US Castanet (National 2), le week-end des 19 et 20 décembre."
+     ],
+     "sources": [
+      {
+       "nom": "Cœur Marseillais",
+       "url": "https://www.coeurmarseillais.fr/match/ol-om-1-2-14eme-journee-de-ligue-1-2026-2027/"
+      },
+      {
+       "nom": "Football Club de Marseille",
+       "url": "https://www.footballclubdemarseille.fr/om-actualites/coupe-france-om-castanet-tirage-complet-32es-2026-2027.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ligue 1",
+     "titre": "Rennes cartonne, Lens s'impose à Nice : la photo avant la trêve",
+     "chapo": "La 14e journée laisse le PSG seul en tête avec huit points d'avance et un peloton très serré derrière le duo de tête.",
+     "corps": [
+      "Rennes a dominé Monaco (4-2) et grimpe au sixième rang, Lens est allé gagner à Nice (1-2), Lorient a battu Lille (2-0) et Troyes a créé la surprise à Brest (0-1). Le PSG, vainqueur du derby contre le Paris FC (2-0), compte 35 points.",
+      "Derrière l'OM (27) et le Paris FC (24), Lyon, Monaco et Rennes se tiennent à 23 points, Lille et Lorient à 22. En bas, Le Havre (8 points) décroche. Le championnat fait désormais une pause jusqu'au début de janvier, la Coupe de France prenant le relais."
+     ],
+     "sources": [
+      {
+       "nom": "Footeo",
+       "url": "https://news.footeo.com/2026/12/13/classement-ligue-1-lom-seul-dauphin-du-psg-rennes-bondit-au-sixieme-rang-apres-la-14e-journee-20136"
+      },
+      {
+       "nom": "Ski-Nordique.net",
+       "url": "https://www.ski-nordique.net/ligue-1-20262027-classement-j14-le-psg-remporte-le-derby-et-compte-huit-points-davance-lom-simpose-a-lyon.6751885-581149.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Rugby",
+     "titre": "Champions Cup : Bordeaux-Bègles et le Racing remettent les Français à l'endroit",
+     "chapo": "Après un samedi difficile, les clubs du Top 14 ont relevé la tête dimanche dans la 2e journée.",
+     "corps": [
+      "L'Union Bordeaux-Bègles s'est imposée avec le bonus face aux Stormers (31-17), tandis que le Racing 92 a déroulé contre Gloucester (52-24). Deux succès bienvenus après un week-end compliqué pour les clubs français : Montpellier a cédé à domicile face aux Bulls (26-29) et Clermont, pourtant devant 14-0 à la pause, s'est incliné à Leicester (14-28).",
+      "La Rochelle, victorieuse chez les Saracens (29-26) malgré une fin de match à 13 contre 15, et Toulouse, large vainqueur des Lions à Johannesburg, comptent chacun 9 points sur 10 possibles."
+     ],
+     "sources": [
+      {
+       "nom": "RugbyPass",
+       "url": "https://www.rugbypass.com/fr/news/resultats-champions-cup-clubs-francais-deuxieme-journee/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Biathlon, dimanche :",
+     "texte": "Au Grand-Bornand, Lou Jeanmonnot remporte la mass start, sa première victoire de la saison ; chez les hommes, Emilien Claude prend la 3e place derrière le vainqueur Martin Uldal.",
+     "source": {
+      "nom": "Biathlon Live",
+      "url": "https://biathlonlive.com/coupe-du-monde/direct-mass-start-hommes-grand-bornand-2026/"
+     }
+    },
+    {
+     "titre": "Coupe intercontinentale, mercredi 16 :",
+     "texte": "Finale du PSG à 17 h, sur M6 et beIN Sports.",
+     "source": {
+      "nom": "Quel Match Ce Soir",
+      "url": "https://www.quelmatchcesoir.fr/guides/programme-foot-week-end-11-13-decembre-2026"
+     }
+    },
+    {
+     "titre": "Coupe de France, 19-20 décembre :",
+     "texte": "32es de finale : US Castanet – OM, Nice – Toulouse (seule affiche entre clubs de L1), Milizac – PSG, OL – Nancy.",
+     "source": {
+      "nom": "Football Club de Marseille",
+      "url": "https://www.footballclubdemarseille.fr/om-actualites/coupe-france-om-castanet-tirage-complet-32es-2026-2027.html"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "14 décembre 1911 : Amundsen plante le drapeau norvégien au pôle Sud",
+     "chapo": "Il y a 115 ans jour pour jour, cinq Norvégiens atteignaient les premiers le bout du monde. Scott n'y arrivera qu'un mois plus tard.",
+     "corps": [
+      "Parti de la baie des Baleines, sur la mer de Ross, où il avait installé sa base en janvier 1911, Roald Amundsen, 39 ans, atteint le pôle Sud le 14 décembre 1911 avec quatre compagnons et des traîneaux tirés par des chiens. Le plateau polaire culmine à plus de 2 800 mètres. L'expédition regagne sa base le 25 janvier 1912, après 2 824 kilomètres parcourus en 94 jours.",
+      "Le Britannique Robert Falcon Scott, qui misait sur des poneys et des véhicules à chenilles en plus des chiens, n'atteint le pôle que le 17 janvier 1912 et y découvre la tente et le drapeau laissés par les Norvégiens. Ses quatre compagnons et lui mourront sur le chemin du retour."
+     ],
+     "sources": [
+      {
+       "nom": "Herodote.net",
+       "url": "https://www.herodote.net/14_decembre_1911-evenement-19111214.php"
+      },
+      {
+       "nom": "Futura Sciences",
+       "url": "https://www.futura-sciences.com/planete/actualites/geologie-revivez-course-pole-sud-amundsen-scott-il-y-100-ans-35257/"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "« Hommes demandés pour voyage périlleux » : la petite annonce de Shackleton… qui n'a sans doute jamais existé",
+     "chapo": "Trois ans après Amundsen, Ernest Shackleton repartait vers l'Antarctique. Son annonce de recrutement est devenue un modèle de franchise. Problème : personne ne l'a jamais retrouvée.",
+     "corps": [
+      "L'histoire est racontée dans d'innombrables livres de management : en préparant son expédition transantarctique de 1914, à bord de l'Endurance, l'explorateur britannique Ernest Shackleton aurait publié dans un journal londonien une annonce d'une honnêteté brutale : « Men wanted for hazardous journey. Low wages, bitter cold, long hours of complete darkness. Safe return doubtful. Honour and recognition in event of success. » Autrement dit : salaire faible, froid mordant, longs mois de nuit, retour incertain, mais gloire en cas de succès. La légende ajoute que 5 000 candidats auraient répondu.",
+      "La nuance : c'est très probablement apocryphe. Des passionnés réunis autour du site The Antarctic Circle ont épluché le Times de 1785 à 1985 et d'autres journaux de l'époque sans jamais trouver le texte ; ils offrent 100 dollars à qui le dénichera. Sa première trace connue date de 1944, dans un livre d'un pasteur américain, Carl Hopkins Elmore, avant que le publicitaire Julian Watkins ne le classe premier de ses « 100 plus grandes publicités » en 1949. Frank Worsley, capitaine de l'Endurance, raconte d'ailleurs dans ses mémoires avoir été recruté en passant par hasard devant les bureaux de l'expédition, sans parler d'aucune annonce.",
+      "Quand la placer : au moment de présenter un projet difficile (une intégration post-acquisition, une migration ERP, un plan de transformation) ou de recruter pour une mission ingrate. Phrase prête à dire : « On cite toujours l'annonce de Shackleton, \"retour incertain, gloire en cas de succès\". Elle n'a probablement jamais existé, mais l'idée tient : annoncer franchement la difficulté attire les bonnes personnes. Alors voilà, sans fard, ce qui nous attend. »"
+     ],
+     "sources": [
+      {
+       "nom": "Smithsonian Magazine",
+       "url": "https://www.smithsonianmag.com/smart-news/shackleton-probably-never-took-out-an-ad-seeking-men-for-a-hazardous-journey-5552379/"
+      },
+      {
+       "nom": "Mark Horrell",
+       "url": "https://www.markhorrell.com/blog/2012/safe-return-doubtful-was-shackletons-advert-apocryphal/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Lun. 14 · 9 h",
+   "quoi": "Motions de censure sur les budgets de la Sécu puis de l'État à l'Assemblée"
+  },
+  {
+   "quand": "Lun. 14 – mar. 15",
+   "quoi": "Sommet du G20 à Doral (Miami) ; dîner Trump-Xi mardi ; résultats d'Oracle lundi soir"
+  },
+  {
+   "quand": "15-16 déc.",
+   "quoi": "Échange de 3 404 prisonniers entre l'Ukraine et la Russie, date avancée par le Kremlin"
+  },
+  {
+   "quand": "Mer. 16 · 17 h",
+   "quoi": "Finale de la Coupe intercontinentale du PSG (M6, beIN Sports) ; derniers 49.3 attendus à l'Assemblée"
+  },
+  {
+   "quand": "Ven. 18 déc.",
+   "quoi": "Adoption définitive des budgets visée par le gouvernement"
+  },
+  {
+   "quand": "Sam. 19 – dim. 20",
+   "quoi": "32es de finale de la Coupe de France, dont US Castanet – OM"
+  }
+ ]
+}
