@@ -1,0 +1,388 @@
+{
+ "date": "2026-12-15",
+ "numero": 11,
+ "genere_le": "2026-12-15T06:50:00+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 216",
+   "variation": "-0,17 %",
+   "note": "clôture de lundi 14, séance sans relief à trois jours de la BCE"
+  },
+  {
+   "label": "Revenus cloud d'Oracle",
+   "valeur": "14,3 Md$",
+   "variation": "+80 %",
+   "note": "2e trimestre fiscal clos le 30 novembre ; chiffre d'affaires total de 22,1 Md$"
+  },
+  {
+   "label": "Valeur de Storengy France",
+   "valeur": "4,9 Md€",
+   "variation": "",
+   "note": "valeur d'entreprise retenue pour la cession de 30 % à la Caisse des Dépôts"
+  },
+  {
+   "label": "Stellantis",
+   "valeur": "2,92 €",
+   "variation": "-5,82 %",
+   "note": "lundi à Paris ; -69 % depuis le début de l'année"
+  }
+ ],
+ "une": {
+  "rubrique": "Économie",
+  "titre": "Oracle passe le crash-test de l'IA, mais à crédit",
+  "chapo": "Attendu comme le juge de paix de la « bulle » IA, Oracle a publié lundi soir des comptes au-dessus des attentes, portés par un cloud en pleine explosion. Le revers de la médaille : une dette record et un carnet de commandes qui recule.",
+  "corps": [
+   "Le verdict est tombé après la clôture de Wall Street : sur son deuxième trimestre fiscal, achevé le 30 novembre, Oracle a réalisé 22,1 milliards de dollars de chiffre d'affaires, en hausse de 38 % sur un an et au-dessus des 21,3 milliards anticipés par le consensus LSEG. Le bénéfice par action ajusté ressort à 2,04 dollars, contre 1,89 attendu, aidé il est vrai par un gain de 2,7 milliards lié à la cession de sa participation dans Ampere à SoftBank.",
+   "Le moteur, c'est l'infrastructure cloud louée aux géants de l'IA : les revenus cloud ont bondi de 80 %, à 14,3 milliards, dont une envolée de 146 % pour l'activité OCI. Le groupe dit avoir signé 42 milliards de nouveaux contrats sur la période, notamment avec Google et Meta, et vise une croissance de 36 à 40 % au trimestre en cours. Le titre, qui avait déjà pris 6 % pendant la séance et cédé plus de 60 % depuis juin, gagnait encore 3,5 % dans les échanges prolongés.",
+   "Mais les chiffres qui inquiétaient les marchés n'ont pas disparu. Le carnet de commandes (les obligations de prestation restantes) recule de 664 à 638 milliards de dollars en trois mois, bien en deçà des quelque 692 milliards espérés ; la directrice financière Hilary Maxson évoque des contrats retirés à cause des nouvelles restrictions américaines sur les puces. Surtout, les investissements ont atteint 30,8 milliards sur le seul trimestre, laissant un flux de trésorerie disponible négatif de 24,4 milliards et une dette qui approche 135 milliards.",
+   "Oracle promet un retour à un cash-flow positif au second semestre de son exercice 2028 seulement. Pour les investisseurs, la question n'est donc plus de savoir si la demande d'IA existe — elle est là — mais combien de temps les bilans peuvent la financer. Angle finance : un « beat » sur le compte de résultat ne compense pas, à lui seul, un tableau de flux aussi lourd."
+  ],
+  "sources": [
+   {
+    "nom": "Option Finance",
+    "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-14-le-cloud-doracle-tourne-a-plein-regime.html"
+   },
+   {
+    "nom": "LeBigData",
+    "url": "https://www.lebigdata.fr/oracle-cloud-ia-resultats-investissements"
+   },
+   {
+    "nom": "MoneyVox",
+    "url": "https://www.moneyvox.fr/bourse/actualites/111714/cac-40-en-baisse-sortie-de-route-de-stellantis-le-journal-de-la-bourse-du-lundi-14-decembre-2026"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Budget 2027",
+     "titre": "Quatre censures rejetées, deux nouvelles déposées : Lecornu rejoue la scène mercredi",
+     "chapo": "Comme prévu, l'Assemblée a rejeté lundi les quatre motions de censure visant les volets « recettes » des budgets. Le gouvernement a aussitôt dégainé un nouveau 49.3, ouvrant un ultime round.",
+     "corps": [
+      "Sans surprise, aucune des quatre motions déposées par la gauche n'a recueilli la majorité lundi, ce qui vaut adoption en nouvelle lecture des premières parties des projets de budget de l'État et de la Sécurité sociale. Dans la foulée, le gouvernement a engagé sa responsabilité sur la seconde partie et l'ensemble du projet de loi de finances : à 14 h 20, Insoumis, écologistes et communistes ont déposé une motion signée par 118 députés, suivie une minute plus tard de celle des socialistes de Boris Vallaud.",
+      "Ces deux textes, ainsi que deux autres visant le budget de la Sécu, seront débattus mercredi 16 décembre à partir de 9 h. Les voix des motions ne s'additionnent pas : chacune doit atteindre seule la majorité absolue. En cas de rejet, le budget repartira au Sénat le jour même, avant une lecture définitive que la commission des finances a déjà calée mercredi soir, sous réserve du retour du texte."
+     ],
+     "sources": [
+      {
+       "nom": "PolitiqueMatin",
+       "url": "https://www.politiquematin.fr/budget-etat-2027-49-3-motions-censure-16-decembre"
+      }
+     ]
+    },
+    {
+     "surtitre": "Chine",
+     "titre": "Un séisme fait au moins 61 morts dans le Gansu",
+     "chapo": "Une secousse de magnitude 5,8 a frappé lundi à l'aube le nord-ouest du pays, dans une région de collines et de ravins écrasée par le froid.",
+     "corps": [
+      "Le tremblement de terre s'est produit à 5 h 13 heure locale, avec un épicentre dans le comté de Huining, au cœur de la province du Gansu, à une altitude comprise entre 1 400 et 2 200 mètres. Selon l'agence Chine nouvelle, il a fait 59 morts et 116 blessés dans le Gansu, et deux morts dans la région voisine du Ningxia ; certains bilans relayés dans la soirée faisaient état de 62 victimes.",
+      "Des centaines de secouristes, appuyés par 26 chiens, ont été dépêchés sous la neige, par des températures comprises entre -7 et -2 °C, et Pékin a débloqué 280 millions de yuans d'aide d'urgence. Depuis le G20 de Miami, Xi Jinping a exigé que tout soit mis en œuvre pour sauver les blessés."
+     ],
+     "sources": [
+      {
+       "nom": "La Libre (AFP)",
+       "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/un-seisme-fait-61-morts-dans-le-nord-ouest-de-la-chine-WY2PYHDSUBEVREJVKPAREIN76E/"
+      },
+      {
+       "nom": "Xinhua (français)",
+       "url": "https://french.news.cn/20261214/e782462cfec84acd86e42c5f77c6ea36/c.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ukraine",
+     "titre": "Le plus grand échange de prisonniers de la guerre attendu en Biélorussie",
+     "chapo": "Moscou et Kiev doivent échanger 3 404 détenus ces mardi et mercredi, sur fond de négociations sur des trêves de fin d'année.",
+     "corps": [
+      "Selon le Kremlin, l'échange — 1 702 prisonniers de chaque côté — doit se dérouler les 15 et 16 décembre, sur le sol biélorusse d'après le chef du KGB local. Kiev dit avoir transmis ses listes, et l'émissaire américain Steve Witkoff présente l'opération comme la plus importante depuis le début du conflit.",
+      "Moscou a confirmé deux cessez-le-feu, du 31 décembre au 2 janvier puis du 6 au 8 janvier pour le Noël orthodoxe. Mais Vladimir Poutine n'a pas encore accepté la demande américaine et ukrainienne d'une trêve du 24 au 26 décembre. Zelensky, lui, rappelle que la Russie a tiré en une semaine environ 1 700 drones et plus de 80 missiles."
+     ],
+     "sources": [
+      {
+       "nom": "Le point Ukraine (Nice-Matin)",
+       "url": "https://lepointukraine.substack.com/p/treve-de-noel-pourquoi-poutine-bloque"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "G20.",
+     "texte": "À Doral, premier jour d'un sommet où Vladimir Poutine intervient en visioconférence ; Emmanuel Macron l'a appelé à mettre fin à la guerre s'il veut voir les sanctions levées. Seconde et dernière journée ce mardi.",
+     "source": {
+      "nom": "Franceinfo",
+      "url": "https://www.franceinfo.fr/monde/g20/direct-sommet-du-g20-en-floride-la-russie-et-l-ukraine-veulent-parvenir-a-un-accord-declare-donald-trump_8329059.html"
+     }
+    },
+    {
+     "titre": "Russie.",
+     "texte": "Vladimir Poutine a annoncé la mise en service opérationnelle du missile intercontinental Sarmat, dans un entretien diffusé dimanche.",
+     "source": {
+      "nom": "Le point Ukraine (Nice-Matin)",
+      "url": "https://lepointukraine.substack.com/p/treve-de-noel-pourquoi-poutine-bloque"
+     }
+    },
+    {
+     "titre": "États-Unis.",
+     "texte": "Donald Trump a signé samedi une loi de financement temporaire qui écarte tout « shutdown » de l'administration fédérale jusqu'au 19 mars.",
+     "source": {
+      "nom": "Le point Ukraine (Nice-Matin)",
+      "url": "https://lepointukraine.substack.com/p/treve-de-noel-pourquoi-poutine-bloque"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "Fusions & acquisitions",
+     "titre": "Engie ouvre Storengy France à la Caisse des Dépôts",
+     "chapo": "Le groupe cède 30 % de sa filiale de stockage souterrain de gaz, valorisée 4,9 milliards d'euros, pour alléger sa dette sans perdre la main.",
+     "corps": [
+      "Engie a signé lundi un accord pour vendre 30 % de Storengy France à la Caisse des Dépôts. La filiale exploite onze sites régulés et pèse plus des trois quarts des capacités françaises de stockage de gaz. La valeur d'entreprise retenue, 4,9 milliards d'euros, est supérieure de 7,5 % à la base d'actifs régulés ; Engie conserve 70 % et le contrôle exclusif, avec une clôture visée d'ici fin juin 2027.",
+      "L'opération doit réduire la dette nette du groupe d'environ 1,3 milliard. Les deux partenaires se connaissent bien, puisqu'ils sont déjà associés dans naTran (transport de gaz) et Elengy (terminaux méthaniers).",
+      "Angle intégration : une cession minoritaire sans changement de contrôle limite le chantier opérationnel, mais impose une gouvernance partagée (droits de veto, politique de dividendes, plan d'investissement) à cadrer dès le pacte d'actionnaires."
+     ],
+     "sources": [
+      {
+       "nom": "L'EnerGeek",
+       "url": "https://lenergeek.com/2026/12/14/engie-storengy-france-caisse-des-depots-stockage-gaz-14-decembre-2026/"
+      },
+      {
+       "nom": "Boursorama (Reuters)",
+       "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-ba42409b0775b3cf67ca03e0ede888ed"
+      }
+     ]
+    },
+    {
+     "surtitre": "Automobile",
+     "titre": "Stellantis cale encore, Puma trébuche",
+     "chapo": "Le constructeur a perdu près de 6 % lundi après l'annonce de coupes de production en Amérique du Nord. À Francfort, l'équipementier sportif a lancé un nouvel avertissement.",
+     "corps": [
+      "Stellantis va réduire la production de neuf usines nord-américaines au premier trimestre 2027, certaines étant mises à l'arrêt pendant huit semaines, après une chute de 19 % de ses ventes américaines en novembre. RBC a abaissé son objectif de cours de 3 à 2 euros, et le titre, tombé à 2,92 euros, affiche désormais une baisse de 69 % depuis janvier.",
+      "Puma a, lui, plongé de 13,15 % à 19,94 euros : un partenaire, United Legwear, n'a pas honoré ses paiements, ce qui entraîne une dépréciation d'environ 30 millions et une perte opérationnelle supérieure à la fourchette annoncée."
+     ],
+     "sources": [
+      {
+       "nom": "MoneyVox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111714/cac-40-en-baisse-sortie-de-route-de-stellantis-le-journal-de-la-bourse-du-lundi-14-decembre-2026"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Paris fait du surplace avant le tir groupé des banques centrales",
+     "chapo": "Le CAC 40 a cédé 0,17 % lundi, à 8 216 points, dans l'attente d'une semaine où trois grandes banques centrales devraient relever leurs taux.",
+     "corps": [
+      "Les investisseurs anticipent une hausse d'un quart de point de la BCE jeudi, mais aussi de la Banque d'Angleterre et de la Banque du Japon. Le taux de l'OAT à dix ans évolue autour de 4,40 %. Côté valeurs, Sword Group a gagné 2,93 % après son entrée dans un groupement mené par NTT Data pour un marché belge pouvant atteindre 115 millions d'euros sur cinq ans.",
+      "La tech américaine reste fébrile : Nvidia a perdu près de 23 % en trois semaines, dans le sillage des auditions de Jensen Huang au Congrès."
+     ],
+     "sources": [
+      {
+       "nom": "MoneyVox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111714/cac-40-en-baisse-sortie-de-route-de-stellantis-le-journal-de-la-bourse-du-lundi-14-decembre-2026"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Expro – Baker Hughes",
+     "texte": "Le parapétrolier rachète l'activité de systèmes de pression sous-marins et de surface de Baker Hughes pour 3,5 milliards de dollars.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-ba42409b0775b3cf67ca03e0ede888ed"
+     }
+    },
+    {
+     "titre": "Kingdom Holding – Riyad Bank",
+     "texte": "Le groupe du prince Al-Walid reprend au fonds souverain PIF 17 % de Riyad Bank pour 14,3 milliards de riyals (3,8 milliards de dollars).",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-ba42409b0775b3cf67ca03e0ede888ed"
+     }
+    },
+    {
+     "titre": "Perenco – TotalEnergies",
+     "texte": "TotalEnergies cède à Perenco Congo 65 % de sa participation dans les gisements offshore de Yanga-Sendji, au Congo.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-ba42409b0775b3cf67ca03e0ede888ed"
+     }
+    },
+    {
+     "titre": "Maas Group",
+     "texte": "Le groupe australien a reçu une offre non contraignante de 1,38 milliard de dollars australiens d'une entité liée à son directeur général, Wes Maas : un projet de MBO.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-ba42409b0775b3cf67ca03e0ede888ed"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "OM",
+     "titre": "Castanet au Stadium, l'UEFA au tribunal : semaine chargée avant la trêve",
+     "chapo": "Dauphin du PSG après sa victoire à Lyon, l'OM attend mercredi le verdict de l'UEFA avant de jouer dimanche son 32e de finale de Coupe de France à Toulouse.",
+     "corps": [
+      "La commission de discipline de l'UEFA doit rendre mercredi en fin de journée ses sanctions définitives après les violences d'OM – Levski Sofia (1-0) en Ligue Europa. Le club, déjà sous sursis depuis les débordements contre l'Atalanta en novembre 2025, risque une forte amende et un nouveau huis clos au Vélodrome, qui pourrait toucher la réception d'Anderlecht le 28 janvier. Le lendemain, l'OM passe devant la DNCG.",
+      "Sur le terrain, les Olympiens défieront dimanche à 14 h 45 l'US Castanet, pensionnaire de National 2, délocalisé au Stadium de Toulouse (33 150 places), en clair sur France 3 et sur beIN Sports. Ulisses Garcia, touché à l'adducteur, devrait manquer le rendez-vous."
+     ],
+     "sources": [
+      {
+       "nom": "Foot Mercato",
+       "url": "https://www.footmercato.net/a9075065350897717054-om-le-verdict-definitif-de-luefa-attendu-ce-mercredi-apres-les-incidents-face-au-levski-sofia"
+      },
+      {
+       "nom": "Football Club de Marseille",
+       "url": "https://www.footballclubdemarseille.fr/om-actualites/om-us-castanet-match-coupe-de-france-stadium-toulouse.html"
+      },
+      {
+       "nom": "Foot Marseille",
+       "url": "https://www.footmarseille.com/167071-us-castanet-om-se-jouera-dans-un-stade-de-ligue-1"
+      }
+     ]
+    },
+    {
+     "surtitre": "Coupe intercontinentale",
+     "titre": "Le PSG à Doha pour un trophée de plus face à Mamelodi Sundowns",
+     "chapo": "Les champions d'Europe affrontent mercredi le club sud-africain en finale, avant d'enchaîner samedi en Coupe de France.",
+     "corps": [
+      "Le PSG dispute mercredi à 17 h, à l'Ahmad Bin Ali Stadium de Doha, la finale de la Coupe intercontinentale contre Mamelodi Sundowns, diffusée sur M6 et beIN Sports. Luis Enrique et un joueur s'exprimeront ce mardi en conférence de presse.",
+      "Pas de répit au retour : après une journée de repos jeudi, les Parisiens se rendront samedi à 21 h chez Saint-Pierre Milizac, club de National 2, en 32e de finale de Coupe de France."
+     ],
+     "sources": [
+      {
+       "nom": "Paris Fans",
+       "url": "https://www.parisfans.fr/club/le-programme-du-psg-cette-semaine-coupe-intercontinentale-et-coupe-de-france-936131.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ski alpin",
+     "titre": "Val d'Isère : Azzolin et Muffat-Jeandet signent un double podium surprise",
+     "chapo": "Lucas Pinheiro Braathen a réussi le doublé géant-slalom sur la Face de Bellevarde, mais les Bleus ont volé la vedette dimanche.",
+     "corps": [
+      "Seulement 29e de la première manche, Antoine Azzolin a gagné 27 places pour finir 2e du slalom, à 80 centièmes du Brésilien Lucas Pinheiro Braathen, déjà vainqueur du géant la veille. Victor Muffat-Jeandet, 18e à mi-course, complète le podium à 97 centièmes. Clément Noël, 9e après la première manche, a en revanche été piégé sur le second tracé.",
+      "Le circuit masculin file à Val Gardena, en Italie, pour deux descentes et un super-G du 17 au 19 décembre."
+     ],
+     "sources": [
+      {
+       "nom": "TopSkiNews",
+       "url": "https://topskinews.com/slalom-val-disere-pinheiro-braathen-azzolin-muffat-jeandet/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Coupe intercontinentale, mercredi 16 :",
+     "texte": "PSG – Mamelodi Sundowns à 17 h à Doha (M6, beIN Sports).",
+     "source": {
+      "nom": "Paris Fans",
+      "url": "https://www.parisfans.fr/club/le-programme-du-psg-cette-semaine-coupe-intercontinentale-et-coupe-de-france-936131.html"
+     }
+    },
+    {
+     "titre": "Ski alpin, 17-19 décembre :",
+     "texte": "Deux descentes et un super-G masculins à Val Gardena.",
+     "source": {
+      "nom": "TopSkiNews",
+      "url": "https://topskinews.com/slalom-val-disere-pinheiro-braathen-azzolin-muffat-jeandet/"
+     }
+    },
+    {
+     "titre": "Coupe de France, samedi 19 :",
+     "texte": "Saint-Pierre Milizac – PSG à 21 h, au stade Francis-Le Blé.",
+     "source": {
+      "nom": "Paris Fans",
+      "url": "https://www.parisfans.fr/club/le-programme-du-psg-cette-semaine-coupe-intercontinentale-et-coupe-de-france-936131.html"
+     }
+    },
+    {
+     "titre": "Coupe de France, dimanche 20 :",
+     "texte": "US Castanet – OM à 14 h 45 au Stadium de Toulouse (France 3, beIN Sports).",
+     "source": {
+      "nom": "Football Club de Marseille",
+      "url": "https://www.footballclubdemarseille.fr/om-actualites/om-us-castanet-match-coupe-de-france-stadium-toulouse.html"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "15 décembre 1840 : Napoléon revient à Paris, dix-neuf ans après sa mort",
+     "chapo": "Il y a 186 ans, la dépouille de l'Empereur, ramenée de Sainte-Hélène, entrait aux Invalides devant une foule immense.",
+     "corps": [
+      "L'idée vient de Louis-Philippe, poussé par son président du Conseil Adolphe Thiers : rapatrier les restes de Napoléon, mort en 1821 à Sainte-Hélène, pour redorer le prestige d'une monarchie de Juillet en manque de popularité. Après accord des Britanniques, le prince de Joinville, fils du roi, va chercher le cercueil à bord de la frégate La Belle Poule, au terme d'un voyage d'environ 7 200 kilomètres.",
+      "Le 15 décembre 1840, le char funèbre traverse Paris jusqu'aux Invalides, où le roi l'accueille en personne ; on estime à un million le nombre de Parisiens massés sur le parcours, certains criant « Vive l'Empereur ! ». L'Empereur avait souhaité reposer « sur les bords de la Seine ». Ironie de l'histoire : ce culte entretenu par le pouvoir orléaniste profitera huit ans plus tard à son neveu, Louis-Napoléon Bonaparte. Le corps ne rejoindra le tombeau de Visconti, sous le Dôme, que le 2 avril 1861."
+     ],
+     "sources": [
+      {
+       "nom": "Fondation Napoléon",
+       "url": "https://www.napoleon.org/histoire-des-2-empires/dossiers-thematiques/15-decembre-1840-le-retour-des-cendres-napoleon-ier-revient-a-paris"
+      },
+      {
+       "nom": "Hérodote",
+       "url": "https://www.herodote.net/15_decembre_1840-evenement-18401215.php"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "« Six heures pour abattre un arbre, quatre pour aiguiser la hache » : Lincoln n'a jamais dit ça",
+     "chapo": "C'est l'une des citations favorites des consultants et des chefs de projet. Elle est attribuée au président américain… qui était mort depuis près d'un siècle quand on la lui a prêtée.",
+     "corps": [
+      "La formule circule partout : « Si j'avais six heures pour abattre un arbre, je passerais les quatre premières à aiguiser ma hache », signé Abraham Lincoln (1809-1865), ancien bûcheron de l'Illinois devenu le 16e président des États-Unis. L'image colle parfaitement au personnage, ce qui explique son succès dans les séminaires sur la préparation et la planification.",
+      "La nuance : c'est apocryphe. Le site Quote Investigator a retracé l'histoire de l'adage. Un sermon de 1856 sur « la hache émoussée » développe déjà l'idée, sans Lincoln. La première version proche apparaît en décembre 1944 dans un journal de l'Oklahoma, où un pasteur, W. H. Alexander, la prête à un bûcheron anonyme : cinq minutes pour abattre l'arbre, trois pour affûter. Le nom de Lincoln n'y est accolé qu'en mai 1960, dans une publicité pour du matériel de forage parue dans la revue Roads and Streets ; les « heures » remplacent les « minutes » dans les années 1980, sous la plume d'auteurs de développement personnel. Verdict du site : aucune preuve que Lincoln ait jamais dit quoi que ce soit de semblable.",
+      "Quand la placer : en lancement de projet ou de chantier d'intégration, quand l'équipe veut « attaquer tout de suite » sans cadrer le périmètre ni nettoyer les données. Phrase prête à dire : « On prête à Lincoln l'idée de passer quatre heures sur six à aiguiser sa hache. La citation est fausse, il ne l'a jamais dite — mais le conseil est bon, alors prenons une semaine pour affûter avant de couper. »"
+     ],
+     "sources": [
+      {
+       "nom": "Quote Investigator",
+       "url": "https://quoteinvestigator.com/2014/03/29/sharp-axe/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Mar. 15",
+   "quoi": "Seconde journée du G20 à Doral (Miami) ; début de l'échange de 3 404 prisonniers entre l'Ukraine et la Russie (15-16 déc.)"
+  },
+  {
+   "quand": "Mer. 16 · 9 h",
+   "quoi": "Débat et vote sur les quatre nouvelles motions de censure à l'Assemblée ; nouvelle lecture du budget au Sénat"
+  },
+  {
+   "quand": "Mer. 16 · 17 h",
+   "quoi": "Finale de la Coupe intercontinentale PSG – Mamelodi Sundowns (M6, beIN Sports) ; verdict de l'UEFA sur l'OM en fin de journée"
+  },
+  {
+   "quand": "Jeu. 17",
+   "quoi": "Décision de taux de la BCE, hausse d'un quart de point attendue ; l'OM devant la DNCG"
+  },
+  {
+   "quand": "17-19 déc.",
+   "quoi": "Coupe du monde de ski alpin à Val Gardena (descentes et super-G)"
+  },
+  {
+   "quand": "Sam. 19 – dim. 20",
+   "quoi": "32es de finale de la Coupe de France : Milizac – PSG samedi 21 h, US Castanet – OM dimanche 14 h 45"
+  }
+ ]
+}
