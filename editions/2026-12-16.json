@@ -1,0 +1,397 @@
+{
+ "date": "2026-12-16",
+ "numero": 12,
+ "genere_le": "2026-12-16T06:55:00+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 124,02",
+   "variation": "-1,12 %",
+   "note": "clôture de mardi 15, quatrième baisse d'affilée, luxe et TotalEnergies en tête des reculs"
+  },
+  {
+   "label": "Rachat de Rhythm par AstraZeneca",
+   "valeur": "11,2 Md$",
+   "variation": "+48 %",
+   "note": "prime sur le cours du 3 novembre, avant les premières rumeurs"
+  },
+  {
+   "label": "Prêt bancaire de Mistral AI",
+   "valeur": "229 M€",
+   "variation": "",
+   "note": "six banques et Bpifrance pour le calcul aux Ulis, garantie publique à l'appui"
+  },
+  {
+   "label": "Postes supprimés chez Nexity",
+   "valeur": "475",
+   "variation": "",
+   "note": "troisième plan social en quatre ans pour le premier promoteur français"
+  }
+ ],
+ "une": {
+  "rubrique": "International",
+  "titre": "Ukraine : les premiers prisonniers rentrent, les trêves des fêtes se dessinent, Kiev sous les missiles",
+  "chapo": "Kiev et Moscou ont lancé mardi le plus vaste échange de prisonniers de la guerre, au moment où la Russie confirme trois pauses pour Noël et le Nouvel An. Le soir même, des missiles balistiques frappaient la capitale ukrainienne. Volodymyr Zelensky est attendu ce mercredi à Paris.",
+  "corps": [
+   "Le premier acte a eu lieu mardi en Biélorussie : 500 prisonniers de guerre ukrainiens contre 500 militaires russes. Volodymyr Zelensky y voit la « première étape » d'une opération bien plus large. L'accord, arraché en novembre lors de pourparlers directs sous médiation américaine, porte au total sur 3 404 personnes, soit 1 702 de chaque côté, selon Donald Trump. La suite est attendue ce mercredi, toujours sur le sol biélorusse, où la délégation russe s'est posée à Gomel.",
+   "En parallèle, Moscou a précisé son calendrier de trêves. Le ministère russe de la Défense a confirmé lundi trois fenêtres : du 24 au 26 décembre, du 31 décembre au 2 janvier, puis du 6 au 8 janvier, pour couvrir le Noël orthodoxe. Pendant ces périodes, l'armée russe dit vouloir suspendre ses frappes en profondeur. La première fenêtre avait été réclamée par Washington ; Emmanuel Macron assurait dès vendredi que Kiev était prêt à une pause incluant le 25 décembre.",
+   "Le contraste a été brutal mardi soir : une attaque de missiles balistiques sur Kiev a fait au moins quatre morts, selon le maire Vitali Klitschko. La veille, Volodymyr Zelensky reprochait aux États-Unis de retarder des livraisons de missiles Patriot et NASAMS, essentiels à la défense de ses villes.",
+   "C'est justement la défense antiaérienne qui amène le président ukrainien à Paris ce mercredi, pour une réunion annoncée par l'Élysée. Il y arrivera au lendemain d'un G20 de Miami dont la déclaration finale ne dit pas un mot de la guerre : la diplomatie des fêtes se joue, pour l'instant, sans lui à la table principale."
+  ],
+  "sources": [
+   {
+    "nom": "Ouest-France",
+    "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-un-important-echange-de-prisonniers-entre-moscou-et-kiev-prevu-ces-mardi-et-mercredi-en-bielorussie-69804a9a-f84f-11f1-bc35-f5b0b2963f67"
+   },
+   {
+    "nom": "L'essentiel",
+    "url": "https://www.lessentiel.lu/fr/story/conflit-russie-ukraine-l-armee-russe-confirme-un-cessez-le-feu-pendant-les-fetes-777902872998"
+   },
+   {
+    "nom": "Ukrinform",
+    "url": "https://www.ukrinform.fr/rubric-polytics/4195095-guerre-en-ukraine-la-russie-annonce-accepter-une-treve-pour-noel-et-le-nouvel-an.html"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "G20",
+     "titre": "La « Déclaration de Doral » referme le sommet de Trump sans un mot sur l'Ukraine",
+     "chapo": "Le G20 de Miami s'est achevé mardi sur un texte signé par presque tous les membres, mais muet sur la guerre et sur le climat. Le Brésil a refusé de le parapher.",
+     "corps": [
+      "Le texte final, baptisé « Déclaration de Doral », ignore la guerre en Ukraine, au grand regret d'Emmanuel Macron. Le Brésil ne l'a pas signé, Lula dénonçant le premier G20 depuis dix-huit ans à faire l'impasse sur le climat. Sergueï Lavrov, qui représentait la Russie, s'est félicité que Washington ait écarté les tentatives européennes d'y inscrire l'Ukraine.",
+      "Sur l'intelligence artificielle, Donald Trump a rejeté toute régulation mondiale, se disant seulement prêt à des garde-fous si Pékin s'y engage aussi. Le sommet s'est conclu par un dîner avec Xi Jinping, alors que la trêve commerciale sino-américaine approche de son échéance. Le Royaume-Uni prend la présidence du G20 pour 2027."
+     ],
+     "sources": [
+      {
+       "nom": "Continent Media (AFP)",
+       "url": "https://continentmedia.fr/g20-la-declaration-finale-du-sommet-de-trump-ne-mentionne-pas-la-guerre-en-ukraine/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Assemblée nationale",
+     "titre": "Budget : nouvelle salve de censures, même scénario attendu",
+     "chapo": "Les députés examinent ce mercredi les motions de censure déposées contre les derniers 49.3 de Sébastien Lecornu. Le RN et ses alliés refusent toujours de faire tomber le gouvernement.",
+     "corps": [
+      "Lundi, les deux premières motions de la gauche contre le budget de la Sécurité sociale ont échoué loin de la barre des 288 voix : 130 voix pour le texte écologiste, 172 pour celui du PS. Le Rassemblement national et l'UDR ont refusé de s'y associer, Marine Le Pen jugeant qu'une censure aurait des conséquences « absolument cataclysmiques ».",
+      "Le Premier ministre a enchaîné les 49.3, notamment sur la partie dépenses de la Sécu, qui comprend la réindexation des retraites sur l'inflation. Sauf surprise, les nouvelles motions devraient connaître le même sort, ouvrant la voie à l'adoption définitive des budgets d'ici la fin de la semaine. À gauche, on dénonce un « pacte de non-censure » entre l'exécutif et le RN."
+     ],
+     "sources": [
+      {
+       "nom": "HuffPost / Yahoo Actualités",
+       "url": "https://fr.news.yahoo.com/sport/deux-nouvelles-motions-censure-rejetees-111737399.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Transports",
+     "titre": "Le ticket de métro en carton a vécu : fin de parcours après 126 ans",
+     "chapo": "Depuis ce lundi 15 décembre, le petit rectangle de 6,5 cm sur 3 n'ouvre plus les portillons du métro parisien. Place aux passes à puce et aux téléphones.",
+     "corps": [
+      "Né avec la première ligne de métro en 1900, le ticket a changé de couleur au fil des décennies, du marron au blanc, en passant par le jaune, le vert et le mauve. Poinçonné à la main jusqu'à l'arrivée des tourniquets en 1968, il avait adopté la bande magnétique en 1973. Sa vente avait cessé dans tout le métro et le RER le 5 novembre.",
+      "Les retardataires ont jusqu'au 14 janvier 2027 pour échanger leurs tickets encore valides contre une version dématérialisée, dans la limite de cinq par jour et par personne. Le relais est pris par le Navigo Easy, le Navigo Liberté + et les titres sur smartphone."
+     ],
+     "sources": [
+      {
+       "nom": "Sud Radio (AFP)",
+       "url": "https://www.sudradio.fr/societe/paris-dit-adieu-a-son-ticket-de-metro-en-carton-apres-126-ans-de-service"
+      },
+      {
+       "nom": "RATP",
+       "url": "https://www.ratp.fr/tickets-carton-vente-terminee"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Euro.",
+     "texte": "Les futurs billets en euros seront illustrés par des oiseaux, après une consultation ayant réuni plus de 10 millions de participants. Mise en circulation attendue à partir de 2030.",
+     "source": {
+      "nom": "Rekto News",
+      "url": "https://rekto.substack.com/p/mardi-15-decembre-2026"
+     }
+    },
+    {
+     "titre": "Football et streaming.",
+     "texte": "Netflix a acquis les droits de diffusion aux États-Unis des Coupes du monde 2030 et 2034, pour 4 milliards de dollars.",
+     "source": {
+      "nom": "Rekto News",
+      "url": "https://rekto.substack.com/p/mardi-15-decembre-2026"
+     }
+    },
+    {
+     "titre": "Industrie.",
+     "texte": "L'État accorde un prêt de 4 millions d'euros au verrier Duralex.",
+     "source": {
+      "nom": "Rekto News",
+      "url": "https://rekto.substack.com/p/mardi-15-decembre-2026"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "Fusions & acquisitions",
+     "titre": "AstraZeneca signe pour Rhythm : 11,2 milliards de dollars pour les obésités rares",
+     "chapo": "Pressenti depuis plusieurs jours, le rachat est officiel. C'est la plus grosse acquisition du laboratoire anglo-suédois depuis Alexion en 2021.",
+     "corps": [
+      "AstraZeneca paiera 128 dollars par action Rhythm Pharmaceuticals en numéraire, assortis d'un droit de valeur conditionnel pouvant atteindre 14 dollars, soit jusqu'à 11,2 milliards au total. La prime atteint 48 % par rapport au cours du 3 novembre, avant les premières rumeurs. Rhythm commercialise l'Imcivree, contre des formes génétiques rares d'obésité, et a réalisé 223 millions de dollars de ventes sur neuf mois.",
+      "Le deal sera financé par de la dette et pèsera sur le bénéfice jusqu'en 2029 ; le groupe vise une création de valeur à partir de 2030 et un potentiel de ventes annuelles d'environ 5 milliards. Clôture attendue au premier semestre 2027. La Bourse a tiqué : l'action AstraZeneca a cédé 1,7 % à Londres.",
+      "Angle intégration : le CVR décale une partie du prix sur des jalons futurs, un outil classique pour combler l'écart de valorisation dans les biotechs. Mais il transforme l'après-closing en terrain sensible : suivi des milestones, gouvernance du portefeuille R&D et rétention des équipes scientifiques deviennent des sujets à part entière du plan d'intégration."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama (Reuters)",
+       "url": "https://www.boursorama.com/bourse/actualites/astrazeneca-conclut-un-accord-de-11-milliards-de-dollars-pour-le-rachat-de-rhythm-specialiste-des-medicaments-contre-l-obesite-9d985e311cbfb21557f488b1845bcb14"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech & IA",
+     "titre": "Mistral AI lève 229 millions de dette pour son calcul aux Ulis",
+     "chapo": "Le champion français de l'IA générative finance ses capacités de calcul en Essonne par un prêt bancaire, avec une première : la garantie de l'État via Bpifrance.",
+     "corps": [
+      "Six établissements se partagent l'opération : La Banque Postale, Crédit Agricole CIB, Natixis CIB, BNP Paribas, Bpifrance et HSBC. Le prêt est adossé à la « Garantie des projets stratégiques » de Bpifrance Assurance Export, mobilisée pour la première fois sur une infrastructure de calcul dédiée à l'IA, selon Mistral.",
+      "Le choix de la dette plutôt que de nouvelles levées en capital signale une maturité nouvelle : les datacenters deviennent des actifs finançables comme des infrastructures classiques. La durée du prêt, la part garantie et la puissance installée n'ont pas été détaillées. Pour les DSI et les directions financières, c'est un argument de plus dans le débat sur l'IA souveraine : la capacité de calcul hébergée en France devient un critère concret de choix fournisseur."
+     ],
+     "sources": [
+      {
+       "nom": "Le Monde Informatique",
+       "url": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-etendre-ses-capacites-de-calcul-aux-ulis"
+      },
+      {
+       "nom": "Refrance",
+       "url": "https://refrance.fr/mistral-ai-letat-garantit-1145-millions-pour-une-infrastructure-souveraine/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Paris recule de 1,1 %, le luxe et le pétrole à la peine avant la BCE",
+     "chapo": "Le CAC 40 a enchaîné mardi une quatrième séance de baisse, à 8 124 points, à deux jours d'une hausse de taux attendue à Francfort.",
+     "corps": [
+      "LVMH, Kering et Hermès ont lâché plus de 2 % chacun, TotalEnergies 2,75 % dans le sillage d'un Brent tombé vers 83 dollars. Renault (+2,7 %) et Orange (+1,4 %) ont limité les dégâts. Hors indice, Nexity a chuté de 7,5 % après l'annonce d'un plan social de 475 postes, le promoteur faisant face à un marché du logement neuf à son plus bas historique.",
+      "Les regards se tournent vers jeudi : la BCE devrait relever ses taux, une semaine après la Fed. La Banque d'Angleterre et la Banque du Japon décident aussi cette semaine. L'inflation sous-jacente américaine des prix à la production, plus forte que prévu, n'a pas aidé."
+     ],
+     "sources": [
+      {
+       "nom": "BFM Bourse",
+       "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-le-recul-des-valeurs-du-luxe-et-de-totalenergies-le-cac-40-termine-en-repli-de-11-1175685.html"
+      },
+      {
+       "nom": "Zonebourse",
+       "url": "https://www.zonebourse.com/actualite-bourse/paris-termine-dans-le-rouge-la-bce-dans-le-viseur-ce7850dfda88f422"
+      },
+      {
+       "nom": "Batiactu",
+       "url": "https://www.batiactu.com/edito/nexity-annonce-un-nouveau-plan-social-avec-475-suppressions-76125.php"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Altria et Japan Tobacco – Imperial Brands",
+     "texte": "Le fabricant de Gauloises et Davidoff a rejeté une première offre conjointe jugée trop basse, valorisant le groupe jusqu'à 30 % au-dessus de son cours d'avant rumeurs. Une offre relevée est en préparation ; le droit britannique impose une proposition ferme avant le 24 décembre.",
+     "source": {
+      "nom": "BFM Bourse",
+      "url": "https://www.tradingsat.com/actualites/informations-societes/imperial-brands-repousse-altria-et-japan-tobacco-1175700.html"
+     }
+    },
+    {
+     "titre": "Banco BPM – Crédit Agricole",
+     "texte": "La banque italienne négocie autour de la filiale transalpine du groupe français ; aucun accord à ce stade.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-d8aafafd57eb7500bacb88f40617693b"
+     }
+    },
+    {
+     "titre": "QatarEnergy – Azule Energy",
+     "texte": "Le groupe qatari reprend 27,5 % du bloc 28 au large de l'Angola, transfert validé par décret ; montant non communiqué.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-d8aafafd57eb7500bacb88f40617693b"
+     }
+    },
+    {
+     "titre": "Orange (Sonatel) – Comium Gambia",
+     "texte": "La filiale sénégalaise d'Orange entre à 35 % au capital du troisième opérateur gambien, mais le ministère local conteste toute autorisation.",
+     "source": {
+      "nom": "Afrimag",
+      "url": "https://afrimag.net/telecoms-orange-gambie-sonatel-comium/"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "OM",
+     "titre": "Verdict de l'UEFA ce soir, DNCG demain : 48 heures sous haute tension",
+     "chapo": "La commission de discipline européenne tranche ce mercredi en fin de journée sur les incidents d'OM-Levski Sofia. Jeudi, le club passe devant le gendarme financier.",
+     "corps": [
+      "Le 26 novembre, avant la victoire 1-0 face au Levski au Vélodrome, des affrontements avaient fait onze blessés parmi les supporters bulgares. L'UEFA avait déjà imposé à titre conservatoire un huis clos total pour la réception du Celta Vigo (1-1). Récidiviste, l'OM était sous sursis probatoire de deux ans depuis des débordements contre l'Atalanta en 2025 : il risque une lourde amende et un nouveau huis clos, qui pourrait viser Anderlecht le 28 janvier.",
+      "Jeudi à Paris, Frank McCourt et Stéphane Richard accompagneront la direction devant la DNCG. Le contexte financier est lourd : 10 millions d'euros d'amende infligés en juin par l'instance de contrôle de l'UEFA et une liste A limitée pour la saison, qui complique le mercato d'hiver. Sur le terrain, les Olympiens, deuxièmes de Ligue 1, se déplacent dimanche à Toulouse pour affronter US Castanet en Coupe de France."
+     ],
+     "sources": [
+      {
+       "nom": "Football Club de Marseille",
+       "url": "https://www.footballclubdemarseille.fr/om-actualites/om-uefa-verdict-mercredi-incidents-levski-sofia.html"
+      },
+      {
+       "nom": "Daily Mercato",
+       "url": "https://www.dailymercato.com/news/mercato-om-uefa-verdict-levski-sofia-amende-10-millions-liste-a-dncg"
+      }
+     ]
+    },
+    {
+     "surtitre": "Coupe intercontinentale",
+     "titre": "PSG – Mamelodi Sundowns : un trophée de plus, dans un stade à moitié vide",
+     "chapo": "Le champion d'Europe dispute à 17 h la finale face au club sud-africain, à Doha. L'affluence s'annonce clairsemée.",
+     "corps": [
+      "Mardi matin, environ 20 000 billets seulement avaient trouvé preneur pour les 45 000 places du stade Ahmad-Bin-Ali ; un peu plus d'un millier de supporters parisiens ont fait le déplacement. Luis Enrique, qui a remporté 17 des 21 finales disputées comme entraîneur, ne veut rien négliger : « Tous les trophées sont indispensables », a-t-il insisté.",
+      "Tenant du titre après sa victoire aux tirs au but contre Flamengo l'an passé, le PSG affronte un adversaire qui rêve d'être le premier club africain à soulever ce trophée."
+     ],
+     "sources": [
+      {
+       "nom": "Yahoo Actualités (RMC Sport)",
+       "url": "https://fr.news.yahoo.com/sport/psg-mamelodi-sundowns-finale-coupe-183825359.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Rugby",
+     "titre": "Champions Cup : Toulouse et La Rochelle en patrons, Montpellier et Clermont trébuchent",
+     "chapo": "La deuxième journée a souri aux deux géants du rugby français, moins à leurs voisins du Top 14.",
+     "corps": [
+      "À Ellis Park, sous l'orage, Toulouse a écrasé les Lions de Johannesburg (28-7) avec le bonus offensif ; Antoine Dupont a signé le dernier essai et le Stade compte 9 points sur 10. La Rochelle est allée s'imposer chez les Saracens (29-26), avec un doublé de Theo McFarland.",
+      "Montpellier a cédé à domicile face aux Bulls (26-29), Clermont a laissé filer une avance de 14-0 contre Leicester (14-28), et le Stade Français s'est incliné face à Northampton (31-38)."
+     ],
+     "sources": [
+      {
+       "nom": "Sud Radio (AFP)",
+       "url": "https://www.sudradio.fr/sport-rugby/rugby/champions-cup-toulouse-frappe-fort-a-johannesburg-montpellier-et-clermont-defaits"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Coupe intercontinentale, mercredi 16 :",
+     "texte": "PSG – Mamelodi Sundowns à 17 h à Doha (M6, beIN Sports).",
+     "source": {
+      "nom": "Paris Fans",
+      "url": "https://www.parisfans.fr/club/le-programme-du-psg-cette-semaine-coupe-intercontinentale-et-coupe-de-france-936131.html"
+     }
+    },
+    {
+     "titre": "OM, mercredi 16 et jeudi 17 :",
+     "texte": "Décision de l'UEFA en fin de journée mercredi, audition devant la DNCG jeudi à Paris.",
+     "source": {
+      "nom": "Daily Mercato",
+      "url": "https://www.dailymercato.com/news/mercato-om-uefa-verdict-levski-sofia-amende-10-millions-liste-a-dncg"
+     }
+    },
+    {
+     "titre": "Ski alpin, 17-19 décembre :",
+     "texte": "Deux descentes et un super-G masculins à Val Gardena.",
+     "source": {
+      "nom": "TopSkiNews",
+      "url": "https://topskinews.com/slalom-val-disere-pinheiro-braathen-azzolin-muffat-jeandet/"
+     }
+    },
+    {
+     "titre": "Coupe de France, 19-20 décembre :",
+     "texte": "Saint-Pierre Milizac – PSG samedi à 21 h ; US Castanet – OM dimanche à 14 h 45 au Stadium de Toulouse (France 3, beIN Sports).",
+     "source": {
+      "nom": "Football Club de Marseille",
+      "url": "https://www.footballclubdemarseille.fr/om-actualites/om-us-castanet-match-coupe-de-france-stadium-toulouse.html"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "16 décembre 1773 : à Boston, une histoire de taxes finit dans l'eau du port",
+     "chapo": "Il y a 253 ans, des colons déguisés jetaient à la mer la cargaison de la Compagnie des Indes orientales. Une querelle commerciale devenue étincelle révolutionnaire.",
+     "corps": [
+      "Dans la nuit du 16 décembre 1773, des membres des Sons of Liberty, grimés en Mohawks, montent à bord du Dartmouth, de l'Eleanor et du Beaver, amarrés à Boston. Ils vident 342 caisses de thé, environ 92 000 livres de marchandise, dans les eaux du port. Valeur de la cargaison : près de 10 000 livres sterling de l'époque.",
+      "La cible n'est pas tant le prix du thé que le principe : le Tea Act de mai 1773 donnait à la Compagnie britannique des Indes orientales un quasi-monopole sur le marché américain, avec une taxe votée à Londres sans représentation des colons. La réponse britannique, les « lois intolérables » de 1774, ferme le port de Boston et accélère la marche vers la guerre d'Indépendance.",
+      "Deux siècles et demi plus tard, au lendemain d'un G20 dominé par les droits de douane et les trêves commerciales, le rappel tombe à pic : les guerres tarifaires ont parfois des conséquences qui dépassent largement le commerce."
+     ],
+     "sources": [
+      {
+       "nom": "World History Encyclopedia",
+       "url": "https://www.worldhistory.org/trans/fr/1-22424/boston-tea-party/"
+      },
+      {
+       "nom": "History.com",
+       "url": "https://www.history.com/this-day-in-history/December-16/the-boston-tea-party"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "« Trop tôt pour le dire » : Zhou Enlai ne parlait pas de 1789",
+     "chapo": "La réplique du Premier ministre chinois sur la Révolution française est devenue l'emblème de la patience stratégique chinoise. Elle repose sur un savoureux malentendu.",
+     "corps": [
+      "En février 1972, lors de la visite historique de Richard Nixon en Chine, Zhou Enlai, Premier ministre de Mao, aurait été interrogé à table sur l'impact de la Révolution française. Sa réponse, « Il est trop tôt pour le dire », a fait le tour du monde : la preuve, disait-on, que les Chinois pensent en siècles quand les Occidentaux pensent en mandats.",
+      "La nuance : l'échange a bien eu lieu, mais il a été mal compris. En 2011, le diplomate Chas Freeman, interprète de Nixon pendant ce voyage, a raconté au Financial Times que Zhou parlait en réalité de Mai 68 à Paris, alors vieux de moins de quatre ans, et non de 1789. Le contresens était, selon lui, « trop délicieux » pour qu'on le corrige. La phrase, elle, a ensuite circulé sous diverses attributions (Mao, Malraux…) ; Quote Investigator en trouve une première trace à la Chambre des lords en 1978.",
+      "Quand la placer : dans une réunion où l'on veut juger trop vite un projet de transformation ou une intégration à peine lancée. « Vous connaissez le “trop tôt pour le dire” de Zhou Enlai sur la Révolution française ? En fait, il parlait de Mai 68, quatre ans plus tôt. Morale : avant de tirer le bilan d'un changement, vérifions d'abord de quel changement on parle, et laissons-lui le temps de produire ses effets. »"
+     ],
+     "sources": [
+      {
+       "nom": "Quote Investigator",
+       "url": "https://quoteinvestigator.com/2025/04/02/early-tell/"
+      },
+      {
+       "nom": "Media Myth Alert (W. Joseph Campbell)",
+       "url": "https://mediamythalert.com/2011/06/14/too-early-to-say-zhou-was-speaking-about-1968-not-1789/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Mer. 16",
+   "quoi": "Votes sur les nouvelles motions de censure à l'Assemblée ; Volodymyr Zelensky à Paris pour une réunion sur la défense antiaérienne ; suite de l'échange de prisonniers en Biélorussie"
+  },
+  {
+   "quand": "Mer. 16 · 17 h",
+   "quoi": "Finale de la Coupe intercontinentale PSG – Mamelodi Sundowns (M6, beIN Sports) ; verdict de l'UEFA sur l'OM en fin de journée"
+  },
+  {
+   "quand": "Jeu. 17",
+   "quoi": "Décision de taux de la BCE, hausse attendue ; l'OM devant la DNCG à Paris"
+  },
+  {
+   "quand": "17-19 déc.",
+   "quoi": "Coupe du monde de ski alpin à Val Gardena (descentes et super-G)"
+  },
+  {
+   "quand": "Sam. 19 – dim. 20",
+   "quoi": "32es de finale de la Coupe de France : Milizac – PSG samedi 21 h, US Castanet – OM dimanche 14 h 45"
+  },
+  {
+   "quand": "Jeu. 24",
+   "quoi": "Date limite pour une offre ferme d'Altria et Japan Tobacco sur Imperial Brands ; début de la première trêve russe (24-26 décembre)"
+  }
+ ]
+}
