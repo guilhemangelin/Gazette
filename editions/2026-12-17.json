@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-17",
+ "numero": 13,
+ "genere_le": "2026-12-17T06:45:00+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 012,95",
+   "variation": "-1,37 %",
+   "note": "clôture de mercredi 16, cinquième baisse d'affilée, les 8 000 points en ligne de mire"
+  },
+  {
+   "label": "Offre d'AppLovin sur Criteo",
+   "valeur": "27,50 $",
+   "variation": "+55 %",
+   "note": "par action, en numéraire ; prime sur la moyenne pondérée des 30 jours avant les rumeurs de juillet"
+  },
+  {
+   "label": "Valeur implicite d'Armani",
+   "valeur": "≈ 5,3 Md€",
+   "variation": "",
+   "note": "selon des sources de Reuters, pour environ 800 M€ payés pour 15 % du capital"
+  },
+  {
+   "label": "Stellantis",
+   "valeur": "2,58 €",
+   "variation": "-8,99 %",
+   "note": "nouveau plus bas historique, désormais moins cher en Bourse que Renault"
+  }
+ ],
+ "une": {
+  "rubrique": "Économie",
+  "titre": "Criteo, pionnier de la French Tech, s'apprête à passer sous pavillon américain",
+  "chapo": "AppLovin met 27,50 dollars par action sur la table, soit environ 1,5 milliard de dollars, pour s'offrir le spécialiste du ciblage publicitaire fondé à Paris en 2005.",
+  "corps": [
+   "C'est la fin d'un symbole. Le géant californien de la publicité mobile AppLovin a dévoilé mercredi une offre ferme sur Criteo, à 27,50 dollars par action payés en numéraire. L'opération valorise les fonds propres du groupe autour de 1,5 milliard de dollars, avec une prime de 9 % sur le dernier cours et de 55 % sur la moyenne des trente séances précédant le 2 juillet, date des premières rumeurs. À New York, le titre a gagné 5,6 %, à 26,48 dollars.",
+   "Le montage est inhabituel. Rien n'est encore signé : AppLovin accorde à Criteo une option de vente qu'il ne pourra exercer qu'après avoir consulté son CSE en France et achevé sa transformation en société américaine. Criteo a déjà transféré son siège de Paris au Luxembourg le 29 juillet, et une assemblée générale extraordinaire doit se prononcer le 29 décembre sur un passage au Delaware. La clôture est visée pour la mi-2027, sous réserve des feux verts des actionnaires et des régulateurs.",
+   "Pour AppLovin, qui pèse plus de 140 milliards de dollars en Bourse, la cible est presque une emplette. Mais elle apporte environ 17 000 annonceurs orientés performance, des données issues de plus de 1 000 milliards de dollars de ventes annuelles et un pied solide en Europe. Criteo s'était aussi placé sur la publicité dans les assistants d'IA, en devenant en mars le premier partenaire adtech des annonces de ChatGPT. Son patron, Adam Foroughi, y voit un moyen d'« accélérer notre croissance » dans la publicité grand public.",
+   "Coté au Nasdaq depuis 2013, Criteo avait perdu 54 % de sa valeur entre juillet 2021 et juillet 2026, plombé par la fin annoncée des cookies tiers. Angle intégration : le vrai sujet sera la fusion des graphes de données et des équipes de R&D parisiennes dans une machine pilotée par algorithmes, avec un CSE à consulter en amont et une rétention des talents à négocier dès maintenant."
+  ],
+  "sources": [
+   {
+    "nom": "BFM Bourse",
+    "url": "https://www.tradingsat.com/actualites/informations-societes/son-fondateur-voulait-prouver-aux-americains-que-la-france-n-etait-pas-que-du-fromage-et-des-vins-la-pepite-de-la-pub-en-ligne-criteo-s-apprete-a-passer-sous-pavillon-americain-1175775.html"
+   },
+   {
+    "nom": "Minted",
+    "url": "https://www.mntd.fr/applovin-met-15-milliard-de-dollars-sur-la-table-pour-racheter-criteo/"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Assemblée",
+     "titre": "Quatre censures de plus, quatre échecs : les budgets 2027 passent l'obstacle",
+     "chapo": "Sans les voix du RN, ni la gauche radicale ni les socialistes n'ont approché la majorité de 288 députés. Sébastien Lecornu garde la main.",
+     "corps": [
+      "Mercredi matin, les deux motions déposées contre la dernière partie du budget de la Sécurité sociale, après un nouveau recours au 49.3, ont recueilli 145 voix (LFI et alliés) et 169 voix (PS). L'après-midi, le scénario s'est répété sur le volet dépenses du budget de l'État : 134 voix pour la motion insoumise, 167 pour celle des socialistes.",
+      "Le Rassemblement national s'est une fois encore abstenu, comme depuis le début de cette séquence budgétaire, ce qui rend toute censure arithmétiquement impossible. Les textes poursuivent donc leur navette parlementaire, le gouvernement espérant boucler l'exercice avant la fin de l'année."
+     ],
+     "sources": [
+      {
+       "nom": "Reuters via Boursorama",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/france-les-motions-de-censure-contre-lecornu-sur-le-budget-echouent-elles-aussi-90904386d10204519248c1dfea53538f"
+      },
+      {
+       "nom": "Reuters via Boursorama",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/france-lecornu-echappe-une-nouvelle-fois-a-la-censure-sur-le-budget-de-la-secu-35ac9325e402717f2515834049185688"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ukraine",
+     "titre": "À l'Élysée, Macron et Zelensky pressent le projet d'intercepteur « Freyja »",
+     "chapo": "Un missile antibalistique européen et ukrainien, moins cher que les Patriot : le calendrier annoncé est qualifié d'« extrêmement ambitieux » par Paris.",
+     "corps": [
+      "Le président ukrainien était à Paris mercredi pour faire le point sur Freyja, un système d'interception des missiles balistiques et des drones lancé par Kiev et soutenu par la coalition antibalistique créée à Paris en juillet. Le missile dériverait d'un modèle déjà produit en Ukraine par l'entreprise Fire Point, avec l'objectif d'un coût bien inférieur aux Patriot ou SAMP/T NG.",
+      "Selon l'Élysée, un premier tir est attendu fin 2026 ou début 2027, des essais d'interception à la mi-2027 et de premières capacités de production fin 2027. La réunion, menée par la ministre déléguée Alice Rufo et Roustem Oumerov, associait des industriels. Emmanuel Macron a aussi regretté que l'Ukraine n'ait pas été invitée au G20 de Miami."
+     ],
+     "sources": [
+      {
+       "nom": "AFP via Boursorama",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/macron-et-zelensky-font-le-point-sur-un-projet-d-intercepteur-de-missiles-balistiques-russes-784f441540c0d4b83b666efee17ac828"
+      },
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-defense-antibalistique-nouvelles-aides-ce-quil-faut-retenir-des-declarations-demmanuel-macron-et-volodymyr-zelensky-b474b3ba-f949-11f1-8d3c-6c4c1e8f88a2"
+      }
+     ]
+    },
+    {
+     "surtitre": "Commerce",
+     "titre": "L'Europe et l'Inde scellent leur grand accord de libre-échange",
+     "chapo": "Signé à Bruxelles en présence de Narendra Modi, le texte relie deux milliards d'habitants et pourrait entrer en vigueur à la mi-2027.",
+     "corps": [
+      "L'Union européenne et l'Inde ont signé mercredi un accord ouvrant les échanges de biens et de services entre les Vingt-Sept et le géant d'Asie du Sud. Ensemble, ils pèsent plus d'un cinquième du PIB mondial ; leur commerce bilatéral dépasse déjà 180 milliards d'euros par an, et Bruxelles table sur une hausse de 54 % de ses exportations vers l'Inde d'ici à 2037.",
+      "Une annexe garantit à New Delhi toute concession accordée à un autre pays sur la taxe carbone aux frontières, et l'UE promet 500 millions d'euros sur deux ans pour décarboner l'industrie indienne. La ratification devrait prendre trois à quatre mois côté indien ; un traité d'investissement séparé reste en négociation."
+     ],
+     "sources": [
+      {
+       "nom": "Reuters via Boursorama",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/l-ue-et-l-inde-signent-un-accord-de-libre-echange-e593cd881f8ece90b448066053cb1dcf"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Conjoncture.",
+     "texte": "L'activité du secteur privé français se contracte en décembre : l'indice PMI composite tombe à 46, plombé par les services (45,9). La zone euro résiste mieux, à 51,3, son plus bas en six mois.",
+     "source": {
+      "nom": "MoneyVox",
+      "url": "https://www.moneyvox.fr/bourse/actualites/111756/5e-seance-de-baisse-consecutive-pour-le-cac-40-le-journal-de-la-bourse-du-mercredi-16-decembre-2026"
+     }
+    },
+    {
+     "titre": "Taux.",
+     "texte": "L'OAT à dix ans est montée à 4,46 % mercredi, contre 4,40 % la veille, à la veille de la réunion de la BCE.",
+     "source": {
+      "nom": "Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-recule-nettement-entre-ralentissement-economique-et-bce-413847429fcce6e28d643112e274838d"
+     }
+    },
+    {
+     "titre": "Automobile.",
+     "texte": "L'équipementier Forvia a chuté de 11,3 % après avoir abaissé son objectif de marge 2026 à environ 6 % ; Valeo a cédé 5,4 % dans son sillage.",
+     "source": {
+      "nom": "MoneyVox",
+      "url": "https://www.moneyvox.fr/bourse/actualites/111756/5e-seance-de-baisse-consecutive-pour-le-cac-40-le-journal-de-la-bourse-du-mercredi-16-decembre-2026"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "Luxe · M&A",
+     "titre": "L'Oréal et EssilorLuxottica entrent au capital d'Armani, comme le voulait le fondateur",
+     "chapo": "La fondation Giorgio Armani cède 15 % du groupe : 10 % à L'Oréal, 2 % à EssilorLuxottica, le reste à la famille.",
+     "corps": [
+      "Quinze mois après la mort de Giorgio Armani, en septembre 2025, sa fondation exécute la première étape de son testament : céder environ 15 % du capital dans les 12 à 18 mois, avant une seconde vente de 30 % à 54,9 % ou une introduction en Bourse. Aucun montant n'a été communiqué, mais selon trois sources de Reuters, les acquéreurs paieraient autour de 800 millions d'euros, soit une valorisation d'environ 5,3 milliards, le bas de la fourchette évoquée par les banquiers.",
+      "Le choix des partenaires n'a rien d'un hasard : L'Oréal exploite la licence beauté Armani depuis 1988, et jusqu'en 2050, pour plus de 1,3 milliard d'euros de ventes en 2025 ; il obtient un siège au conseil. EssilorLuxottica voit sa licence lunettes prolongée jusqu'à fin 2042. Angle finance : une participation minoritaire adossée à une licence de long terme, c'est sécuriser une rente avant la vraie bataille pour le contrôle, attendue après 2027."
+     ],
+     "sources": [
+      {
+       "nom": "Reuters via Boursorama",
+       "url": "https://boursorama.com/bourse/actualites/armani-va-ceder-10-de-son-capital-a-l-oreal-et-2-a-essilorluxottica-c6970e3c3cda0e765bbee723b4e488c1"
+      },
+      {
+       "nom": "Zonebourse",
+       "url": "https://zonebourse.com/actualite-bourse/l-oreal-et-essilorluxottica-entrent-au-capital-de-giorgio-armani-a-hauteur-de-10-et-2-ce7850dcda81f324"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech · IA",
+     "titre": "STMicroelectronics bondit grâce aux centres de données d'Amazon",
+     "chapo": "Le fabricant franco-italien de puces a pris plus de 6 % mercredi, porté par l'extension de son partenariat avec AWS.",
+     "corps": [
+      "Meilleure performance du CAC 40, STMicroelectronics a gagné 6,2 %, à 39,70 euros, et affiche désormais 77 % de hausse depuis janvier. Le groupe approfondit sa relation avec Amazon Web Services, qui pourrait à terme détenir environ 4,3 % de son capital, et prévoit plus de 250 millions de dollars d'investissements sur son site de Tours.",
+      "Le partenariat, signé en février, porte sur plusieurs milliards de dollars de commandes de composants pour les centres de données : connectivité à haut débit, microcontrôleurs, circuits analogiques et de puissance. Pour les industriels européens, c'est une illustration concrète du boom de l'IA en entreprise : la valeur se déplace vers l'infrastructure qui fait tourner les modèles."
+     ],
+     "sources": [
+      {
+       "nom": "MoneyVox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111756/5e-seance-de-baisse-consecutive-pour-le-cac-40-le-journal-de-la-bourse-du-mercredi-16-decembre-2026"
+      },
+      {
+       "nom": "Next",
+       "url": "https://next.ink/brief_article/stmicroelectronics-signe-un-contrat-a-plusieurs-milliards-avec-aws/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Le CAC 40 frôle les 8 000 points avant une BCE attendue en hausse",
+     "chapo": "Cinquième séance de baisse d'affilée à Paris, sur fond de PMI décevants et de déroute de Stellantis.",
+     "corps": [
+      "L'indice parisien a reculé de 1,37 %, à 8 012,95 points, malgré un léger rebond de la tech américaine. Stellantis a plongé de 9 %, à 2,58 euros, un plus bas historique, après de nouvelles suspensions de production en Amérique du Nord et en Italie ; le titre a perdu 73 % depuis janvier. Kering a cédé 6,2 %, et LVMH, en repli de 45 % sur l'année, s'est fait dépasser en capitalisation par Inditex.",
+      "Ce jeudi, la Banque d'Angleterre se prononce à 13 h, puis la BCE à 14 h 15 : le marché attend un relèvement d'un quart de point du taux de dépôt, à 2,75 %, avant la conférence de presse de Christine Lagarde à 14 h 45."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama",
+       "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-recule-nettement-entre-ralentissement-economique-et-bce-413847429fcce6e28d643112e274838d"
+      },
+      {
+       "nom": "MoneyVox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111756/5e-seance-de-baisse-consecutive-pour-le-cac-40-le-journal-de-la-bourse-du-mercredi-16-decembre-2026"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "First Majestic Silver – Endeavour Silver",
+     "texte": "Rapprochement de deux producteurs d'argent pour environ 2,6 milliards de dollars, en numéraire et en actions.",
+     "source": {
+      "nom": "Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-acb84c350c85902c710cd610622c8fe5"
+     }
+    },
+    {
+     "titre": "Guidewire – Hyperexponential",
+     "texte": "L'éditeur de logiciels pour assureurs a finalisé le rachat de la start-up londonienne de tarification pour 1,7 milliard de dollars en cash.",
+     "source": {
+      "nom": "Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-acb84c350c85902c710cd610622c8fe5"
+     }
+    },
+    {
+     "titre": "Actionnaires d'INWIT – INWIT",
+     "texte": "Les principaux actionnaires de l'opérateur italien de tours télécoms lancent une offre de retrait de la cote pouvant atteindre 1,83 milliard d'euros.",
+     "source": {
+      "nom": "Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-acb84c350c85902c710cd610622c8fe5"
+     }
+    },
+    {
+     "titre": "Körber – Infios (Global Solutions)",
+     "texte": "Le groupe allemand reprend l'activité intralogistique Global Solutions à Infios, sa coentreprise avec KKR ; accord ferme signé mercredi, sous réserve des autorisations.",
+     "source": {
+      "nom": "Refrance",
+      "url": "https://refrance.fr/korber-rachete-global-solutions-a-infios-pour-accelerer-dans-lintralogistique/"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "OM",
+     "titre": "Après l'UEFA, la DNCG : l'OM sur le banc des accusés ce jeudi",
+     "chapo": "Le club phocéen est entendu à Paris par le gendarme financier du football, au lendemain du verdict européen attendu pour les incidents contre le Levski Sofia.",
+     "corps": [
+      "L'UEFA devait rendre mercredi soir sa décision définitive sur les violences du 26 novembre au Vélodrome ; selon L'Équipe, l'OM risquait un nouveau match à huis clos total et une amende, ce qui pourrait concerner la réception d'Anderlecht le 28 janvier. La sanction n'était pas encore connue à l'heure où nous bouclons.",
+      "Ce jeudi matin, place à la DNCG, qui entend aussi l'OL. Le club, déjà frappé en juin d'une amende de 10 millions d'euros par l'UEFA pour le fair-play financier, doit réduire sa masse salariale de 20 millions d'ici au 30 juin ; une sanction conservatoire est attendue, sans menace de rétrogradation. Le mercato d'hiver en dépend, comme la prolongation de Jeffrey De Lange.",
+      "Sur le terrain, les Marseillais, victorieux à Lyon dimanche, sont deuxièmes de Ligue 1 avec 27 points, à huit longueurs du PSG. Prochain rendez-vous : US Castanet en Coupe de France dimanche à 14 h 45, avant Brest – OM le 2 janvier."
+     ],
+     "sources": [
+      {
+       "nom": "Daily Mercato",
+       "url": "https://www.dailymercato.com/news/mercato-om-verdict-uefa-dncg-jeudi-ol-janvier"
+      },
+      {
+       "nom": "But! Football Club",
+       "url": "https://www.butfootballclub.fr/1722166-om-le-verdict-de-luefa-a-fuite-apres-les-incidents-contre-sofia-le-levski-aussi-sanctionne/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Coupe intercontinentale",
+     "titre": "Le PSG remet ça : deuxième Coupe intercontinentale d'affilée",
+     "chapo": "Ferran Torres et Ndjantou ont suffi aux Parisiens pour dominer Mamelodi Sundowns (2-0) au Qatar.",
+     "corps": [
+      "Au stade Ahmad-ben-Ali d'Al-Rayyan, le club de la capitale a maîtrisé la finale face aux Sud-Africains, tombeurs de Palmeiras aux tirs au but en demie. Ferran Torres, titularisé aux côtés de Dembélé et Mayulu, et Ndjantou ont fait la différence pour un succès sans trembler.",
+      "Un an après sa victoire aux tirs au but contre Flamengo, Paris conserve son trophée et enchaîne avec la Coupe de France : déplacement à Saint-Pierre Milizac samedi à 21 h."
+     ],
+     "sources": [
+      {
+       "nom": "Eurosport",
+       "url": "https://www.eurosport.fr/football/coupe-intercontinentale-de-la-fifa/2026/paris-saint-germain-mamelodi-sundowns_mtc22042030/live-commentary.shtml"
+      },
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/sports/20261216-coupe-intercontinentale-le-psg-domine-sans-forcer-les-mamelodi-sundowns-et-remporte-le-titre"
+      },
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/football/paris-sg/direct-psg-mamelodi-sundowns-suivez-la-finale-de-la-coupe-intercontinentale-en-live-f4cede99-cec2-403c-b13f-da1c202dee75"
+      }
+     ]
+    },
+    {
+     "surtitre": "NBA",
+     "titre": "Wembanyama, 15 points d'affilée pour faire tomber Cleveland",
+     "chapo": "39 points et 12 rebonds : le Français a offert aux Spurs leur victoire à Cleveland (117-113), sa toute première face aux Cavaliers.",
+     "corps": [
+      "Dans les cinq dernières minutes, Victor Wembanyama a inscrit seul quinze points de rang pour renverser le match. Bilan : 39 points à 14 sur 27, 12 rebonds en 31 minutes, bien épaulé par Stephon Castle (23 points, 14 passes). Cleveland était la dernière équipe NBA qu'il n'avait jamais battue."
+     ],
+     "sources": [
+      {
+       "nom": "BeBasket",
+       "url": "https://www.bebasket.fr/seul-au-monde-victor-wembanyama-inscrit-15-points-d-affilee-dans-le-money-time-pour-decrocher-sa-premiere-victoire-contre-les-cavs"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "OM, jeudi 17 :",
+     "texte": "Audition devant la DNCG à Paris, le même jour que l'OL.",
+     "source": {
+      "nom": "Daily Mercato",
+      "url": "https://www.dailymercato.com/news/mercato-om-verdict-uefa-dncg-jeudi-ol-janvier"
+     }
+    },
+    {
+     "titre": "Ski alpin, 17-19 décembre :",
+     "texte": "Deux descentes et un super-G masculins à Val Gardena.",
+     "source": {
+      "nom": "TopSkiNews",
+      "url": "https://topskinews.com/slalom-val-disere-pinheiro-braathen-azzolin-muffat-jeandet/"
+     }
+    },
+    {
+     "titre": "Coupe de France, 19-20 décembre :",
+     "texte": "Saint-Pierre Milizac – PSG samedi à 21 h ; US Castanet – OM dimanche à 14 h 45 au Stadium de Toulouse (France 3, beIN Sports).",
+     "source": {
+      "nom": "Football Club de Marseille",
+      "url": "https://www.footballclubdemarseille.fr/om-actualites/om-us-castanet-match-coupe-de-france-stadium-toulouse.html"
+     }
+    },
+    {
+     "titre": "Ligue 1, samedi 2 janvier :",
+     "texte": "Reprise du championnat pour l'OM à Brest, à 17 h.",
+     "source": {
+      "nom": "But! Football Club",
+      "url": "https://www.butfootballclub.fr/1722166-om-le-verdict-de-luefa-a-fuite-apres-les-incidents-contre-sofia-le-levski-aussi-sanctionne/"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "17 décembre 1903 : douze secondes au-dessus du sable de Kitty Hawk",
+     "chapo": "Il y a 123 ans, Orville et Wilbur Wright réussissaient le premier vol motorisé et contrôlé d'un plus lourd que l'air.",
+     "corps": [
+      "Ce jeudi matin-là, sur les dunes de Kill Devil Hills, en Caroline du Nord, Orville prend les commandes du Flyer à 10 h 35, face à un vent glacial de 27 milles à l'heure. Wilbur court à côté de l'aile. L'appareil tient l'air douze secondes et se pose à une quarantaine de mètres du rail de lancement : moins que la longueur d'un avion de ligne actuel. Un sauveteur de la station voisine, John Daniels, immortalise le décollage.",
+      "Les frères alternent ensuite aux commandes : quatre vols dans la matinée, le dernier, piloté par Wilbur, couvrant 852 pieds (260 mètres) en 59 secondes. Juste après, une rafale retourne le Flyer, trop endommagé pour revoler. L'aviation était née, mais il faudra encore plusieurs années pour que le monde y croie vraiment."
+     ],
+     "sources": [
+      {
+       "nom": "National Park Service (Wright Brothers National Memorial)",
+       "url": "https://www.nps.gov/articles/firstflight.htm"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "« Un à dix millions d'années » : la prophétie du New York Times, 69 jours avant les Wright",
+     "chapo": "En octobre 1903, le grand quotidien jugeait la machine volante hors de portée pour des millénaires. Les deux marchands de vélos de Dayton lui ont donné tort avant Noël.",
+     "corps": [
+      "Le 9 octobre 1903, le New York Times publie un éditorial au titre cinglant : « Flying Machines Which Do Not Fly ». Deux jours plus tôt, l'aérodrome de Samuel Langley, scientifique réputé et soutenu par l'argent public, s'est abîmé dans le Potomac dès son lancement. Le journal en conclut qu'il faudra peut-être d'un à dix millions d'années aux mathématiciens et aux mécaniciens pour mettre au point une machine volante qui fonctionne. Soixante-neuf jours plus tard, le 17 décembre, les frères Wright décollaient à Kitty Hawk.",
+      "C'est avéré : le site de vérification Snopes a classé l'histoire « vraie », texte de l'éditorial à l'appui. La légende, elle, a tendance à resserrer le délai : on lit sur les réseaux « neuf jours » ou « une semaine » après, ce qui est faux. Ironie supplémentaire, le Times du 18 décembre 1903 se trompera encore en attribuant le premier vol à Wilbur, alors qu'Orville était aux commandes.",
+      "Quand la placer : en réunion, face à un comité qui enterre un projet parce que « les experts disent que c'est impossible ». Phrase prête à dire : « En octobre 1903, le New York Times jugeait qu'il faudrait un à dix millions d'années pour faire voler un avion. Deux mois plus tard, deux réparateurs de vélos l'ont fait. Avant de dire non, demandons-nous si on regarde l'échec de Langley… ou le garage des Wright. »"
+     ],
+     "sources": [
+      {
+       "nom": "Snopes",
+       "url": "https://www.snopes.com/fact-check/wright-brothers-flight-nyt/"
+      },
+      {
+       "nom": "Wikipédia (via Wikiwand)",
+       "url": "https://wikiwand.com/en/Flying_Machines_Which_Do_Not_Fly"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Jeu. 17",
+   "quoi": "Banque d'Angleterre à 13 h, BCE à 14 h 15 (hausse attendue du taux de dépôt à 2,75 %), conférence de Christine Lagarde à 14 h 45 ; l'OM et l'OL devant la DNCG ; résultats de Micron le soir"
+  },
+  {
+   "quand": "17-19 déc.",
+   "quoi": "Coupe du monde de ski alpin à Val Gardena (descentes et super-G)"
+  },
+  {
+   "quand": "Ven. 18",
+   "quoi": "Décision de la Banque du Japon"
+  },
+  {
+   "quand": "Sam. 19 – dim. 20",
+   "quoi": "32es de finale de la Coupe de France : Milizac – PSG samedi 21 h, US Castanet – OM dimanche 14 h 45"
+  },
+  {
+   "quand": "Mar. 29",
+   "quoi": "Assemblée générale extraordinaire de Criteo sur son transfert au Delaware, préalable au rachat par AppLovin"
+  },
+  {
+   "quand": "Sam. 2 janv. · 17 h",
+   "quoi": "Reprise de la Ligue 1 : Brest – OM"
+  }
+ ]
+}
