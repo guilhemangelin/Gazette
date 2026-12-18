@@ -1,0 +1,432 @@
+{
+ "date": "2026-12-18",
+ "numero": 14,
+ "genere_le": "2026-12-18T06:20:43+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 074,45",
+   "variation": "+0,77 %",
+   "note": "clôture de jeudi 17, fin d'une série de cinq baisses"
+  },
+  {
+   "label": "Taux de dépôt de la BCE",
+   "valeur": "2,75 %",
+   "variation": "+0,25 pt",
+   "note": "à compter du 23 décembre ; le taux japonais monte, lui, à 1,5 %"
+  },
+  {
+   "label": "Offre de CGI sur Aubay",
+   "valeur": "80 €",
+   "variation": "+42,6 %",
+   "note": "par action, en numéraire ; prime sur le cours du 16 décembre"
+  },
+  {
+   "label": "OM en Ligue 1",
+   "valeur": "26 pts",
+   "variation": "-1 pt",
+   "note": "après la sanction de la DNCG ; toujours deuxième, à neuf longueurs du PSG"
+  }
+ ],
+ "une": {
+  "rubrique": "Économie",
+  "titre": "De Francfort à Tokyo, l'argent redevient cher",
+  "chapo": "La BCE a porté jeudi son taux de dépôt à 2,75 % et revu nettement à la hausse l'inflation de 2027. Cette nuit, la Banque du Japon a suivi, au plus haut depuis 31 ans.",
+  "corps": [
+   "Deux tours de vis en moins de vingt-quatre heures. Jeudi, la Banque centrale européenne a relevé ses taux d'un quart de point, sa troisième hausse de l'année : le taux de dépôt passera de 2,50 % à 2,75 % le 23 décembre, le taux de refinancement à 2,90 %. Vendredi, à l'issue de deux jours de réunion, la Banque du Japon a porté le sien à 1,5 %, par sept voix contre deux, du jamais-vu depuis trente et un ans.",
+   "Le coupable est le même : l'énergie. Le choc né en mars avec la guerre en Iran dure plus longtemps que prévu, constate Francfort. La BCE attend désormais 3,1 % d'inflation en 2027, contre 2,5 % dans ses prévisions de septembre, et ne voit le retour à 2 % qu'en 2029. En novembre, les prix progressaient encore de 3,7 % sur un an dans la zone euro. Seule fausse note dans ce concert : la Banque d'Angleterre a surpris en restant à 4 %.",
+   "La suite divise. Chez Aberdeen, on juge probable une nouvelle hausse en mars ; Covéa Finance mise au contraire sur un statu quo au premier semestre. L'équation reviendra à un nouveau pilote : Christine Lagarde préside sa dernière réunion monétaire le 4 février, et l'Espagnol Pablo Hernández de Cos est désigné pour lui succéder.",
+   "En France, l'effet se lit déjà sur la dette : l'OAT à dix ans est montée à 4,53 %, contre 4,46 % la veille. Angle finance : pour les acquéreurs, un coût du capital plus élevé pèse sur les valorisations et sur les montages à fort levier. Les business plans d'intégration bâtis sur une détente des taux en 2027 méritent une nouvelle simulation avant les comités de janvier."
+  ],
+  "sources": [
+   {
+    "nom": "Économie Matin",
+    "url": "https://www.economiematin.fr/bce-hausse-taux-directeurs-inflation-credit-2027"
+   },
+   {
+    "nom": "Boursorama",
+    "url": "https://www.boursorama.com/bourse/actualites/la-bce-releve-ses-taux-face-a-un-choc-energetique-plus-durable-qu-anticipe-3ed461fb947f8ca041eb6399650f9e1d"
+   },
+   {
+    "nom": "Reuters via Boursorama",
+    "url": "https://www.boursorama.com/actualite-economique/actualites/japon-la-boj-releve-ses-taux-d-interet-a-leur-plus-haut-niveau-en-31-ans-bc05b3b5a4e28a28339efa2e58c5f6ca"
+   },
+   {
+    "nom": "MoneyVox",
+    "url": "https://www.moneyvox.fr/bourse/actualites/111784/cac-40-en-hausse-oreal-carry-trade-le-journal-de-la-bourse-du-jeudi-17-decembre-2026"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Assemblée",
+     "titre": "Budgets 2027 : dernier acte ce soir au Palais-Bourbon",
+     "chapo": "Quatre ultimes motions de censure sont examinées à partir de 16 heures. Sauf énorme surprise, l'État et la Sécu auront leur budget avant le Nouvel An.",
+     "corps": [
+      "Après sept recours au 49.3 en moins de deux semaines, Sébastien Lecornu touche au but. Si les motions sont rejetées, comme attendu en soirée, les deux textes seront définitivement adoptés. Une première depuis la dissolution de 2024 : le pays éviterait la loi spéciale. Restera le Conseil constitutionnel, que la gauche, la majorité sénatoriale et des députés Renaissance promettent de saisir, avant une promulgation d'ici au 31 décembre.",
+      "Le compromis vise un déficit public de 5 % du PIB en 2027, avec 47 milliards d'euros d'économies et une croissance ramenée à 0,5 %. Les grandes entreprises paieront 700 millions de surtaxe de plus que prévu. Le RN, qui ne censure pas, a obtenu l'indexation des pensions sur l'inflation. Au Sénat, centristes et LR ont quitté l'hémicycle mercredi, ulcérés par la méthode."
+     ],
+     "sources": [
+      {
+       "nom": "AFP via Bourse Direct",
+       "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/budgets-lecornu-a-l-heure-du-denouement-et-un-parlement-deja-en-campagne-afp-99dee5f13a465b9d5a08e9846819dbd43aadeb9b"
+      },
+      {
+       "nom": "AFP via Bourse Direct",
+       "url": "https://www.boursedirect.fr/fr/actualites/categorie/politique/budgets-2027-journee-marathon-au-parlement-avant-l-adoption-definitive-prevue-vendredi-afp-205d5685cfdb8775cb27809f1e9554f60e5593c3"
+      }
+     ]
+    },
+    {
+     "surtitre": "Proche-Orient",
+     "titre": "Quatre Casques bleus népalais tués dans le Golan, Israël sous pression à l'ONU",
+     "chapo": "Le Conseil de sécurité, réuni en urgence jeudi, demande le retrait israélien de la zone tampon. L'armée israélienne parle d'un tir involontaire.",
+     "corps": [
+      "Un obus israélien a touché mercredi une position de la FNUOD, la mission de l'ONU qui surveille la zone tampon dans le sud de la Syrie, tuant quatre soldats népalais. L'agence Reuters fait aussi état de onze blessés. Israël a suspendu ses tirs d'artillerie dans le secteur le temps de l'enquête.",
+      "À New York, Damas a rejeté la thèse de l'accident et lu une déclaration commune soutenue par 75 pays et organisations. Le représentant français, Jérôme Bonnafont, réclame des « mesures concrètes ». Katmandou veut une enquête indépendante. Le mandat de la FNUOD a été renouvelé au cours de la même séance."
+     ],
+     "sources": [
+      {
+       "nom": "Entrevue",
+       "url": "https://entrevue.fr/monde/casques-bleus-nepalais-tues-en-syrie-le-conseil-de-securite-exige/"
+      },
+      {
+       "nom": "Radio Bullets",
+       "url": "https://www.radiobullets.com/notiziari/17-dicembre-2026-notiziario-mondo/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Nucléaire",
+     "titre": "Au Creusot, un milliard d'euros pour forger les futurs EPR",
+     "chapo": "EDF a autorisé sa filiale Framatome à bâtir « Forge+ », un atelier destiné aux plus grosses pièces des réacteurs.",
+     "corps": [
+      "Validé mardi en conseil d'administration, l'investissement doit permettre de fabriquer en Saône-et-Loire les plus grandes pièces forgées des EPR2. Près de 200 emplois directs sont annoncés, et entre 570 et 720 indirects.",
+      "Aucune date précise de mise en service n'est donnée, mais le site doit servir la deuxième phase du programme, celle de sites comme Chinon, Nogent-sur-Seine ou Le Blayais. Il travaillera aussi pour les petits réacteurs modulaires et la Défense."
+     ],
+     "sources": [
+      {
+       "nom": "Creusot Infos",
+       "url": "https://www.creusot-infos.com/news/bourgogne-franche-comte/bourgogne-franche-comte/sebastien-martin-forge-une-annonce-majeure-1797289200.html"
+      },
+      {
+       "nom": "Tesla Mag",
+       "url": "https://www.tesla-mag.com/edf-framatome-forge-creusot-milliard-epr2/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Europe.",
+     "texte": "Invité de dernière minute mercredi soir au sommet de Bruxelles, Volodymyr Zelensky a reçu des Vingt-Sept l'assurance d'un soutien « ferme et indéfectible ».",
+     "source": {
+      "nom": "Reuters via Boursorama",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/les-europeens-reunis-a-bruxelles-reaffirment-leur-soutien-indefectible-a-l-ukraine-b22387d8bb616fda0c668ab0dd0e0df1"
+     }
+    },
+    {
+     "titre": "Airbags Takata.",
+     "texte": "Stellantis et Que Choisir Ensemble ont trouvé un accord : les propriétaires immobilisés plus de quinze jours seront indemnisés, et l'action de groupe lancée en 2025 s'arrête.",
+     "source": {
+      "nom": "Petites Affiches",
+      "url": "https://www.petitesaffiches.fr/politique,104/l-essentiel-de-l-actualite-de-ce,48338.html"
+     }
+    },
+    {
+     "titre": "Côte d'Azur.",
+     "texte": "Le MAMAC, musée d'art moderne et contemporain de Nice, rouvre le 22 décembre après trois ans de fermeture, avec une exposition Anne et Patrick Poirier.",
+     "source": {
+      "nom": "Petites Affiches",
+      "url": "https://www.petitesaffiches.fr/politique,104/l-essentiel-de-l-actualite-de-ce,48338.html"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "Services numériques · M&A",
+     "titre": "CGI s'offre Aubay pour un milliard, la cote des ESN s'enflamme",
+     "chapo": "Le géant canadien propose 80 euros par action. Les fondateurs et dirigeants ont déjà promis leurs titres : 44,3 % du capital.",
+     "corps": [
+      "L'offre, amicale et entièrement en numéraire, affiche une prime de 42,6 % sur le cours de mercredi. Le titre Aubay s'est envolé de près de 40 %, entraînant Infotel (+16 %), Neurones et Wavestone, autres cibles possibles aux yeux du marché. Le conseil d'Aubay a accueilli le projet à l'unanimité ; le dépôt à l'AMF est prévu au premier trimestre, la clôture au deuxième.",
+      "Aubay, c'est 9 530 salariés dans sept pays et 601,6 millions d'euros de chiffre d'affaires en 2025, surtout auprès des banques et des assureurs. CGI, qui avait déjà absorbé Umanis en 2022, doublerait sa présence en Espagne et au Portugal et dépasserait 52 000 collaborateurs en Europe. La logique : les grands comptes réduisent leur nombre de fournisseurs, mieux vaut être gros.",
+      "Angle intégration : aucune synergie n'est chiffrée. Dans une ESN, l'actif descend par l'ascenseur tous les soirs ; la rétention des consultants, l'harmonisation des grilles et la consultation des CSE, attendue dans les prochains jours, compteront davantage que les économies de siège."
+     ],
+     "sources": [
+      {
+       "nom": "Silicon",
+       "url": "https://www.silicon.fr/business-1367/services-it-cgi-propose-80-e-par-action-pour-racheter-aubay-231213"
+      },
+      {
+       "nom": "BFM Bourse",
+       "url": "https://www.tradingsat.com/aubay-FR0000063737/actualites/aubay-apres-umanis-en-2022-le-canadien-cgi-lance-une-offre-amicale-sur-aubay-qui-senvole-de-40-et-ravive-lattrait-speculatif-des-esn-cotees-dont-infotel-1175845.html"
+      },
+      {
+       "nom": "Communiqué CGI–Aubay",
+       "url": "https://www.prnewswire.com/news-releases/aubay-et-cgi-annoncent-un-projet-de-rapprochement-des-activites-daubay-avec-cgi-302970300.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "SAP · ERP",
+     "titre": "S/4HANA : quatre organisations sur dix encore sur la ligne de départ",
+     "chapo": "À un an de la fin de la maintenance standard d'ECC, le président des utilisateurs francophones de SAP pointe le poids du code maison.",
+     "corps": [
+      "Dans un entretien publié le 11 décembre, Gianmaria Perancin, qui préside l'USF, rappelle l'échéance : fin 2027 pour la maintenance standard, avec une rallonge payante jusqu'à fin 2030. Or, selon l'enquête 2026 de l'association, près de quatre organisations sur dix n'ont pas commencé leur passage à S/4HANA ou en sont aux premières étapes. Les développements spécifiques freinent le cloud public, et les experts ABAP devraient se raréfier.",
+      "Côté IA, l'USF juge les coûts mal maîtrisés et négocie avec l'éditeur les règles d'accès aux API pour les agents. SAP, de son côté, dit proposer 129 agents standards et offre Joule sans surcoût pendant la migration. Angle intégration : lors d'une acquisition, l'inventaire du code spécifique de la cible mérite sa place dès la due diligence, car il dicte le calendrier de convergence des ERP."
+     ],
+     "sources": [
+      {
+       "nom": "IT for Business",
+       "url": "https://www.itforbusiness.fr/gianmaria-perancin-usf-code-specifique-migration-s4hana-111078"
+      },
+      {
+       "nom": "SAP News Center",
+       "url": "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Les puces réveillent le CAC 40 après cinq séances de baisse",
+     "chapo": "L'indice parisien a repris 0,77 %, à 8 074,45 points, porté par le rebond de la tech américaine.",
+     "corps": [
+      "Soitec a bondi de 11,25 % et STMicroelectronics de 7,9 %, à 42,85 euros. Le secteur a profité de discussions prêtées à Anthropic pour lever environ 17 milliards de dollars destinés à acheter des puces Nvidia. Samsung prévoit de son côté d'investir plus de 130 milliards de dollars dans ses usines américaines.",
+      "Schneider Electric et Legrand ont gagné près de 4 %. Stellantis a repris 2 % en écartant une augmentation de capital. L'Oréal a cédé environ 1,6 % au lendemain de son entrée chez Armani. Le Brent remonte à 89,45 dollars, un rappel que le dossier de l'énergie n'est pas clos."
+     ],
+     "sources": [
+      {
+       "nom": "MoneyVox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111784/cac-40-en-hausse-oreal-carry-trade-le-journal-de-la-bourse-du-jeudi-17-decembre-2026"
+      },
+      {
+       "nom": "BFM Bourse",
+       "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-relance-par-l-euphorie-a-wall-street-le-cac-40-brise-sa-spirale-baissiere-1175894.html"
+      },
+      {
+       "nom": "Boursorama",
+       "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-finit-en-hausse-entre-ia-et-bce-7b59269c9ee0fe7a47c1c1afa2fb6e22"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Altria et Japan Tobacco – Imperial Brands",
+     "texte": "Troisième refus du fabricant britannique, cette fois d'une offre en numéraire d'environ 28,8 milliards de livres. Les prétendants ont jusqu'au 24 décembre pour se déclarer fermement.",
+     "source": {
+      "nom": "Reuters via Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-a16d12ab7360ab89c3edf0d99ab905fd"
+     }
+    },
+    {
+     "titre": "Barclays – Investec",
+     "texte": "La banque reprend les activités britanniques de courtage actions et de conseil aux sociétés cotées d'Investec ; montant non divulgué.",
+     "source": {
+      "nom": "Reuters via Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-a16d12ab7360ab89c3edf0d99ab905fd"
+     }
+    },
+    {
+     "titre": "GSK – Clement Therapeutics",
+     "texte": "Le laboratoire met la main sur cette biotech de San Francisco pour un montant pouvant atteindre 1,4 milliard de dollars, selon le propriétaire de celle-ci.",
+     "source": {
+      "nom": "Reuters via Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-a16d12ab7360ab89c3edf0d99ab905fd"
+     }
+    },
+    {
+     "titre": "Kuehne+Nagel – FREAK Transport & Logistics",
+     "texte": "Le logisticien suisse a conclu un accord pour racheter ce groupe danois ; prix non communiqué.",
+     "source": {
+      "nom": "Reuters via Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-a16d12ab7360ab89c3edf0d99ab905fd"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "OM",
+     "titre": "Un point en moins, mais les mains libres pour le mercato",
+     "chapo": "La DNCG sanctionne l'été marseillais, puis lève l'encadrement de la masse salariale. Le club trouve la punition sévère, mais ne fera pas appel.",
+     "corps": [
+      "Le gendarme financier a retiré jeudi un point ferme à l'OM, coupable de ne pas avoir rempli les objectifs fixés pour son recrutement estival. En contrepartie, les encadrements de la masse salariale et des indemnités de transfert sont levés pour la fin de saison : le club peut recruter en janvier. Il renonce à contester, en raison des « risques liés à une telle procédure », et promet un hiver géré « avec responsabilité ».",
+      "Au classement, la bande de Bruno Genesio tombe à 26 points. Elle reste deuxième, à neuf longueurs du PSG et deux devant le Paris FC. L'OL, entendu le même jour, écope d'un encadrement de sa masse salariale ; Nice et Strasbourg s'en sortent sans mesure.",
+      "L'autre verdict se fait attendre : l'UEFA a repoussé à ce vendredi sa décision sur les incidents du match contre le Levski Sofia. Un nouveau huis clos contre Anderlecht, le 28 janvier, est redouté. Dimanche, place à l'US Castanet en Coupe de France."
+     ],
+     "sources": [
+      {
+       "nom": "La Libre / Belga",
+       "url": "https://www.lalibre.be/dernieres-depeches/2026/12/17/ligue-1-la-dncg-retire-un-point-a-lom-mais-leve-lencadrement-de-sa-masse-salariale-BIJQUKZBL5C5BKEUZ5KRTIUYKY/"
+      },
+      {
+       "nom": "Football Club de Marseille",
+       "url": "https://www.footballclubdemarseille.fr/om-actualites/om-communique-officiel-dncg-sanction-severe-pourquoi-pas-appel.html"
+      },
+      {
+       "nom": "Footeo",
+       "url": "https://news.footeo.com/2026/12/17/dncg-victoire-de-lom-lol-encadre-les-decisions-du-17-decembre-20432"
+      },
+      {
+       "nom": "Football Club de Marseille",
+       "url": "https://www.footballclubdemarseille.fr/om-actualites/om-uefa-sanction-incidents-levski-sofia-report.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ligue Conférence",
+     "titre": "Monaco passe six buts à Lincoln et file en huitièmes",
+     "chapo": "Large vainqueur des Gibraltariens (6-0), l'ASM termine en tête de la phase de ligue.",
+     "corps": [
+      "L'affaire était pliée à la pause : Diop, Balogun, Abline, Detourbet et Teze avaient déjà marqué. Idumbo a fermé le ban à la 86e minute. Première du classement général, l'équipe de la Principauté évite les barrages et jouera ses huitièmes en mars, avec le match retour à domicile."
+     ],
+     "sources": [
+      {
+       "nom": "La Diagonale",
+       "url": "https://www.ladiagonale.net/index.php/2026/12/17/monaco-deroule-contre-lincoln-6-0/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Cyclisme · Ski",
+     "titre": "Seixas vise le podium du Tour, Paris règne à Val Gardena",
+     "chapo": "Le prodige français sera au départ de la Grande Boucle 2027. En descente, l'Italien Dominik Paris devance Odermatt.",
+     "corps": [
+      "Paul Seixas, 20 ans, a mis fin au suspense mercredi : il disputera le Tour de France, et non le Giro, après les trois classiques ardennaises. Quatrième pour sa première participation cet été, le leader de Décathlon CMA CGM veut cette fois monter sur la boîte.",
+      "Jeudi sur la Saslong, Dominik Paris s'est imposé chez lui en 1 min 26 s 14, avec 16 centièmes d'avance sur Marco Odermatt et 19 sur Mattia Casse. Maxence Muzaton, dixième, est le premier Français ; Cyprien Sarrazin, 22e, courait sa deuxième descente depuis son retour."
+     ],
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/cyclisme/paul-seixas/jai-de-grandes-ambitions-paul-seixas-annonce-sa-participation-au-tour-de-france-en-2027-et-devoile-son-programme-complet-cfe7e1a4-f961-11f1-bc35-f5b0b2963f67"
+      },
+      {
+       "nom": "Guide Ski",
+       "url": "https://guide-ski.fr/resultats-val-gardena-descente-1-2026/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Ski alpin, vendredi 18 et samedi 19 :",
+     "texte": "Super-G masculin ce vendredi à 12 h à Val Gardena, descente sprint samedi à 12 h.",
+     "source": {
+      "nom": "Guide Ski",
+      "url": "https://guide-ski.fr/resultats-val-gardena-descente-1-2026/"
+     }
+    },
+    {
+     "titre": "OM, vendredi 18 :",
+     "texte": "Décision de l'UEFA attendue sur les incidents d'OM – Levski Sofia.",
+     "source": {
+      "nom": "Football Club de Marseille",
+      "url": "https://www.footballclubdemarseille.fr/om-actualites/om-uefa-sanction-incidents-levski-sofia-report.html"
+     }
+    },
+    {
+     "titre": "Coupe de France, 19-20 décembre :",
+     "texte": "Saint-Pierre Milizac – PSG samedi à 21 h ; US Castanet – OM dimanche à 14 h 45 au Stadium de Toulouse (France 3, beIN Sports).",
+     "source": {
+      "nom": "Football Club de Marseille",
+      "url": "https://www.footballclubdemarseille.fr/om-actualites/om-us-castanet-match-coupe-de-france-stadium-toulouse.html"
+     }
+    },
+    {
+     "titre": "Biathlon, 2-3 janvier :",
+     "texte": "Reprise de la Coupe du monde à Pokljuka, en Slovénie : sprints samedi, relais masculin dimanche.",
+     "source": {
+      "nom": "Biathlon Live",
+      "url": "https://biathlonlive.com/coupe-du-monde/le-grand-bornand-victoire-de-sebastian-samuelsson-sur-le-sprint-eric-perrot-sixieme/"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "18 décembre 1892 : « Casse-Noisette » naît sous les critiques",
+     "chapo": "Le ballet de Noël par excellence a 134 ans. À Saint-Pétersbourg, la presse ne lui promettait pourtant pas l'éternité.",
+     "corps": [
+      "Ce soir-là, le théâtre Mariinsky présente deux créations de Tchaïkovski dans la même soirée : l'opéra Iolanta et un ballet tiré d'un conte d'Hoffmann. Marius Petipa, malade, a laissé son assistant Lev Ivanov terminer la chorégraphie. Les critiques n'aiment ni la foule d'enfants sur scène, ni la bataille entre jouets et souris. Le compositeur se plaint d'avoir été cruellement éreinté par les journaux.",
+      "La musique, elle, avait déjà séduit : une suite d'orchestre en avait été tirée des mois plus tôt. On y entend un instrument tout neuf, venu de France, le célesta, dont le timbre de boîte à musique accompagne la fée Dragée. Le triomphe du ballet viendra d'Amérique : première version intégrale à San Francisco en 1944, puis celle de George Balanchine à New York en 1954, qui en fera un rite de décembre."
+     ],
+     "sources": [
+      {
+       "nom": "History",
+       "url": "https://www.history.com/articles/nutcracker-ballet-origins-tchaikovsky-christmas"
+      },
+      {
+       "nom": "Vikidia",
+       "url": "https://fr.vikidia.org/wiki/Casse-noisette"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "Parmentier et les patates gardées… le jour seulement : la plus belle ruse marketing n'a sans doute jamais eu lieu",
+     "chapo": "Des soldats autour d'un champ de pommes de terre pour donner envie de les voler : l'histoire est parfaite. Un peu trop.",
+     "corps": [
+      "Mai 1786, aux portes de Paris. L'apothicaire Antoine Parmentier obtient de Louis XVI un bout de la plaine des Sablons, un terrain de manœuvres réputé incultivable, pour y planter des pommes de terre, dont les Français se méfient. On raconte qu'il fit garder le champ par des hommes en armes, mais uniquement le jour. Les voisins, persuadés qu'un légume si bien surveillé valait de l'or, seraient venus en voler la nuit, et l'auraient ainsi adopté.",
+      "Le champ est avéré, tout comme le bouquet de fleurs de pomme de terre porté au roi le 24 août 1786. La ruse, non. Selon l'Université de Liège, elle surgit en 1814 dans un discours de Jean-Baptiste Huzard, quelques mois après la mort de Parmentier, puis s'enjolive au fil du XIXe siècle. Le ministère de l'Agriculture parle lui-même de légende. Ce qui est sûr, c'est qu'il a multiplié les essais, les écrits et les démonstrations pendant des années.",
+      "Quand la placer : en conduite du changement, quand un nouvel outil est imposé par note de service et que personne n'en veut. Phrase prête à dire : « On raconte que Parmentier faisait garder ses patates le jour, et pas la nuit, pour qu'on les lui vole. C'est sans doute une légende, mais l'idée est bonne : plutôt que d'obliger tout le monde à utiliser le nouvel ERP, ouvrons-le à une équipe pilote et laissons les autres demander à y entrer. »"
+     ],
+     "sources": [
+      {
+       "nom": "Université de Liège",
+       "url": "https://www.news.uliege.be/cms/c_10043702/en/les-grands-mythes-de-la-gastronomie-parmentier-et-la-pomme-de-terre"
+      },
+      {
+       "nom": "Ministère de l'Agriculture",
+       "url": "https://agriculture.gouv.fr/antoine-parmentier-la-science-au-service-des-hommes"
+      },
+      {
+       "nom": "Hérodote",
+       "url": "https://www.herodote.net/L_incroyable_epopee_des_Andes_a_Versailles-synthese-1879.php"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Ven. 18",
+   "quoi": "Ultimes motions de censure sur les budgets 2027 à partir de 16 h ; décision de l'UEFA attendue sur l'OM ; super-G de Val Gardena à 12 h"
+  },
+  {
+   "quand": "Sam. 19 – dim. 20",
+   "quoi": "32es de finale de la Coupe de France : Milizac – PSG samedi 21 h, US Castanet – OM dimanche 14 h 45"
+  },
+  {
+   "quand": "Mar. 22",
+   "quoi": "Réouverture du MAMAC à Nice"
+  },
+  {
+   "quand": "Jeu. 24",
+   "quoi": "Date limite pour une offre ferme d'Altria et Japan Tobacco sur Imperial Brands"
+  },
+  {
+   "quand": "Mar. 29",
+   "quoi": "Assemblée générale extraordinaire de Criteo sur son transfert au Delaware"
+  },
+  {
+   "quand": "Sam. 2 janv. · 17 h",
+   "quoi": "Reprise de la Ligue 1 : Brest – OM"
+  }
+ ]
+}
