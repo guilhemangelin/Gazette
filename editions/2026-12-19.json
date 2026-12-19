@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-19",
+ "numero": 15,
+ "genere_le": "2026-12-19T06:20:31+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 154,31",
+   "variation": "+0,99 %",
+   "note": "clôture de vendredi 18 ; le bilan de la semaine reste négatif (-0,92 %)"
+  },
+  {
+   "label": "Forces de l'ordre mobilisées",
+   "valeur": "70 000",
+   "variation": "",
+   "note": "policiers et gendarmes annoncés pour ce samedi dans toute la France"
+  },
+  {
+   "label": "Amende UEFA pour l'OM",
+   "valeur": "200 000 €",
+   "variation": "",
+   "note": "en plus du huis clos européen jusqu'à la fin de la saison"
+  },
+  {
+   "label": "Brent",
+   "valeur": "89,91 $",
+   "variation": "+0,3 %",
+   "note": "le baril, contrat de février, vendredi en fin de séance européenne"
+  }
+ ],
+ "une": {
+  "rubrique": "Actualités",
+  "titre": "19 décembre : Marseille sous cloche pour le dernier samedi avant Noël",
+  "chapo": "Le préfet interdit tout rassemblement dans les Bouches-du-Rhône jusqu'à lundi matin. Dans les mémoires, les pillages du 17 octobre. Au niveau national, l'État déploie 70 000 policiers et gendarmes.",
+  "corps": [
+   "Les commerces du centre-ville se barricadent. Redoutant que cette dixième journée de mobilisation ne tourne à l'émeute, le préfet Jacques Witkowski a interdit les rassemblements dans tout le département, de vendredi 16 heures à lundi matin. Quatre points de rendez-vous étaient annoncés à Marseille pour 14 heures, dont le Vieux-Port, les Réformés et Castellane. Le représentant de l'État promet un centre-ville « sanctuarisé mais pas bunkerisé », avec des équipes mobiles, sans en révéler les effectifs.",
+   "La ville a de quoi être nerveuse. Le 17 octobre, plus de 500 commerces avaient été touchés, dont 317 sinistrés ou pillés, selon la chambre de commerce. Quelque 700 commerçants se coordonnent désormais dans un groupe WhatsApp. Pour sauver les achats de Noël, la RTM propose de voyager à volonté pour 2 euros par jour ce week-end ; aucune fermeture de ligne n'était annoncée vendredi.",
+   "Le mouvement agrège des Gilets jaunes, des lycéens et des étudiants, autour de la vie chère et des moyens pour la jeunesse. FO et la CFDT n'en sont pas. La Fage, elle, a appelé à arrêter après la promesse de 60 000 places de plus dans le supérieur.",
+   "Partout en France, le ministre de l'Intérieur Laurent Nuñez proscrit les cortèges dans les centres-villes et près des centres commerciaux, en invoquant des appels à la violence en ligne. À Paris, le tribunal administratif a rejeté vendredi le recours des organisateurs contre l'interdiction du parcours République–Nation ; un rassemblement statique leur est proposé cours de Vincennes. La coordination des Gilets jaunes parle de « déclaration de guerre »."
+  ],
+  "sources": [
+   {
+    "nom": "Les Nouvelles Publications",
+    "url": "https://mesinfos.fr/13000-marseille/manifestations-du-19-decembre-a-quoi-s-attendre-a-marseille-345647.html"
+   },
+   {
+    "nom": "Made in Marseille",
+    "url": "https://madeinmarseille.net/actualite/216685-manifestations-et-blocages-a-marseille-a-quoi-sattendre-ce-samedi-19-decembre/"
+   },
+   {
+    "nom": "24matins",
+    "url": "https://24matins.fr/manifestations-du-19-decembre-letat-verrouille-les-centres-villes-1426163"
+   },
+   {
+    "nom": "Ouest-France",
+    "url": "https://www.ouest-france.fr/societe/manifestation/manifestation-du-19-decembre-a-paris-le-tribunal-administratif-confirme-linterdiction-du-parcours-entre-republique-et-nation-6f2d23bc-fb17-11f1-ac39-07ca3283b1bc"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Assemblée",
+     "titre": "Budgets 2027 : cette fois, c'est voté",
+     "chapo": "Les quatre dernières motions de censure ont échoué vendredi soir. Une première depuis la dissolution de 2024 : la France n'aura pas besoin de loi spéciale.",
+     "corps": [
+      "Sébastien Lecornu est allé au bout, après sept recours au 49.3 en moins de deux semaines, lui qui avait promis de s'en passer en arrivant à Matignon. Le RN n'a pas voté la censure : il a obtenu que les pensions suivent l'inflation et que la réforme de leur fiscalité ne rende pas imposables de nouveaux retraités. La gauche dénonce un « pacte de non-censure ».",
+      "Reste à tenir les chiffres. Le gouvernement vise un déficit de 5 % du PIB l'an prochain ; la Banque de France table plutôt sur 5,4 %, et le Haut Conseil des finances publiques voit surtout des risques de dérapage. Prochaine étape : le Conseil constitutionnel, que des élus de tous bords veulent saisir."
+     ],
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b"
+      },
+      {
+       "nom": "Orange / 6Médias",
+       "url": "https://actu.orange.fr/france/sebastien-lecornu-echappe-a-la-censure-les-budgets-de-la-secu-et-de-l-etat-pour-2027-definitivement-adoptes-l-express-via-6medias-CNT000002uhSdT.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "États-Unis",
+     "titre": "Dossiers Epstein : le Congrès renverse le veto de Trump",
+     "chapo": "Par 415 voix contre 5 à la Chambre, puis à la quasi-unanimité au Sénat, les élus ont imposé leur loi de transparence au président.",
+     "corps": [
+      "Donald Trump avait bloqué le texte mercredi soir, juste avant son entrée en vigueur, le jugeant contraire à la Constitution et nuisible aux victimes. La riposte a pris moins d'une journée : jeudi, les deux chambres ont réuni bien plus que les deux tiers nécessaires, et la loi s'applique désormais.",
+      "Portée par le républicain Thomas Massie et le démocrate Ro Khanna, elle contraint le ministère de la Justice à divulguer davantage de documents sur l'affaire. C'est un désaveu venu aussi du propre camp du président."
+     ],
+     "sources": [
+      {
+       "nom": "RTBF / AFP",
+       "url": "https://www.rtbf.be/article/affaire-epstein-le-congres-contourne-officiellement-le-veto-de-trump-apres-un-vote-au-senat-11831836"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "BHV.",
+     "texte": "Aucune offre de reprise n'a été retenue vendredi par le tribunal des activités économiques de Paris : le grand magasin, vieux de 170 ans, file vers la liquidation. Décision le 11 janvier, environ 650 emplois menacés.",
+     "source": {
+      "nom": "BFMTV via Head Topics",
+      "url": "https://fr.headtopics.com/news/le-tribunal-n-a-retenu-aucune-offre-en-difficulte-depuis-90866882"
+     }
+    },
+    {
+     "titre": "Serbie.",
+     "texte": "L'Union européenne promet 60 millions d'euros après l'explosion d'une usine qui a fait 11 morts et près de 1 800 blessés.",
+     "source": {
+      "nom": "Toute l'Europe",
+      "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/explosion-meurtriere-en-serbie-l-ue-promet-60-millions-d-euros-d-aide-et-reaffirme-son-soutien-a-l-adhesion-du-pays/"
+     }
+    },
+    {
+     "titre": "Ukraine.",
+     "texte": "Une frappe russe a incendié une église cosaque historique sur l'île de Khortytsia, à Zaporijjia.",
+     "source": {
+      "nom": "Euronews",
+      "url": "https://fr.euronews.com/video/2026/12/18/linfo-du-jour-18-decembre-2026-soir"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "Énergie · M&A",
+     "titre": "Shell vend ses stations françaises au propriétaire de Butagaz",
+     "chapo": "L'irlandais DCC Energy reprend 70 sites, dont 48 sur autoroute. L'enseigne au coquillage, elle, ne bouge pas.",
+     "corps": [
+      "L'accord a été signé vendredi, sans que le prix soit dévoilé. Il couvre aussi les bornes de recharge et les installations de gaz naturel liquéfié. La clôture est visée au premier semestre 2027, sous réserve des feux verts réglementaires. Shell garde en France les lubrifiants, l'aviation, le négoce et les énergies bas carbone.",
+      "L'acheteur est lui-même en train de changer de mains : DCC Energy a accepté fin juillet l'offre d'Energy Capital Partners et de KKR, à 5,75 milliards de livres. Face à lui, TotalEnergies domine avec environ 3 300 stations.",
+      "Angle intégration : un détourage classique, avec une marque conservée sous licence de longue durée. Le client ne verra rien ; l'essentiel se jouera en coulisses, dans la séparation des systèmes de paiement, de cartes et d'approvisionnement, et dans les services de transition que le vendeur devra assurer. Intégrer une cible pendant que son propre actionnaire change : un cas d'école de gouvernance."
+     ],
+     "sources": [
+      {
+       "nom": "Europe 1 / AFP",
+       "url": "https://www.europe1.fr/economie/shell-conclut-la-vente-de-son-reseau-francais-de-70-stations-service-1261217"
+      },
+      {
+       "nom": "Zonebourse via Boursorama",
+       "url": "https://www.boursorama.com/bourse/actualites/shell-cede-son-reseau-de-70-stations-service-en-france-a-dcc-energy-b8e8d7e56b1b5c8b84f5c6aeebc40945"
+      }
+     ]
+    },
+    {
+     "surtitre": "SAP · ERP",
+     "titre": "La Gendarmerie migre vers S/4HANA sans intégrateur",
+     "chapo": "La paie et les ressources humaines des militaires basculeront fin mars 2027. Aux commandes : une équipe de gendarmes.",
+     "corps": [
+      "« Nous sommes notre propre intégrateur », résume le général Vincent Béréziat, responsable des systèmes d'information RH, dans un entretien à IT for Business. Le chantier court depuis plus de deux ans, porté par un centre de compétences interne. L'institution partait avec un atout : un ECC à jour, déjà posé sur la base HANA. Elle en profite pour revoir des processus, au lieu de se contenter d'un portage technique.",
+      "Le système reste dans ses propres datacenters, mais le cloud fait débat : il offrirait une solution de repli en cas de panne, et l'accès aux fonctions d'IA que SAP y réserve.",
+      "Angle intégration : internaliser donne la maîtrise du code et du calendrier, à condition de garder les compétences. Pour un groupe qui enchaîne les acquisitions, un noyau dur interne peut valoir mieux qu'un appel d'offres à chaque vague."
+     ],
+     "sources": [
+      {
+       "nom": "IT for Business",
+       "url": "https://www.itforbusiness.fr/vincent-bereziat-gendarmerie-sap-s4hana-integrateur-111314"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Le CAC 40 repasse les 8 100 points, les logiciels reprennent la main",
+     "chapo": "L'indice gagne 0,99 %, à 8 154,31 points, sans effacer les chutes de mardi et mercredi : -0,92 % sur la semaine.",
+     "corps": [
+      "Capgemini mène la danse (+3,81 %, à 127,90 euros) devant Dassault Systèmes (+2,09 %) : les investisseurs délaissent un peu les puces pour les logiciels et les services. À New York, Micron a cédé plus de 8 % malgré de bons trimestriels, ses prévisions de ventes ayant déçu. Société Générale avance de 2,34 % ; selon les syndicats, la banque supprimerait environ 700 postes informatiques dans le monde, dont 229 en France d'ici à fin 2028.",
+      "Hors indice, Nanobiotix s'effondre de près de 35 % : les résultats de son étude phare contre le cancer de la tête et du cou sont repoussés du premier semestre 2027 à la fin 2028. Kering recule de 1,67 % et a perdu la moitié de sa valeur depuis janvier."
+     ],
+     "sources": [
+      {
+       "nom": "BFM Bourse",
+       "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-fin-de-semaine-positive-pour-le-cac-40-qui-repasse-au-dessus-des-8100-points-1175974.html"
+      },
+      {
+       "nom": "AFP via Boursorama",
+       "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-petite-hausse-5a1383e1fa1920342447a02a864aac12"
+      },
+      {
+       "nom": "MoneyVox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111811/semaine-nulle-pour-le-cac-40-societe-generale-s-envole-le-journal-de-la-bourse-du-vendredi-18-decembre"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "MTU Aero Engines – Melrose",
+     "texte": "Le motoriste allemand étudie une offre sur la maison mère de GKN Aerospace, déjà courtisée par Advent et Bain Capital pour 8,79 milliards de livres. Il a jusqu'au 15 janvier pour se décider.",
+     "source": {
+      "nom": "Zonebourse via Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/mtu-aero-engines-envisage-une-offre-de-rachat-sur-melrose-industries-322fb22a151160272047087a3df9fac4"
+     }
+    },
+    {
+     "titre": "Progressive – Fetch Pet Insurance",
+     "texte": "L'assureur américain rachète ce spécialiste des animaux de compagnie à Warburg Pincus pour environ 1,2 milliard de dollars, en numéraire.",
+     "source": {
+      "nom": "Reuters via Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-f080eb80299318730a489479a9835299"
+     }
+    },
+    {
+     "titre": "Sprott Physical Uranium Trust – Yellow Cake",
+     "texte": "Négociations avancées pour un rachat tout en actions valorisant le détenteur d'uranium autour de 1,46 milliard de livres.",
+     "source": {
+      "nom": "Reuters via Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-f080eb80299318730a489479a9835299"
+     }
+    },
+    {
+     "titre": "Impala Platinum – mine Mimosa",
+     "texte": "Le groupe sud-africain reprend les 50 % de Sibanye-Stillwater dans cette mine du Zimbabwe, pour 220 millions de dollars.",
+     "source": {
+      "nom": "Reuters via Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-f080eb80299318730a489479a9835299"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "OM",
+     "titre": "L'UEFA ferme le Vélodrome à l'Europe, l'OM contre-attaque au TAS",
+     "chapo": "Huis clos continental jusqu'à la fin de la saison, déplacements interdits aux supporters, 200 000 euros d'amende : la facture des incidents contre le Levski Sofia est très lourde.",
+     "corps": [
+      "Trois semaines après les débordements du 26 novembre, la commission de discipline a tranché vendredi. S'y ajoute une épée de Damoclès : l'exclusion de la prochaine coupe d'Europe à laquelle Marseille se qualifierait, avec un sursis de deux ans. Parmi les griefs retenus figurent les engins pyrotechniques, les jets d'objets, des comportements discriminatoires et un service de sécurité trop maigre.",
+      "« Cette décision est inacceptable », tonne le président Stéphane Richard. Le club juge la sanction disproportionnée, reproche à l'instance d'avoir ignoré des provocations racistes visant ses supporters et saisit le Tribunal arbitral du sport. Sans changement d'ici là, il n'y aura ni supporters marseillais au Celtic le 21 janvier, ni public contre Anderlecht le 28.",
+      "La semaine avait déjà coûté un point en Ligue 1, retiré par la DNCG. Place au terrain dimanche à 14 h 45, face à Castanet en 32es de finale de la Coupe de France."
+     ],
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/football/olympique-de-marseille/om-enorme-sanction-pour-marseille-apres-les-incidents-face-au-levski-sofia-luefa-inflige-un-huis-clos-total-jusqua-la-fin-de-la-saison-0ef1c9a4-fae9-11f1-a606-fb5dc38b9a4b"
+      },
+      {
+       "nom": "Daily Mercato",
+       "url": "https://www.dailymercato.com/news/om-uefa-huis-clos-saison-levski-sofia-sanction"
+      },
+      {
+       "nom": "Football Club de Marseille",
+       "url": "https://www.footballclubdemarseille.fr/om-actualites/om-cette-decision-est-inacceptable-le-club-annonce-un-recours.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Coupe de France",
+     "titre": "Angers et Nantes à la trappe dès le premier soir",
+     "chapo": "Bayonne et Versailles ont chacun gagné 3-0 vendredi. Strasbourg, lui, n'a pas fait de détail.",
+     "corps": [
+      "Angers a craqué en seconde période au Pays basque, sur des buts de Fortunato, Koné et Nfati. Nantes était déjà mené de deux buts à la pause à Versailles, avant de marquer contre son camp.",
+      "Ailleurs, la hiérarchie a tenu : Strasbourg s'impose 8-0 à Oberlauterbach avec un quadruplé d'Ortega, Lorient gagne 5-1 chez le Stade Bordelais, Clermont étrille le Red Star 6-1 et Saint-Étienne passe de justesse à Pontarlier (2-1). Le tirage des 16es est prévu dimanche à 19 h 45."
+     ],
+     "sources": [
+      {
+       "nom": "Le Phocéen",
+       "url": "https://www.lephoceen.fr/infos-om/vdm/deux-grosses-surprises-et-des-cartons-pour-debuter-les-32es-240351"
+      },
+      {
+       "nom": "Peuple Vert",
+       "url": "https://peuple-vert.fr/asse-actualite/coupe-de-france-programme-tv-32es-finale-2026/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Rugby · Ski",
+     "titre": "Toulouse au Stade de France avec Dupont sur le banc, Val Gardena sous la neige",
+     "chapo": "Le choc de la 12e journée de Top 14 se joue ce soir à Saint-Denis. Dans les Dolomites, le super-G n'a jamais pu partir.",
+     "corps": [
+      "Pour défier le Stade Français, Ugo Mola laisse Antoine Dupont parmi les remplaçants. Simon Daroque débute à la mêlée, Thomas Ramos à l'ouverture, et Jack Willis porte le brassard.",
+      "À Val Gardena, les chutes de neige ont eu raison du super-G vendredi, après deux reports : c'est la troisième épreuve masculine annulée cet hiver. Une descente est au programme ce samedi, avant le géant d'Alta Badia dimanche. Au général, le Brésilien Lucas Pinheiro Braathen garde 88 points d'avance sur Marco Odermatt."
+     ],
+     "sources": [
+      {
+       "nom": "Le Journal toulousain",
+       "url": "https://www.lejournaltoulousain.fr/occitanie/haute-garonne/toulouse/top-14-antoine-dupont-remplacant-pour-le-classico-voici-la-composition-du-stade-toulousain-407840/"
+      },
+      {
+       "nom": "LFM / Keystone-ATS",
+       "url": "https://www.lfm.ch/actualite/sport/le-super-g-de-val-gardena-annule-a-cause-du-mauvais-temps/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Coupe de France, samedi 19 :",
+     "texte": "Châteaubriant – Brest et Cosne – Auxerre à 18 h ; Saint-Pierre Milizac – PSG à 21 h (beIN Sports 1).",
+     "source": {
+      "nom": "Peuple Vert",
+      "url": "https://peuple-vert.fr/asse-actualite/coupe-de-france-programme-tv-32es-finale-2026/"
+     }
+    },
+    {
+     "titre": "Coupe de France, dimanche 20 :",
+     "texte": "Castanet – OM, Lyon – Nancy et Valenciennes – Lille à 14 h 45 ; Marseille Endoume – Bourg-en-Bresse et Riviera FC – Monaco à 17 h 30 ; Lens – Reipertswiller à 21 h.",
+     "source": {
+      "nom": "Peuple Vert",
+      "url": "https://peuple-vert.fr/asse-actualite/coupe-de-france-programme-tv-32es-finale-2026/"
+     }
+    },
+    {
+     "titre": "Top 14, samedi 19 :",
+     "texte": "Lyon – Toulon à 14 h 30 ; La Rochelle – Castres, Clermont – Montpellier, Bayonne – Perpignan et Racing 92 – Vannes à 16 h 35 ; Stade Français – Toulouse à 21 h.",
+     "source": {
+      "nom": "LNR",
+      "url": "https://top14.lnr.fr/calendrier-et-resultats"
+     }
+    },
+    {
+     "titre": "Top 14, dimanche 20 :",
+     "texte": "Bordeaux-Bègles – Pau à 21 h 05, sur Canal+.",
+     "source": {
+      "nom": "LNR",
+      "url": "https://top14.lnr.fr/calendrier-et-resultats"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "19 décembre 1915 : Édith Piaf naît à l'hôpital, pas sur un trottoir",
+     "chapo": "La Môme aurait 111 ans aujourd'hui. Au 72, rue de Belleville, une plaque raconte une bien plus belle histoire que l'état civil.",
+     "corps": [
+      "Elle serait venue au monde « sur les marches de cette maison », « dans le plus grand dénuement », recueillie dans la pèlerine d'un agent de police. La plaque, dévoilée par Maurice Chevalier, y est toujours. Mais l'acte de naissance est formel : Édith Giovanna Gassion est née au 4, rue de la Chine, soit à l'hôpital Tenon, dans le même arrondissement. Son biographe Robert Belleret parle d'un « demi-mensonge ».",
+      "Le prénom, lui, est bien chargé d'histoire. Ses parents l'auraient choisi en hommage à Edith Cavell, l'infirmière britannique fusillée par les Allemands en Belgique deux mois plus tôt. Piaf, « moineau » en argot parisien, viendra en 1935, quand Louis Leplée engage au Gerny's celle qu'il présente comme « la môme Piaf »."
+     ],
+     "sources": [
+      {
+       "nom": "Ville de Paris",
+       "url": "https://www.paris.fr/pages/une-balade-sur-les-pas-d-edith-piaf-18776"
+      },
+      {
+       "nom": "RTBF / AFP",
+       "url": "https://www.rtbf.be/article/edith-piaf-100-ans-et-une-voix-qui-vibre-toujours-9161023"
+      },
+      {
+       "nom": "Wikimonde",
+       "url": "https://wikimonde.com/article/%C3%89dith_Piaf"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "« Plumer l'oie sans la faire crier » : la formule de Colbert n'est pas de Colbert",
+     "chapo": "La plus célèbre définition de l'impôt tombe à pic au lendemain d'un budget. Elle a seulement changé d'auteur, et de volaille, en chemin.",
+     "corps": [
+      "On la cite dans tous les débats fiscaux : l'art de l'impôt consisterait à plumer l'oie pour obtenir le plus de plumes avec le moins de cris possible. La signature est prestigieuse : Jean-Baptiste Colbert, le grand argentier de Louis XIV.",
+      "Or Colbert meurt en 1683, et la plus ancienne attribution à son nom repérée par le site Quote Investigator date de 1884, dans une encyclopédie américaine. Deux siècles de silence : c'est très peu solide. La piste sérieuse mène à Turgot, futur ministre de Louis XVI. Le 7 septembre 1766, il écrit au philosophe David Hume et parle de « plumer la poule sans la faire crier ». L'expression circulait déjà ; il l'applique à l'impôt. La poule est devenue une oie dans les textes anglais du XIXe siècle, et les deux ministres des finances ont peut-être été confondus.",
+      "Quand la placer : en comité de synergies, quand quelqu'un propose de prélever un peu partout en espérant que personne ne le remarque. Phrase prête à dire : « On prête à Colbert l'art de plumer l'oie sans la faire crier. En fait c'était sans doute Turgot, et c'était une poule. Mais la question reste la bonne : nos économies, est-ce qu'on les choisit parce qu'elles créent de la valeur, ou parce que ceux qui les paient ne crient pas ? »"
+     ],
+     "sources": [
+      {
+       "nom": "Quote Investigator",
+       "url": "https://quoteinvestigator.com/2018/04/16/tax/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Sam. 19",
+   "quoi": "Journée de mobilisation, rassemblements interdits dans les Bouches-du-Rhône ; Milizac – PSG et Stade Français – Toulouse à 21 h"
+  },
+  {
+   "quand": "Dim. 20",
+   "quoi": "Castanet – OM à 14 h 45 (France 3, beIN Sports 1) ; tirage des 16es de finale de la Coupe de France à 19 h 45"
+  },
+  {
+   "quand": "Mer. 23",
+   "quoi": "Entrée en vigueur du taux de dépôt de la BCE à 2,75 %"
+  },
+  {
+   "quand": "Jeu. 24",
+   "quoi": "Date limite pour une offre ferme d'Altria et Japan Tobacco sur Imperial Brands"
+  },
+  {
+   "quand": "Sam. 2 janv. · 17 h",
+   "quoi": "Reprise de la Ligue 1 : Brest – OM"
+  },
+  {
+   "quand": "Lun. 11 janv.",
+   "quoi": "Décision du tribunal sur le sort du BHV"
+  }
+ ]
+}
