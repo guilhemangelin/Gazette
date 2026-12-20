@@ -1,0 +1,409 @@
+{
+ "date": "2026-12-20",
+ "numero": 16,
+ "genere_le": "2026-12-20T06:24:37+01:00",
+ "chiffres": [
+  {
+   "label": "Rachat de SFR",
+   "valeur": "20,35 Md€",
+   "variation": "",
+   "note": "valeur d'entreprise ; 750 M€ versés dès la signature"
+  },
+  {
+   "label": "CAC 40 sur la semaine",
+   "valeur": "8 154,31",
+   "variation": "-0,92 %",
+   "note": "clôture de vendredi 18 ; point bas à 8 013 mercredi"
+  },
+  {
+   "label": "Manifestants samedi",
+   "valeur": "73 000",
+   "variation": "",
+   "note": "selon l'Intérieur ; 662 interpellations ; « plus de 100 000 » pour l'Union étudiante"
+  },
+  {
+   "label": "Milizac – PSG",
+   "valeur": "0-6",
+   "variation": "",
+   "note": "32es de finale de la Coupe de France, doublé d'Akliouche"
+  }
+ ],
+ "une": {
+  "rubrique": "Économie",
+  "titre": "SFR vendu à ses trois rivaux pour 20,35 milliards : la signature, enfin",
+  "chapo": "Bouygues Telecom, Free et Orange ont conclu un accord engageant avec Altice France. Les syndicats ont signé aussi. Reste le plus long : convaincre l'Autorité de la concurrence, puis démonter un opérateur.",
+  "corps": [
+   "C'est fait, du moins sur le papier. Les trois concurrents de SFR ont officialisé samedi le contrat qui leur permet de se partager l'essentiel de l'opérateur, pour une valeur d'entreprise de 20,35 milliards d'euros. Bouygues Telecom prend environ 42 % de la facture, Free 31 % et Orange 27 %, des proportions qui pourront encore bouger avec les bases de clients. Altice France encaisse tout de suite 750 millions, en avance sur le prix. Le protocole datait du 6 juin, et l'échéance du 6 décembre avait été manquée.",
+   "Côté social, six mois de négociation ont abouti à un accord avec l'Unsa, la CFDT et la CFTC. L'emploi des 8 000 salariés concernés est garanti jusqu'à 24 mois après la réalisation de la vente. Quelque 5 000 d'entre eux se verront proposer un CDI chez l'un des acheteurs ; les 3 000 autres resteront chez SFR pour conduire la migration, avec une priorité d'embauche ensuite. Les indemnités de départ volontaire pourront atteindre 40,3 mois de salaire, selon l'AFP citée par Next.",
+   "Rien ne change pour les abonnés dans l'immédiat. Les acheteurs visent une finalisation d'ici à fin 2027, sans la garantir : l'Autorité de la concurrence doit examiner les trois dossiers ensemble, et Next évoque au moins 18 mois d'instruction. Les activités outre-mer, XP Fibre, UltraEdge, Intelcia et Altice Technical Services restent hors du périmètre.",
+   "Angle intégration : l'opération tient moins de la fusion que du découpage à trois, avec une cible qui doit continuer à tourner pendant qu'on la vide. Deux points à surveiller. La rétention, d'abord : la garantie d'emploi court 24 mois, quand la migration s'étalera sur plusieurs années. La période d'attente, ensuite : d'ici au feu vert, les acheteurs restent des concurrents et ne peuvent pas piloter SFR. Tout devra être préparé sans rien exécuter."
+  ],
+  "sources": [
+   {
+    "nom": "Communiqué Orange / GlobeNewswire",
+    "url": "https://www.globenewswire.com/news-release/2026/12/19/3424771/0/fr/orange-acquisition-de-sfr-bouygues-telecom-free-groupe-iliad-et-orange-signent-un-accord-engageant-avec-altice-france-et-un-accord-social-avec-les-organisations-syndicales.html"
+   },
+   {
+    "nom": "Next",
+    "url": "https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/"
+   },
+   {
+    "nom": "Mediaterranee",
+    "url": "https://www.mediaterranee.com/1962026-le-rachat-de-sfr-est-signe-et-vos-forfaits-ne-changent-pas-pour-linstant.html"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Marseille",
+     "titre": "Lacrymogènes sur le Vieux-Port, le marché de Noël sous haute garde",
+     "chapo": "Malgré l'interdiction de tout rassemblement, 2 500 personnes ont manifesté samedi à Marseille, selon la préfecture.",
+     "corps": [
+      "En milieu d'après-midi, un cortège d'un millier de personnes a pris la direction du marché de Noël. Les forces de l'ordre sont intervenues au gaz lacrymogène sur le Vieux-Port, et la brigade motorisée s'est déployée dans les petites rues. Le maire Benoît Payan a indiqué que des policiers municipaux avaient été visés par des casseurs.",
+      "Le préfet Jacques Witkowski avait fait état d'appels à s'en prendre au marché de Noël. Aucun bilan détaillé des dégâts ni des interpellations dans la ville ne figurait dans les sources consultées ce matin. L'interdiction de rassemblement court jusqu'à lundi matin."
+     ],
+     "sources": [
+      {
+       "nom": "Jean-Marc Morandini",
+       "url": "https://www.jeanmarcmorandini.com/article-660444-en-direct-manifs-du-19-dec-seulement-73000-personnes-dans-les-rues-en-france-interieur-a-paris-de-nombreux-corteges-sauvages-sont-dans-le-centre-incidents-a-nantes-lyon-toulouse-bordeaux-marseille.html"
+      },
+      {
+       "nom": "Jean-Marc Morandini",
+       "url": "https://www.jeanmarcmorandini.com/article-660504-manifs-du-19-decembre-les-images-de-marseille-un-millier-de-personnes-se-dirigent-vers-le-marche-de-noel-situe-sur-le-vieux-port-provoquant-l-intervention-des-forces-de-l-ordre-video.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Mobilisation",
+     "titre": "73 000 manifestants, 662 interpellations : la rue s'essouffle sans s'éteindre",
+     "chapo": "Plus de monde que le 28 novembre, beaucoup moins que le 17 octobre. Le ministre de l'Intérieur se dit satisfait.",
+     "corps": [
+      "La courbe raconte le mouvement : 550 000 personnes le 17 octobre, 146 000 le 7 novembre, 44 500 le 28, et 73 000 ce samedi, selon les autorités. L'Union étudiante en revendique plus de 100 000. À Paris, 2 500 personnes se sont retrouvées cours de Vincennes, seul rassemblement proposé par la préfecture, tandis que des cortèges sauvages réunissaient environ 3 000 personnes dans le centre.",
+      "Laurent Nuñez, qui avait mobilisé 70 000 policiers et gendarmes, assure qu'il n'y a « pas d'incident majeur ». Des tensions ont pourtant éclaté à Nantes, Bordeaux ou Toulouse. Le ministre prévient qu'en cas de nouvel appel, les centres-villes seront de nouveau interdits."
+     ],
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-du-19-decembre-un-total-de-662-interpellations-en-france-annonce-laurent-nunez-90c87ac9-c15e-43d5-9335-ebc98875a123"
+      },
+      {
+       "nom": "TF1 Info via 1001RSS",
+       "url": "https://1001rss.com/article/4622659-mobilisation-du-19-decembre-73-000-manifestants-et-662-interpellations-apres-une-journee-marquee-par-des-actions-violentes"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ukraine",
+     "titre": "Trois courtes trêves, et l'espoir prudent de Zelensky",
+     "chapo": "Le président ukrainien voit dans les pauses des fêtes une « très bonne chance » d'arriver à un cessez-le-feu durable, si Moscou le veut.",
+     "corps": [
+      "Les armes doivent se taire à Noël, au Nouvel An puis au Noël orthodoxe russe, début janvier. Ces trêves avaient été annoncées par Donald Trump.",
+      "En attendant, la guerre continue. L'Ukraine a visé vendredi soir la raffinerie russe d'Ilsky, dans la région de Krasnodar. Vladimir Poutine, lui, a relevé par décret le plafond des effectifs de ses forces armées à près de 2,44 millions de personnes, dont 1,55 million de militaires : la cinquième hausse de l'année."
+     ],
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-zelensky-espere-un-cessez-le-feu-grace-aux-treves-poutine-accroit-les-effectifs-de-larmee-russe-le-point-sur-la-nuit-21e5f616-fb61-11f1-ac39-07ca3283b1bc"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Lampedusa.",
+     "texte": "Le naufrage d'une embarcation partie de Libye, dans la nuit de jeudi à vendredi, a fait 19 morts, dont neuf enfants. Il y a 32 survivants.",
+     "source": {
+      "nom": "Libnanews",
+      "url": "https://libnanews.com/naufrage-a-lampedusa-le-bilan-monte-a-19-morts/"
+     }
+    },
+    {
+     "titre": "Alsace.",
+     "texte": "Cinq blessés dans l'incendie d'un local de stockage de l'usine Safran de Molsheim, classée Seveso seuil haut. La préfecture écarte tout risque toxique dans les fumées ; l'origine du feu est inconnue.",
+     "source": {
+      "nom": "Euronews",
+      "url": "https://fr.euronews.com/2026/12/19/alsace-cinq-blesses-dans-lincendie-dune-usine-safran-classee-a-haut-risque"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "LBO · M&A",
+     "titre": "Verisure : CVC prêt à sortir de la Bourse le géant des alarmes, un an après son arrivée",
+     "chapo": "Selon des sources citées par Reuters, le fonds en est aux derniers préparatifs. L'action a pris 4,75 % vendredi, à 12,12 euros.",
+     "corps": [
+      "Entré à la Bourse de Stockholm en octobre 2025 à 13,25 euros par action, pour une valorisation de 13,7 milliards, le spécialiste de la télésurveillance n'a pas tenu son cours. Une offre pourrait arriver dans les prochaines semaines, sans certitude : ni prix ni prime ne sont connus. Hellman & Friedman, premier actionnaire avec environ 44 %, resterait probablement au capital, d'après Bloomberg.",
+      "Angle finance : fin novembre, des banques proposaient jusqu'à 11 milliards d'euros de dette pour l'opération. Le groupe porte déjà près de 5 milliards de dette nette, soit 2,7 fois son Ebitda. Ses abonnements récurrents rassurent les prêteurs, mais un tel levier laisserait peu de place à une hausse du taux de résiliation."
+     ],
+     "sources": [
+      {
+       "nom": "MarketScreener / Reuters",
+       "url": "https://www.marketscreener.com/news/sources-cvc-is-close-to-making-bid-for-verisure-reuters-ce7850d2d980ff23"
+      },
+      {
+       "nom": "France Épargne",
+       "url": "https://www.france-epargne.fr/news/verisure-les-banques-proposent-jusqua-11-milliards-deuros-de-dette-a-cvc-pour-un-rachat"
+      },
+      {
+       "nom": "Swissinfo / Bloomberg",
+       "url": "https://www.swissinfo.ch/eng/banks-pitch-cvc-%E2%82%AC11-billion-debt-for-possible-verisure-deal/92437607"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech · IA",
+     "titre": "Numérique : les éditeurs s'envolent, les ESN patinent",
+     "chapo": "Le marché français atteint 73,7 milliards d'euros en 2026 (+3,5 %), d'après le bilan Numeum-Xerfi présenté le 8 décembre. Mais la croissance est très mal partagée.",
+     "corps": [
+      "Les éditeurs et plateformes cloud progressent de 10,7 %, quand les ESN se contentent de 1,5 %. Et parmi elles, la taille compte : +3,4 % au-delà de 1 000 salariés, +0,3 % sous les 250. Plus de quatre ESN sur dix voient leur marge reculer, et 43 % embauchent moins de juniors.",
+      "L'IA tient moins vite ses promesses que prévu : les ESN chiffrent leurs gains de productivité de 2026 à 12,2 %, contre 15,4 % annoncés en juillet. Chez les éditeurs, on passe de 18,3 % à 12,4 %. « Les acheteurs ont repris le pouvoir », constate Charles Mauclair, de Numeum.",
+      "Angle intégration / finance : pour qui achète de la prestation ERP, la négociation est plutôt favorable. Pour qui achète une ESN, mieux vaut vérifier si les gains de productivité promis restent dans la marge ou repartent chez le client."
+     ],
+     "sources": [
+      {
+       "nom": "InformatiqueNews",
+       "url": "https://www.informatiquenews.fr/numeum-marche-numerique-2026-croissance-esn-252187"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "La semaine du CAC 40 : STMicro +14 %, Stellantis -13 %",
+     "chapo": "Derrière un recul hebdomadaire limité à 0,92 %, l'indice cache de très grands écarts.",
+     "corps": [
+      "STMicroelectronics finit à 43,40 euros, en hausse de 13,92 % dividende compris. Orange prend 6,67 % à la veille de la signature du dossier SFR, et Dassault Systèmes 4,04 %.",
+      "À l'autre bout, Stellantis abandonne 13,33 %, à 2,69 euros : le constructeur arrêtera temporairement neuf usines nord-américaines début 2027 et a dû démentir une augmentation de capital. Kering perd 10,48 %, EssilorLuxottica 7,38 %. Prochain repère : mercredi, le taux de dépôt de la BCE passe à 2,75 %."
+     ],
+     "sources": [
+      {
+       "nom": "Upside",
+       "url": "https://www.upside24.com/articles/semaine-cac-40-stellantis-perd-st-gagne"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Boston Scientific – Penumbra",
+     "texte": "Bruxelles autorise sous conditions le rachat du spécialiste américain des dispositifs vasculaires.",
+     "source": {
+      "nom": "Reuters via Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-f080eb80299318730a489479a9835299"
+     }
+    },
+    {
+     "titre": "Solunion – Allianz Trade Brésil",
+     "texte": "La coentreprise d'Allianz Trade et de Mapfre reprend les activités brésiliennes de l'assureur-crédit. Montant non précisé.",
+     "source": {
+      "nom": "Reuters via Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-f080eb80299318730a489479a9835299"
+     }
+    },
+    {
+     "titre": "Jencap – Tysers Live",
+     "texte": "Une filiale du courtier reprend cette activité à l'australien AUB, pour un maximum de 74 millions de livres en numéraire.",
+     "source": {
+      "nom": "Reuters via Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-f080eb80299318730a489479a9835299"
+     }
+    },
+    {
+     "titre": "Gencom – Sheraton Grand Chicago Riverwalk",
+     "texte": "L'investisseur de Miami s'offre cet hôtel de congrès de 1 218 chambres. Prix non communiqué ; Marriott en garde la gestion, un cas où l'actif change de mains mais pas l'exploitant.",
+     "source": {
+      "nom": "La Tribune de l'Hôtellerie",
+      "url": "https://latribunedelhotellerie.com/gencom-acquisition-sheraton-grand-chicago-riverwalk/"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "OM",
+     "titre": "Castanet, dernier examen avant les vacances",
+     "chapo": "L'OM joue cet après-midi son 32e de finale au Stadium de Toulouse. En face, une équipe de National 2 qui a déjà sorti Pau.",
+     "corps": [
+      "Après une semaine noire, entre le point retiré par la DNCG et le huis clos européen, Bruno Genesio demande surtout de la patience à ses joueurs. Il s'attend à dominer et insiste sur les transitions. Le club connaît le piège : Andrézieux en 2019 et Canet en 2021 l'ont déjà éliminé à ce niveau.",
+      "Jeffrey de Lange garde le but. Ulisses Garcia et Derek Cornelius sont absents ; Emerson, ménagé vendredi matin, doit être du groupe. Le coach parle de « la saison des premières » à propos des sanctions.",
+      "Ensuite, coupure jusqu'à la reprise de l'entraînement le 28 décembre. Le mois de janvier sera dense : Brest le 2, Lille le 15, le Celtic le 21 et Anderlecht le 28 en Ligue Europa."
+     ],
+     "sources": [
+      {
+       "nom": "Le Méridional",
+       "url": "https://lemeridional.com/a-la-une/cdf-conference-genesio/"
+      },
+      {
+       "nom": "Football365 via Shango Media",
+       "url": "https://www.shango.media/foot-365-comment-lom-va-jouer-contre-castanet-12164565"
+      },
+      {
+       "nom": "Football Club de Marseille",
+       "url": "https://www.footballclubdemarseille.fr/agenda-matchs-om/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Coupe de France",
+     "titre": "Le PSG déroule, Auxerre tremble, Brest se sauve",
+     "chapo": "Les Parisiens passent 6-0 contre Saint-Pierre Milizac, à Brest.",
+     "corps": [
+      "Maghnes Akliouche a lancé la soirée d'un doublé avant la pause. Ndjantou, Torres, Idder et Mayulu ont alourdi l'addition, les trois derniers dans les dix dernières minutes. Lucas Chevalier était titulaire dans le but.",
+      "Les autres pensionnaires de Ligue 1 ont moins ri. Auxerre a eu besoin des tirs au but pour écarter Cosne, club de Régional 1 (0-0, 5-4). Brest s'en sort dans le temps additionnel à Châteaubriant (1-0) et Le Havre bat le Racing Club de France 2-1. Troyes s'est promené : 7-0 contre Saint-Paul-en-Jarez."
+     ],
+     "sources": [
+      {
+       "nom": "Sud Radio / AFP",
+       "url": "https://www.sudradio.fr/sport-rugby/sport/coupe-de-france-pas-de-mauvaise-surprise-pour-les-clubs-de-l1-le-psg-en-balade"
+      },
+      {
+       "nom": "BeFoot",
+       "url": "https://www.befoot.net/milizac-psg-coupe-de-france-resultat/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Top 14",
+     "titre": "Le Stade Français renverse la table, Toulouse échoue à quatre points",
+     "chapo": "32-28 devant 60 000 spectateurs au Stade de France. Paris menait de 24 points avant de trembler jusqu'au bout.",
+     "corps": [
+      "Ward, dès la première minute, Dakuwaqa et Scelzo ont mis Toulouse la tête sous l'eau. Les Rouge et Noir sont revenus à 24-14 à la pause, puis à une longueur après l'essai de Capuozzo. Une pénalité de Carbonel, à six minutes de la fin, a fait la différence. C'est la troisième défaite de suite des Toulousains à l'extérieur en championnat.",
+      "Ailleurs, l'exploit est castrais : la lanterne rouge gagne 25-12 à La Rochelle. Bayonne écrase Perpignan 68-27, le Racing 92 domine Vannes 44-34, Clermont bat Montpellier 20-16 et Lyon s'impose 28-15 face à Toulon."
+     ],
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/rugby/top-14/direct-stade-francais-stade-toulousain-soir-de-rugby-au-stade-de-france-suivez-le-match-de-la-12e-journee-du-top-14-3fdc59aa-b53c-4b35-b4cb-001fec5a8849"
+      },
+      {
+       "nom": "Quinze Mondial via Shango Media",
+       "url": "https://www.shango.media/quinze-mondial-top-14-castres-realise-lexploit-a-la-rochelle-bayonne-cartonne-contre-perpignan-12164096"
+      },
+      {
+       "nom": "TV-Sports",
+       "url": "https://tv-sports.fr/rugby/lyon-toulon-top-14-e4537081/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Coupe de France, aujourd'hui :",
+     "texte": "Castanet – OM, Lyon – Nancy, Paris FC – Sochaux, Sablé – Rennes et Valenciennes – Lille à 14 h 45 ; Marseille Endoume – Bourg-en-Bresse et Riviera FC – Monaco à 17 h 30 ; Lens – Reipertswiller à 21 h.",
+     "source": {
+      "nom": "Ouest-France",
+      "url": "https://www.ouest-france.fr/sport/football/coupe-de-france/calendrier-resultats/32emes-de-finale/"
+     }
+    },
+    {
+     "titre": "Top 14, aujourd'hui :",
+     "texte": "Bordeaux-Bègles – Pau à 21 h 05 sur Canal+, choc du haut de tableau.",
+     "source": {
+      "nom": "LNR",
+      "url": "https://top14.lnr.fr/calendrier-et-resultats"
+     }
+    },
+    {
+     "titre": "Ski alpin :",
+     "texte": "Géant d'Alta Badia aujourd'hui à 10 h 30 et 13 h 30, puis slalom nocturne lundi à 17 h 45 et 21 h.",
+     "source": {
+      "nom": "Guide-ski",
+      "url": "https://guide-ski.fr/coupe-monde-ski-alta-badia-2026/"
+     }
+    },
+    {
+     "titre": "Val Gardena :",
+     "texte": "La descente prévue samedi a été annulée à son tour, au lendemain du super-G.",
+     "source": {
+      "nom": "Sports Infos",
+      "url": "https://www.ski-nordique.net/?id=6758555"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "20 décembre 1803 : la Louisiane devient américaine, après vingt jours sous drapeau français",
+     "chapo": "À La Nouvelle-Orléans, le préfet Laussat rend les clés d'un territoire dont la France venait à peine de reprendre possession.",
+     "corps": [
+      "L'Espagne avait promis la Louisiane à Bonaparte par un traité secret en 1800, mais la remise officielle n'a lieu que le 30 novembre 1803. Or la France l'a déjà revendue : l'accord avec les États-Unis est daté du 30 avril. Le 20 décembre, au Cabildo, Pierre-Clément de Laussat transmet donc le territoire aux envoyés de Jefferson, William Claiborne et le général Wilkinson. Dans le secteur de Saint-Louis, il faudra attendre mars 1804.",
+      "Le prix : 80 millions de francs, soit 15 millions de dollars, pour plus de 2,1 millions de km². Environ 7 cents l'hectare. Les négociateurs américains n'avaient mandat que pour 10 millions. Le montage passe par deux banques, Baring à Londres et Hope à Amsterdam, avec des obligations à 6 %. Avec les intérêts, la note finale approche 27 millions de dollars. Signature au printemps, transfert en décembre : le décalage entre signing et closing ne date pas d'hier."
+     ],
+     "sources": [
+      {
+       "nom": "National Park Service",
+       "url": "https://www.nps.gov/articles/000/louisiana-territory-officially-transferred.htm"
+      },
+      {
+       "nom": "BnF – France-Amériques",
+       "url": "https://heritage.bnf.fr/france-ameriques/en/louisiana-purchase-1803"
+      },
+      {
+       "nom": "World History Encyclopedia",
+       "url": "https://www.worldhistory.org/trans/fr/1-19589/vente-de-la-louisiane-aux-etats-unis/"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "L'œuf de Colomb, ou l'art de trouver évident ce que personne n'avait fait",
+     "chapo": "« Il suffisait d'y penser » : la réplique est célèbre. Elle avait déjà servi à un architecte florentin.",
+     "corps": [
+      "La scène se passe à un banquet, en Espagne. Un noble lance à Christophe Colomb que, sans lui, un autre aurait bien fini par trouver les Indes. Le navigateur parie alors que personne ne fera tenir un œuf debout. Tous échouent. Il tape doucement l'œuf sur la table, écrase un peu la coquille, et l'œuf tient. Une fois montré, c'est facile.",
+      "L'histoire est très probablement une légende. Elle apparaît chez l'Italien Girolamo Benzoni en 1565, des décennies après la mort de Colomb. Surtout, Giorgio Vasari avait raconté presque la même en 1550, avec Filippo Brunelleschi : sommé de dévoiler sa maquette pour la coupole de Florence, l'architecte aurait proposé de confier le chantier à celui qui ferait tenir un œuf sur le marbre. Cette version-là est jugée fantaisiste elle aussi. La coupole, elle, est bien réelle, et fut achevée en 1436.",
+      "Quand la placer : en bilan de projet, quand quelqu'un juge après coup que la solution était évidente. Ou à l'inverse, avant de livrer sa méthode dans une négociation. Phrase prête à dire : « C'est l'œuf de Colomb : une fois qu'on l'a vu, tout le monde sait le faire. L'anecdote est sans doute inventée, et on la racontait déjà sur l'architecte du dôme de Florence. Mais la leçon tient : une bonne solution a l'air évidente après, jamais avant. »"
+     ],
+     "sources": [
+      {
+       "nom": "Wikipédia (en)",
+       "url": "https://en.wikipedia.org/wiki/Egg_of_Columbus"
+      },
+      {
+       "nom": "The Critic",
+       "url": "https://thecritic.co.uk/brunelleschis-egg/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Dim. 20",
+   "quoi": "Castanet – OM à 14 h 45 ; tirage des 16es de finale de la Coupe de France à 19 h 45 ; Bordeaux-Bègles – Pau à 21 h 05"
+  },
+  {
+   "quand": "Lun. 21",
+   "quoi": "Fin de l'interdiction des rassemblements dans les Bouches-du-Rhône ; slalom nocturne d'Alta Badia"
+  },
+  {
+   "quand": "Mer. 23",
+   "quoi": "Le taux de dépôt de la BCE passe à 2,75 %"
+  },
+  {
+   "quand": "Jeu. 24",
+   "quoi": "Date limite pour une offre ferme d'Altria et Japan Tobacco sur Imperial Brands"
+  },
+  {
+   "quand": "Sam. 2 janv. · 17 h",
+   "quoi": "Reprise de la Ligue 1 : Brest – OM"
+  },
+  {
+   "quand": "Lun. 11 janv.",
+   "quoi": "Décision du tribunal sur le sort du BHV"
+  }
+ ]
+}
