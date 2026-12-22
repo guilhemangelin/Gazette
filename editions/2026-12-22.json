@@ -1,0 +1,401 @@
+{
+ "date": "2026-12-22",
+ "numero": 18,
+ "genere_le": "2026-12-22T06:19:43+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 221,56",
+   "variation": "+0,82 %",
+   "note": "clôture de lundi 21 ; la Bourse de Paris fermera jeudi à 14 h 05"
+  },
+  {
+   "label": "Vinci",
+   "valeur": "113,00 €",
+   "variation": "-3,75 %",
+   "note": "plus forte baisse du CAC 40 après l'abaissement de ses objectifs 2026"
+  },
+  {
+   "label": "Trane – Baltimore Aircoil",
+   "valeur": "6,75 Md$",
+   "variation": "",
+   "note": "le plus gros deal annoncé lundi"
+  },
+  {
+   "label": "Capture de Super Heavy",
+   "valeur": "T+6 min 27 s",
+   "variation": "",
+   "note": "premier booster Starship V3 rattrapé par la tour, lundi soir"
+  }
+ ],
+ "une": {
+  "rubrique": "Économie",
+  "titre": "Budget 2027 : la facture tombe sur les autoroutes, Vinci et Eiffage décrochent",
+  "chapo": "Trois jours après l'adoption définitive du budget, les deux concessionnaires chiffrent le coût des nouvelles taxes et renoncent à leurs objectifs de hausse. Vinci a signé la plus forte baisse du CAC 40.",
+  "corps": [
+   "La note est arrivée lundi à l'ouverture. Vinci, qui promettait jusqu'ici des résultats 2026 en progression, annonce désormais un recul de son résultat opérationnel comme de son bénéfice net. Eiffage suit le même chemin. En cause : la loi de finances 2027, adoptée vendredi après que Sébastien Lecornu a survécu à quatre motions de censure.",
+   "Le texte frappe deux fois. Son article 22 porte la taxe sur les infrastructures de transport de longue distance, qui vise autoroutes et aéroports, de 4,6 % à 12,2 % au maximum ; l'État en attend 1,4 milliard d'euros, contre 600 millions auparavant. Et la surtaxe d'impôt sur les sociétés est reconduite. Pour Vinci, l'addition atteint environ 825 millions d'euros sur 2026-2027, dont 460 millions dès 2026 au titre de la seule taxe. Eiffage chiffre l'impact à 140 millions sur son bénéfice net 2026 ; les concessions pèsent les deux tiers de son résultat opérationnel courant.",
+   "La Bourse a sanctionné sans attendre : Vinci a cédé 3,75 %, à 113 euros, et Eiffage 2,2 %. Barclays a aussitôt abaissé ses prévisions de bénéfice par action sur 2026-2030, de 14 % en moyenne pour Vinci et de 9 % pour Eiffage. Seule éclaircie : Vinci maintient un objectif de 6 milliards d'euros de flux de trésorerie, au-dessus du consensus. Le patron de sa branche concessions avait menacé d'aller en justice, y voyant une rupture des contrats.",
+   "Angle finance : le dossier rappelle qu'une concession reste un actif régulé, dont la valeur dépend autant de Bercy que du trafic. Pour tout acquéreur ou investisseur, le risque fiscal et contractuel se modélise désormais comme un paramètre central, pas comme une note de bas de page."
+  ],
+  "sources": [
+   {
+    "nom": "BFM Bourse",
+    "url": "https://www.tradingsat.com/vinci-FR0000125486/actualites/vinci-une-facture-de-pres-d-1-milliard-d-euros-en-cumule-plombes-par-les-taxes-du-budget-2027-vinci-et-eiffage-sabrent-leurs-objectifs-et-reculent-en-bourse-1176039.html"
+   },
+   {
+    "nom": "MoneyVox",
+    "url": "https://www.moneyvox.fr/bourse/actualites/111835/cac-40-en-hausse-vinci-plonge-le-journal-de-la-bourse-du-lundi-21-decembre-2026"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Diplomatie",
+     "titre": "Eisenkot à Mar-a-Lago : premier tête-à-tête avec Trump, l'Iran en tête",
+     "chapo": "Douze jours après avoir succédé à Benjamin Netanyahu, le nouveau Premier ministre israélien s'envole pour la Floride.",
+     "corps": [
+      "Gadi Eisenkot rencontre Donald Trump ce mardi dans sa résidence de Mar-a-Lago. L'ancien chef d'état-major, en poste depuis le 10 décembre, a annoncé son départ sur X et promis une réunion « très courte et ciblée », dont l'Iran sera le sujet principal.",
+      "Les deux hommes se sont déjà parlé deux fois au téléphone ; Trump l'appelle « le général ». Sur Gaza, Eisenkot entend poursuivre la guerre jusqu'à la fin du pouvoir du Hamas, tout en appliquant le plan de paix américain d'octobre 2025, aujourd'hui à l'arrêt. Il promet aussi de sévir contre les colons violents, sans renoncer à la colonisation."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama (AFP)",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/le-nouveau-premier-ministre-israelien-va-rencontrer-trump-aux-etats-unis-4f38c1eb105fc68cb94065c6c53c5ec7"
+      },
+      {
+       "nom": "Le Petit Journal",
+       "url": "https://lepetitjournal.com/tel-aviv/actualites/le-nouveau-premier-ministre-israelien-va-rencontrer-trump-aux-etats-unis-463282"
+      }
+     ]
+    },
+    {
+     "surtitre": "Serbie",
+     "titre": "L'ancien Premier ministre Miloš Vučević arrêté pour corruption",
+     "chapo": "Le parquet de Novi Sad le soupçonne d'abus de fonctions et de blanchiment quand il dirigeait la ville.",
+     "corps": [
+      "Coup de tonnerre à Belgrade : Miloš Vučević, Premier ministre jusqu'à sa démission en janvier 2025 sous la pression de la rue, a été interpellé lundi avec plusieurs autres suspects. Le parquet supérieur de Novi Sad évoque abus de fonctions, blanchiment et fraude fiscale.",
+      "L'affaire remonte à ses années de maire (2012-2022) : des terrains auraient été expropriés à prix gonflés, hors des procédures, pour une route jamais construite. Une société privée en aurait tiré 38 millions de dinars, environ 322 000 euros. Les suspects sont gardés à vue 48 heures. L'arrestation intervient deux mois après la défaite du SNS aux législatives anticipées du 25 octobre face au mouvement étudiant né après le drame de la gare de Novi Sad (16 morts)."
+     ],
+     "sources": [
+      {
+       "nom": "Euronews",
+       "url": "https://www.euronews.com/2026/12/21/serbias-former-pm-milos-vucevic-arrested-for-alleged-corruption-officials-say"
+      }
+     ]
+    },
+    {
+     "surtitre": "Espace",
+     "titre": "Starship : le booster rattrapé au vol, le vaisseau attendu ce soir",
+     "chapo": "Pour son seizième vol, SpaceX a enfin récupéré un Super Heavy de nouvelle génération. Reste le plus dur : rattraper aussi l'étage supérieur.",
+     "corps": [
+      "Après une tentative avortée dimanche à cause d'une fuite au sol, Starship a décollé lundi soir de Starbase, au Texas. Six minutes et 27 secondes plus tard, les bras de la tour, surnommés « Mechazilla », ont saisi le Booster 23. C'est la première capture d'un Super Heavy V3, après quatre échecs. Les ingénieurs avaient coupé les moteurs un peu plus tôt pour garder des réserves d'ergols.",
+      "Le vaisseau, Ship 43, a déployé 24 satellites Starlink V3, dont trois équipés de caméras pour inspecter son bouclier thermique. Il doit revenir ce mardi soir, heure française, pour tenter à son tour d'être attrapé par la tour. SpaceX garde la possibilité de l'envoyer amerrir dans le Pacifique si ses systèmes ne sont pas jugés prêts."
+     ],
+     "sources": [
+      {
+       "nom": "SpaceX France",
+       "url": "https://www.spacexfrance.com/starship-16-booster-23-rattrape-tour-premiere-capture-v3/"
+      },
+      {
+       "nom": "King of Geek",
+       "url": "https://www.kingofgeek.com/2026/12/spacex-starship-vol-16-super-heavy-double-recuperation/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Ukraine.",
+     "texte": "La première des trois trêves des fêtes doit débuter jeudi 24 décembre et courir jusqu'au 26 inclus, selon Moscou.",
+     "source": {
+      "nom": "Quartz",
+      "url": "https://fr.qz.com/russia-holiday-ceasefires-ukraine-christmas-truce-121426"
+     }
+    },
+    {
+     "titre": "Bigben et Nacon.",
+     "texte": "Le tribunal de commerce de Lille a validé les plans de sauvegarde des deux éditeurs de jeux vidéo. En Bourse, Bigben a bondi de 64,6 % et Nacon de 33,2 %.",
+     "source": {
+      "nom": "MoneyVox",
+      "url": "https://www.moneyvox.fr/bourse/actualites/111835/cac-40-en-hausse-vinci-plonge-le-journal-de-la-bourse-du-lundi-21-decembre-2026"
+     }
+    },
+    {
+     "titre": "Kering.",
+     "texte": "Le groupe de luxe déprécie de 1,2 milliard d'euros sa participation de 30 % dans Valentino, sans effet sur sa trésorerie. L'action a pourtant pris 2,9 %.",
+     "source": {
+      "nom": "MoneyVox",
+      "url": "https://www.moneyvox.fr/bourse/actualites/111835/cac-40-en-hausse-vinci-plonge-le-journal-de-la-bourse-du-lundi-21-decembre-2026"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "M&A · Industrie",
+     "titre": "Trane met 6,75 milliards de dollars sur la table pour Baltimore Aircoil",
+     "chapo": "Le géant américain de la climatisation rachète le fabricant d'équipements de refroidissement à Amsted Industries. Le plus gros deal d'un lundi chargé.",
+     "corps": [
+      "Trane Technologies a annoncé lundi l'acquisition de Baltimore Aircoil Company, cédée par le conglomérat industriel Amsted, pour 6,75 milliards de dollars. Le refroidissement est devenu un nerf de la guerre pour les centres de données, et Trane s'offre là un spécialiste du métier.",
+      "La même journée a vu DuPont débourser 1,63 milliard de dollars en numéraire pour Nelipak, spécialiste des emballages médicaux détenu par Kohlberg, et Capital One s'emparer de Cars.com pour 993 millions. Angle intégration : sur un carve-out comme Baltimore Aircoil, le vrai chantier commence après la signature, avec les contrats de services transitoires, la séparation des systèmes et la rétention des équipes clés."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama (Reuters)",
+       "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-455e2b41038053aca2b048e3da986a8a"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech · IA",
+     "titre": "French Tech 2026 : l'année où l'IA a tout aspiré",
+     "chapo": "Mistral valorisé plus de 21 milliards, LeCun lève un milliard, OVHcloud lance ses propres modèles : le bilan de l'année est d'abord celui de l'intelligence artificielle.",
+     "corps": [
+      "Maddyness a dressé dimanche la liste des dix faits marquants de l'écosystème. En tête, Mistral AI : 3 milliards d'euros levés en septembre, pour une valorisation dépassant 21 milliards, dans un tour mené par Samsung avec ASML et Nvidia. La pépite parisienne joue aussi les consolidateurs, avec cinq acquisitions dans l'année, de Koyeb (cloud) à SkipLabs (génération de code).",
+      "Derrière, AMI Labs, la société de Yann LeCun, a levé plus d'un milliard de dollars en mars ; Harmattan AI est devenue la première licorne française de la défense ; OVHcloud a présenté Olala, sa première famille de modèles de langage, le 17 novembre. Revers de la médaille : Enchanted Tools, le fabricant de robots, a été placé en liquidation début décembre malgré près de 60 millions d'euros levés.",
+      "Pour les directions SI, le message est clair : l'offre souveraine d'IA d'entreprise se structure, du cloud aux modèles, et devient une option sérieuse dans les appels d'offres."
+     ],
+     "sources": [
+      {
+       "nom": "Maddyness",
+       "url": "https://www.maddyness.com/2026/12/21/mistral-ai-hugging-face-alan-les-10-actualites-qui-ont-marque-la-french-tech-en-2026/"
+      },
+      {
+       "nom": "Maddyness",
+       "url": "https://www.maddyness.com/2026/11/05/mistral-ai-soffre-une-cinquieme-acquisition-depuis-le-debut-de-lannee/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Le CAC 40 repasse les 8 200 points, porté par l'espoir d'un rallye de Noël",
+     "chapo": "Séance calme et volumes maigres : Paris a gagné 0,82 % lundi, malgré le plongeon des concessionnaires.",
+     "corps": [
+      "Le CAC 40 a terminé à 8 221,56 points. Kering a mené la hausse, tandis que Vinci et Eiffage fermaient la marche. Hors indice, Riber a gagné 11,6 % après une commande d'un acteur européen de l'informatique quantique photonique.",
+      "L'euro a pris 0,4 %, à 1,07 dollar, et le Brent a avancé à 88,25 dollars. La semaine sera écourtée : Paris fermera jeudi à 14 h 05, et le seul rendez-vous macro notable reste l'indice des prix PCE américain, mercredi."
+     ],
+     "sources": [
+      {
+       "nom": "BFM Bourse",
+       "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-dans-une-journee-peu-fournie-en-actualites-le-cac-40-repasse-au-dessus-des-8200-points-1176075.html"
+      },
+      {
+       "nom": "MoneyVox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111835/cac-40-en-hausse-vinci-plonge-le-journal-de-la-bourse-du-lundi-21-decembre-2026"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "CaixaBank – BNP Paribas Portugal",
+     "texte": "La banque espagnole reprend l'activité de crédit à la consommation de BNP Paribas au Portugal pour 620 millions d'euros en numéraire, en négociation exclusive.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-9673546a154e9c622c7c0b469d15abbf"
+     }
+    },
+    {
+     "titre": "DuPont – Nelipak",
+     "texte": "1,63 milliard de dollars en numéraire pour le spécialiste des emballages médicaux, cédé par Kohlberg. DuPont a reculé de 2,3 % en Bourse.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-455e2b41038053aca2b048e3da986a8a"
+     }
+    },
+    {
+     "titre": "Capital One – Cars.com",
+     "texte": "La banque américaine s'offre la place de marché automobile en ligne pour 993 millions de dollars. Cars.com s'est envolé de 32 %.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-455e2b41038053aca2b048e3da986a8a"
+     }
+    },
+    {
+     "titre": "Lyten – Northvolt",
+     "texte": "Le spécialiste américain des batteries reprend un site allemand de Northvolt, mis en vente après la faillite du suédois. Montant non communiqué.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-9673546a154e9c622c7c0b469d15abbf"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "OM",
+     "titre": "Un point en moins, les mains libres : l'OM accepte le marché de la DNCG",
+     "chapo": "Sanctionné pour ne pas avoir tenu ses objectifs salariaux de l'été, le club retrouve en échange la liberté de recruter cet hiver.",
+     "corps": [
+      "La DNCG a retiré un point ferme à Marseille, faute d'avoir atteint les objectifs de masse salariale fixés en juin. Mais, dans la même décision, le gendarme financier a levé l'encadrement des salaires et des indemnités de transfert jusqu'à la fin de la saison. Le club juge la sanction « sévère » mais ne fera pas appel, de peur d'une peine plus lourde.",
+      "Au classement, l'OM reste deuxième de Ligue 1 avec 26 points, à neuf longueurs du PSG. Le mercato ouvrira le 1er janvier et fermera le 1er février ; Gouiri, Højbjerg et Aguerd ne sont pas à vendre, tandis qu'Angel Gomes, Maupay, Moumbagna ou Kondogbia pourraient partir. Reprise le 2 janvier à Brest."
+     ],
+     "sources": [
+      {
+       "nom": "Media Foot Marseille",
+       "url": "https://mediafootmarseille.fr/dncg-om-retrait-point-levee-encadrement-masse-salariale/"
+      },
+      {
+       "nom": "Foot Sur 7",
+       "url": "https://www.foot-sur7.fr/800938-mercato-olympique-marseille-dncg-hiver"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ski alpin",
+     "titre": "Alta Badia de nuit : Clément Noël deuxième derrière Meillard",
+     "chapo": "Pour la première édition nocturne du slalom italien, le Français monte sur le podium, avec Paco Rassat cinquième.",
+     "corps": [
+      "Le Suisse Loïc Meillard s'est imposé en 1'42\"65, devant Clément Noël, à 48 centièmes, et le Finlandais Eduard Hallberg. Cinquième de la première manche, Noël a remonté trois places quand le leader Lucas Pinheiro Braathen commettait une grosse faute dans le final (7e).",
+      "Six Français ont terminé dans le top 17, dont Paco Rassat (5e) et Victor Muffat-Jeandet (11e). Au classement du slalom après quatre courses, Noël est deuxième (184 points) derrière Pinheiro Braathen (236)."
+     ],
+     "sources": [
+      {
+       "nom": "TopSkiNews",
+       "url": "https://topskinews.com/slalom-alta-badia-loic-meillard-clement-noel/"
+      },
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sport/ski-alpin/ski-alpin-loic-meillard-le-plus-rapide-sur-la-premiere-manche-du-slalom-dalta-badia-clement-noel-cinquieme-0c7d1d58-fd6f-11f1-ac39-07ca3283b1bc"
+      }
+     ]
+    },
+    {
+     "surtitre": "NBA",
+     "titre": "Wembanyama au repos, Curry et Giannis en feu",
+     "chapo": "Les Spurs ménagent leur star avant Noël au Madison Square Garden.",
+     "corps": [
+      "Victor Wembanyama n'a pas joué lundi contre Milwaukee, officiellement par repos au lendemain d'un succès 109-96 à La Nouvelle-Orléans (27 points, 12 rebonds, 4 contres). C'est son troisième match manqué en un mois ; il s'était tordu la cheville samedi. Rendez-vous le 25 décembre face aux Knicks.",
+      "Ailleurs, Stephen Curry a mis fin à trois défaites de Golden State (31 points, 116-101 contre Milwaukee) et Giannis Antetokounmpo a signé 33 points et 6 contres dans le succès de Miami face à Sacramento (119-107), douzième victoire de suite du Heat à domicile."
+     ],
+     "sources": [
+      {
+       "nom": "BeBasket",
+       "url": "https://www.bebasket.fr/victor-wembanyama-va-rater-un-troisieme-match-en-un-mois"
+      },
+      {
+       "nom": "BeBasket",
+       "url": "https://www.bebasket.fr/stephen-curry-redonne-le-sourire-aux-warriors-le-heat-s-appuie-sur-son-duo-de-stars-le-resume-de-la-nuit-en-nba"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Aujourd'hui :",
+     "texte": "Verdict attendu à San Isidro dans le procès de la mort de Diego Maradona. Le parquet a requis de 4 à 12 ans de prison contre six soignants.",
+     "source": {
+      "nom": "Malay Mail (AFP)",
+      "url": "https://www.malaymail.com/news/sports/2026/12/22/argentine-court-to-deliver-verdict-on-alleged-medical-negligence-in-maradonas-death/248070"
+     }
+    },
+    {
+     "titre": "NBA, 25 décembre :",
+     "texte": "Knicks – Spurs au Madison Square Garden, l'affiche de Noël de Wembanyama.",
+     "source": {
+      "nom": "BeBasket",
+      "url": "https://www.bebasket.fr/victor-wembanyama-va-rater-un-troisieme-match-en-un-mois"
+     }
+    },
+    {
+     "titre": "Mercato :",
+     "texte": "Ouverture du marché des transferts le vendredi 1er janvier, clôture le lundi 1er février à 19 h 59.",
+     "source": {
+      "nom": "Foot Sur 7",
+      "url": "https://www.foot-sur7.fr/800938-mercato-olympique-marseille-dncg-hiver"
+     }
+    },
+    {
+     "titre": "Ligue 1, samedi 2 janvier :",
+     "texte": "Brest – OM à 17 h pour la reprise ; Marseille affrontera ensuite Thaon en 16e de finale de la Coupe de France.",
+     "source": {
+      "nom": "Foot Marseille",
+      "url": "https://www.footmarseille.com/"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "22 décembre 1895 : la main d'Anna Bertha, première image du corps « transparent »",
+     "chapo": "Il y a 131 ans, Wilhelm Röntgen radiographiait la main de sa femme. Le cliché allait faire le tour du monde en quelques semaines.",
+     "corps": [
+      "Un soir de novembre 1895, à Wurtzbourg, le physicien allemand remarque qu'un écran fluorescent s'illumine près d'un tube à décharge pourtant enveloppé de carton noir. Il passe des semaines à manger et dormir dans son laboratoire pour comprendre ces rayons inconnus, qu'il baptise « X ».",
+      "Le 22 décembre, il place la main gauche de son épouse, Anna Bertha, devant une plaque photographique : apparaissent les os et l'anneau qu'elle porte au doigt. Publiée à la fin de l'année, l'image fait sensation ; les médecins s'emparent de la technique en quelques mois.",
+      "Röntgen reçoit en 1901 le tout premier prix Nobel de physique. Il refuse de breveter sa découverte, estimant qu'elle appartient au monde entier."
+     ],
+     "sources": [
+      {
+       "nom": "Nobel Prize",
+       "url": "https://www.nobelprize.org/prizes/physics/1901/speedread/"
+      },
+      {
+       "nom": "Science Museum Group",
+       "url": "https://collection.sciencemuseumgroup.org.uk/objects/co134691"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "Beethoven, 22 décembre 1808 : quatre heures de création mondiale… et un faux départ",
+     "chapo": "Le soir où la Cinquième Symphonie a vu le jour, Beethoven a voulu tout montrer d'un coup. Le public a gelé, l'orchestre a déraillé.",
+     "corps": [
+      "Il y a 218 ans jour pour jour, au Theater an der Wien, à Vienne, Beethoven organise un concert à son profit et y place presque tout ce qu'il a en portefeuille : créations de la Cinquième et de la Sixième Symphonie, du Quatrième Concerto pour piano, extraits de sa Messe en ut, un air, une improvisation et, pour finir, une Fantaisie chorale terminée à la dernière minute. La soirée dure environ quatre heures, dans une salle glaciale ; le compositeur Reichardt écrira avoir grelotté de 18 h 30 à 22 h 30. En pleine Fantaisie chorale, l'exécution se désagrège : Beethoven fait arrêter l'orchestre et reprendre au début.",
+      "Ce qui est sûr : la date, le programme, le froid, les répétitions trop rares et l'interruption de la Fantaisie, rapportés par plusieurs témoins et par la presse musicale de l'époque, qui jugea l'orchestre défaillant. Plus incertain : les détails pittoresques, comme le premier violon lançant « Encore ! » ou les excuses de Beethoven aux musiciens, viennent d'un récit de son ami Seyfried, transmis par le biographe Thayer. Quant à la Cinquième, elle a survécu à cette première ratée pour devenir l'œuvre que l'on sait.",
+      "Quand la placer : en comité de pilotage, quand quelqu'un veut tout livrer le même jour, sans répétition générale. « Le 22 décembre 1808, Beethoven a créé la Cinquième et la Pastorale le même soir, en quatre heures, dans une salle gelée. L'orchestre a calé, il a fallu recommencer un morceau devant le public. Même un chef-d'œuvre a besoin d'une répétition : séquençons le Day One. »"
+     ],
+     "sources": [
+      {
+       "nom": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Beethoven_concert_of_22_December_1808"
+      },
+      {
+       "nom": "History.com",
+       "url": "https://www.history.com/this-day-in-history/december-22/beethovens-fifth-symphony-given-world-premiere-in-vienna"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Mar. 22",
+   "quoi": "Gadi Eisenkot reçu par Donald Trump à Mar-a-Lago ; verdict du procès Maradona ; retour du vaisseau Starship en soirée"
+  },
+  {
+   "quand": "Mer. 23",
+   "quoi": "Le taux de dépôt de la BCE passe à 2,75 % ; indice PCE américain"
+  },
+  {
+   "quand": "Jeu. 24",
+   "quoi": "Début de la trêve de Noël en Ukraine (jusqu'au 26) ; Bourse de Paris fermée à 14 h 05 ; date limite d'une offre ferme sur Imperial Brands"
+  },
+  {
+   "quand": "Ven. 25",
+   "quoi": "Noël : Bourses fermées ; Knicks – Spurs au Madison Square Garden"
+  },
+  {
+   "quand": "Ven. 1er janv.",
+   "quoi": "Ouverture du mercato d'hiver (jusqu'au 1er février)"
+  },
+  {
+   "quand": "Sam. 2 janv. · 17 h",
+   "quoi": "Reprise de la Ligue 1 : Brest – OM"
+  }
+ ]
+}
