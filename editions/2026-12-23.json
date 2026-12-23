@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-23",
+  "numero": 19,
+  "genere_le": "2026-12-23T06:45:00+01:00",
+  "chiffres": [
+    {"label": "CAC 40", "valeur": "8 266,13", "variation": "+0,54 %", "note": "clôture de mardi 22, malgré le décrochage des valeurs de semi-conducteurs"},
+    {"label": "SAP – Pigment", "valeur": "≈ 3 Md€", "variation": "", "note": "prix évoqué par le Financial Times, non confirmé : la plus grosse acquisition de SAP depuis Qualtrics"},
+    {"label": "Safran – Triumph Geared Solutions", "valeur": "570 M$", "variation": "", "note": "valeur d'entreprise, environ 11 fois l'Ebitda 2027 estimé de la cible"},
+    {"label": "Soitec", "valeur": "-8,4 %", "variation": "-8,4 %", "note": "chute de mardi après le vote du Congrès américain sur les puces d'IA"}
+  ],
+  "une": {
+    "rubrique": "Économie",
+    "titre": "SAP veut s'offrir Pigment, la licorne française qui rêve d'enterrer Excel",
+    "chapo": "Le géant allemand du progiciel est entré mardi en négociations exclusives pour racheter le spécialiste parisien de la planification financière dopée à l'IA. Un deal à environ 3 milliards d'euros selon le Financial Times, deux mois à peine après la dernière levée de fonds de la start-up.",
+    "corps": [
+      "C'est l'un des plus gros chèques jamais signés pour une pépite de la French Tech. SAP a annoncé mardi 22 décembre être entré en discussions exclusives avec les actionnaires de Pigment. Aucun montant n'a été communiqué, mais le Financial Times évoque environ 3 milliards d'euros. Si l'opération va à son terme, ce sera la plus importante acquisition du groupe de Walldorf depuis celle de Qualtrics, annoncée en 2018 pour 8 milliards de dollars.",
+      "Fondée en 2019 par Eléonore Crespo et Romain Niccoli, Pigment édite une plateforme de planification d'entreprise (EPM) bâtie dès l'origine autour de l'intelligence artificielle : budgets, prévisions de ventes, plans d'effectifs, le tout simulé par des agents IA sur un modèle de données unique. La société a franchi en 2026 le cap des 100 millions de dollars de revenus récurrents annuels, réalisés à 60 % aux États-Unis, et compte parmi ses clients Unilever, Siemens, Danone, L'Oréal, Uber ou Anthropic. Elle avait été valorisée 2,3 milliards de dollars fin octobre, lors d'une série E de 250 millions à laquelle participait Nvidia.",
+      "Pour SAP, l'enjeu est de rapprocher la prévision de l'exécution. Pigment deviendrait sa plateforme de référence pour la planification, intégrée à Business Data Cloud, à son offre d'IA et à l'assistant Joule, tandis que SAP Analytics Cloud et Integrated Business Planning resteraient au catalogue. Exemple donné par l'éditeur : des agents qui simulent l'effet d'un retard fournisseur sur les stocks et la production, puis appliquent le plan validé directement dans l'ERP. Les deux fondateurs resteraient aux commandes de la plateforme.",
+      "Côté intégration, le chantier sera classique mais délicat : consultation du comité d'entreprise de Pigment, feu vert des autorités, puis cohabitation de trois outils de planification dans un même portefeuille, avec le risque de faire fuir talents et clients si la start-up se dilue dans le paquebot. Le closing est visé au premier semestre 2027. Pour la French Tech, c'est à la fois une sortie spectaculaire et le rappel qu'une licorne européenne finit souvent dans le giron d'un grand groupe plutôt qu'en Bourse."
+    ],
+    "sources": [
+      {"nom": "Le Monde Informatique", "url": "https://www.lemondeinformatique.fr/it-direction/sap-veut-racheter-pigment-pour-accelerer-dans-l-ia-d-entreprise"},
+      {"nom": "Maddyness", "url": "https://www.maddyness.com/2026/12/22/deux-mois-apres-sa-serie-e-la-licorne-pigment-en-passe-detre-rachetee-par-sap/"}
+    ]
+  },
+  "rubriques": [
+    {
+      "nom": "Actualités",
+      "articles": [
+        {
+          "surtitre": "Liban",
+          "titre": "Dernier réveillon chez les Casques bleus pour Macron, avant le retrait de la Finul",
+          "chapo": "Le chef de l'État a passé lundi soir et mardi auprès des quelque 700 soldats français déployés au Sud-Liban, à quelques jours du début du désengagement de la force de l'ONU.",
+          "corps": [
+            "Arrivé à Beyrouth lundi 21 décembre, jour de ses 49 ans, Emmanuel Macron a rejoint en hélicoptère la base de Deir Kifa, où vit l'essentiel du contingent français de la Finul. C'est son huitième et dernier Noël de président passé avec des troupes en opération ; l'Élysée y voit un « symbole très fort » de l'engagement de la France.",
+            "Mardi, il a rendu hommage à Anicet Girardin et Florian Montorio, deux soldats français tués en avril dans une embuscade que Paris et l'ONU attribuent au Hezbollah, qui dément. Il s'est ensuite entretenu avec le président Joseph Aoun avant de rentrer à Paris. Le retrait progressif de la Finul doit commencer le 31 décembre, et le Conseil de sécurité a jusqu'au 31 mars 2027 pour définir la suite du soutien international au Liban."
+          ],
+          "sources": [{"nom": "Europe 1 (AFP)", "url": "https://www.europe1.fr/politique/emmanuel-macron-atterrit-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul-1262396"}]
+        },
+        {
+          "surtitre": "Ukraine",
+          "titre": "Premier tir réussi pour le missile balistique ukrainien FP-7, à deux jours des trêves",
+          "chapo": "Kiev revendique sa première frappe avec un missile balistique de conception nationale, tandis que Moscou confirme qu'il respectera la courte pause des fêtes.",
+          "corps": [
+            "Volodymyr Zelensky a annoncé mardi sur X une frappe « efficace à 100 % » contre une cible militaire russe, dont l'emplacement n'a pas été précisé, avec le FP-7, conçu par le fabricant ukrainien de missiles et de drones Fire Point. L'information n'a pas pu être vérifiée de façon indépendante. Le même jour, selon le gouverneur installé par Moscou, des drones ukrainiens ont visé un pont reliant la région occupée de Kherson à la Crimée.",
+            "Le président ukrainien accuse la Russie de préparer une nouvelle vague de frappes juste avant la première des trois courtes trêves convenues pour les fêtes, et réclame des livraisons plus rapides de défense antiaérienne ; au moins dix personnes ont été tuées cette semaine à Zaporijjia. Le Kremlin, par la voix de Dmitri Peskov, assure que sa position sur le cessez-le-feu de Noël n'a pas changé."
+          ],
+          "sources": [
+            {"nom": "Euronews via Yahoo Actualités", "url": "https://fr.news.yahoo.com/guerre-ukraine-kyiv-utilise-premi%C3%A8re-163033591.html"},
+            {"nom": "RFI via Yahoo Actualités", "url": "https://fr.news.yahoo.com/ukraine-kiev-frappe-cible-russe-113012893.html"}
+          ]
+        },
+        {
+          "surtitre": "Cybercriminalité",
+          "titre": "Casse numérique chez Arkéa : le préjudice grimpe à 220 millions d'euros",
+          "chapo": "Neuf personnes ont été mises en examen dans l'enquête sur le piratage du Crédit Mutuel Arkéa, dont le coût a plus que doublé par rapport aux premières estimations.",
+          "corps": [
+            "Le parquet de Paris a ouvert vendredi 18 décembre une information judiciaire pour piratage, vol en bande organisée, association de malfaiteurs et blanchiment. Neuf suspects ont été mis en examen dans la foulée : cinq sont en détention provisoire, les autres sous contrôle judiciaire. Les faits auraient été commis entre le 1er juillet et le 15 décembre 2026.",
+            "Le préjudice est désormais évalué à environ 220 millions d'euros, alors que le président de la banque bretonne, Julien Carmona, parlait jusqu'ici d'une centaine de millions. De quoi en faire l'une des plus lourdes attaques jamais subies par une banque française."
+          ],
+          "sources": [{"nom": "Ouest-France", "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-visant-le-credit-mutuel-arkea-neuf-mises-en-examen-le-prejudice-revu-a-220-millions-deuros-956ea9d4-fc79-11f1-a606-fb5dc38b9a4b"}]
+        }
+      ],
+      "titre_breves": "En bref",
+      "breves": [
+        {"titre": "Espace.", "texte": "Après le booster lundi, SpaceX a rattrapé mardi vers 20 h 45 le vaisseau Ship 43 avec la même tour de Starbase : première récupération des deux étages d'une fusée orbitale au cours d'un même vol.", "source": {"nom": "SpaceX France", "url": "https://www.spacexfrance.com/double-capture-reussie-booster-vaisseau-starship-fusee-entiere/"}},
+        {"titre": "Conjoncture.", "texte": "La Banque de France ne prévoit plus que 0,5 % de croissance en 2027 (contre 0,9 % en septembre), une inflation à 2,9 %, un chômage culminant à 8,4 % et un déficit public à 5,4 % du PIB, loin de l'objectif gouvernemental de 5 %.", "source": {"nom": "MoneyVox (AFP)", "url": "https://www.moneyvox.fr/banque/actualites/111787/deficit-croissance-les-sombes-previsions-de-la-banque-de-france-pour-2027"}},
+        {"titre": "Dette.", "texte": "La dette publique française a atteint 3 631,2 milliards d'euros au troisième trimestre, soit 119,6 % du PIB.", "source": {"nom": "Rekto News", "url": "https://rekto.substack.com/p/mardi-22-decembre-2026"}}
+      ]
+    },
+    {
+      "nom": "Économie",
+      "articles": [
+        {
+          "surtitre": "M&A · Aéronautique",
+          "titre": "Safran met 570 millions de dollars sur les engrenages de Triumph",
+          "chapo": "Le motoriste rachète à l'américain Triumph Group sa filiale de transmissions de puissance, très exposée au militaire. Le titre a gagné 0,8 % à Paris.",
+          "corps": [
+            "Safran a annoncé mardi l'acquisition de Triumph Geared Solutions (TGS), filiale du groupe de Denver Triumph, lui-même détenu par les fonds Warburg Pincus et Berkshire Partners. La valeur d'entreprise ressort à 570 millions de dollars, soit environ onze fois l'Ebitda 2027 estimé avant synergies, payés sur la trésorerie disponible.",
+            "TGS conçoit et fabrique des systèmes complets de transmission par engrenages pour moteurs d'avions civils et militaires, dont le LEAP, des moteurs d'hélicoptères et d'avions de combat, et en assure la maintenance. L'entreprise emploie environ 400 personnes sur deux sites, à Park City (Utah) et Macomb (Michigan), et devrait dépasser 230 millions de dollars de chiffre d'affaires en 2026, majoritairement dans le militaire.",
+            "Angle intégration : TGS rejoindra Safran Transmission Systems au sein de la branche Propulsion, ce qui donne au groupe une base industrielle américaine sur un segment défense où l'origine locale compte. Safran promet un effet relutif sur le BPA ajusté et le cash-flow libre dès la première année ; le closing est attendu mi-2027, sous réserve des autorisations réglementaires, un point à surveiller pour un actif militaire passant sous pavillon français."
+          ],
+          "sources": [{"nom": "Safran (communiqué)", "url": "https://www.safran-group.com/fr/espace-presse/safran-porte-acquereur-triumph-geared-solutions-2026-12-22"}]
+        },
+        {
+          "surtitre": "M&A · Logistique",
+          "titre": "Dachser s'empare de Chabas et de sa chaîne du froid bretonne",
+          "chapo": "Le logisticien allemand a signé l'acquisition de la totalité du transporteur français de produits frais, présent sur seize sites.",
+          "corps": [
+            "Dachser a annoncé mardi un accord pour racheter 100 % de Chabas, spécialiste de la collecte et de la distribution de denrées palettisées conservées entre 0 et 4 °C, surtout en Bretagne et dans le Grand Ouest, avec des flux vers le sud de la France. La cible compte quatorze sites en France, un en Espagne et un en Italie, 728 salariés, environ 2,25 millions de livraisons par an et 156,1 millions d'euros de chiffre d'affaires en 2025. Le prix n'est pas communiqué.",
+            "Pour Dachser, dont le réseau alimentaire européen a pesé 2,8 milliards d'euros en 2025, il s'agit d'acheter des sites, des tournées et des volumes d'un coup plutôt que de les construire. L'opération, qui suit la reprise des activités logistiques de Brummer en Allemagne et en Autriche en 2024, doit encore obtenir le feu vert de l'Autorité de la concurrence."
+          ],
+          "sources": [{"nom": "Économie Matin", "url": "https://www.economiematin.fr/dachser-chabas-rachat-transport-produits-frais"}]
+        },
+        {
+          "surtitre": "Marchés",
+          "titre": "Le CAC 40 s'approche des 8 300 points, les fabricants de puces trinquent",
+          "chapo": "La Bourse de Paris a signé une deuxième séance de hausse, mais Soitec et STMicroelectronics ont plongé après un vote du Congrès américain sur les technologies d'IA.",
+          "corps": [
+            "Le CAC 40 a terminé mardi en hausse de 0,54 %, à 8 266,13 points. Les semi-conducteurs ont pourtant vécu une séance pénible : le Congrès américain a approuvé lundi un texte durcissant les restrictions à l'exportation vers la Chine de technologies critiques pour les puces d'IA. Soitec a chuté de 8,4 %, STMicroelectronics de 3,8 %, dernier du CAC, et ASML a perdu plus de 3 % à Amsterdam. À l'ouverture de Wall Street, le Nasdaq reculait de 1,6 %.",
+            "À l'inverse, Safran a progressé de 0,8 % après son acquisition américaine. Le pétrole a bondi : le Brent de février a pris 3 %, à 91,27 dollars le baril. L'euro a fléchi à 1,0696 dollar. Jeudi, la séance parisienne sera écourtée et s'achèvera à 14 h 05."
+          ],
+          "sources": [{"nom": "BFM Bourse", "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-les-semi-conducteurs-ont-flanche-le-cac-40-poursuit-sa-remontee-vers-les-8300-points-1176161.html"}]
+        }
+      ],
+      "titre_breves": "Le carnet M&A",
+      "breves": [
+        {"titre": "STMicroelectronics – PICadvanced", "texte": "ST a finalisé le rachat de la société portugaise de photonique d'Aveiro, annoncé début décembre, pour compléter son offre de moteurs optiques destinés aux interconnexions des centres de données d'IA.", "source": {"nom": "Zonebourse via Bourse Direct", "url": "https://www.boursedirect.fr/en/news/category/actualites-financieres/stmicroelectronics-boucle-le-rachat-de-picadvanced-zone-bourse-220344c230ab332b3defedbceec146cdeea3bbc6"}},
+        {"titre": "Optimum Communications – créanciers", "texte": "Patrick Drahi cède le contrôle de l'ex-Altice USA à ses créanciers, en échange d'un effacement de 17,9 milliards de dollars de dette, avec l'accord de plus des deux tiers d'entre eux.", "source": {"nom": "Electron Libre", "url": "https://electronlibre.info/articles/108041-patrick-drahi-cede-le-controle-d-optimum-communications/"}},
+        {"titre": "Kering – Valentino", "texte": "Le groupe de luxe a passé une dépréciation de 1,2 milliard d'euros sur sa participation dans Valentino ; le titre a pourtant gagné 2,9 % lundi.", "source": {"nom": "Rekto News", "url": "https://rekto.substack.com/p/mardi-22-decembre-2026"}}
+      ]
+    },
+    {
+      "nom": "Sport",
+      "articles": [
+        {
+          "surtitre": "OM",
+          "titre": "Libéré par la DNCG, l'OM dessine un mercato de prêts et prolonge De Lange",
+          "chapo": "Sans encadrement de sa masse salariale, Marseille peut avancer sur ses dossiers. La ligne : garder les cadres, alléger le banc et cibler deux postes.",
+          "corps": [
+            "Une réunion entre Bruno Genesio et la direction était prévue en début de semaine pour caler le plan d'hiver. Selon L'Équipe, l'idée est de conserver l'ossature, de laisser filer quelques remplaçants comme Faris Moumbagna et de privilégier les prêts. Deux besoins sont identifiés : un relayeur au milieu, où les alternatives à Højbjerg et Nnadi manquent, et un ailier gauche pour suppléer Igor Paixão.",
+            "Chantier prioritaire : la prolongation du gardien néerlandais Jeffrey De Lange, 28 ans, sous contrat jusqu'en juin 2027 ; les discussions ont commencé. Celles des jeunes Kelyann Bezahaf et Keyliane Abdallah doivent reprendre. Aucun départ ni prolongation n'est envisagé cet hiver pour Kondogbia et Harit. La future grille salariale plafonnerait les plus gros salaires entre 150 000 et 180 000 euros bruts mensuels."
+          ],
+          "sources": [{"nom": "Le Phocéen", "url": "https://lephoceen.fr/infos-om/mercato/libere-par-la-dncg-les-premiers-contours-du-mercato-hivernal-se-dessinent-240422"}]
+        },
+        {
+          "surtitre": "Football · Justice",
+          "titre": "Mort de Maradona : six soignants condamnés, jusqu'à dix ans de prison pour Luque",
+          "chapo": "Six ans après la disparition du « Pibe de oro », le tribunal de San Isidro a reconnu coupable toute l'équipe médicale qui l'entourait.",
+          "corps": [
+            "Au terme d'environ six mois de procès, la justice argentine a condamné mardi les six professionnels de santé jugés. Le neurochirurgien Leopoldo Luque écope de dix ans de prison et de dix ans d'interdiction d'exercer, la psychiatre Agustina Cosachov de neuf ans et la coordinatrice médicale Nancy Forlini de huit ans, tous trois pour homicide avec dol éventuel.",
+            "Le psychologue Carlos Diaz est condamné à quatre ans pour homicide involontaire, les infirmiers Mariano Perroni et Ricardo Almiron à trois ans avec sursis. Tous ont annoncé faire appel. Maradona est mort le 25 novembre 2020, à 60 ans, en convalescence à domicile après une opération au cerveau ; un premier procès avait été annulé en 2025."
+          ],
+          "sources": [{"nom": "Shango Media (Foot 365 / AFP)", "url": "https://www.shango.media/foot-365-mort-de-maradona-le-verdict-est-tombe-12173479"}]
+        },
+        {
+          "surtitre": "NBA",
+          "titre": "Sans Wembanyama, les Spurs déroulent ; Doncic porte les Lakers",
+          "chapo": "San Antonio a dominé Milwaukee 118-103 malgré l'absence de son pivot français, pendant que Los Angeles s'offrait une cinquième victoire de rang.",
+          "corps": [
+            "Privés de Victor Wembanyama, officiellement au repos après s'être tordu la cheville, les Spurs ont trouvé en Dylan Harper un relais de luxe : 30 points pour le jeune arrière dans le succès face aux Bucks. Le Français est attendu pour l'affiche de Noël face aux Knicks.",
+            "À Los Angeles, Luka Doncic a inscrit 39 points dans la victoire 109-108 des Lakers contre Indiana, scellée par une interception de Jake LaRavia ; les Californiens sont à 23 victoires pour 6 défaites. Devin Booker (40 points) a mené Phoenix à Minneapolis (119-113) et Charlotte a dominé Philadelphie au rebond (54 à 26) pour l'emporter 107-96."
+          ],
+          "sources": [
+            {"nom": "BeBasket", "url": "https://www.bebasket.fr/les-lakers-arrachent-une-cinquieme-victoire-de-suite-les-hornets-surprennent-les-sixers"},
+            {"nom": "Ouest-France", "url": "https://www.ouest-france.fr/sport/basket/nba/nba-les-san-antonio-spurs-dominent-milwaukee-sans-victor-wembanyama-philadelphie-surpris-a-charlotte-5383de58-fdd3-11f1-941a-fad2d65d6924"}
+          ]
+        }
+      ],
+      "titre_breves": "Le programme",
+      "breves": [
+        {"titre": "NBA, vendredi 25 décembre :", "texte": "Knicks – Spurs au Madison Square Garden, le rendez-vous de Noël de Wembanyama.", "source": {"nom": "BeBasket", "url": "https://www.bebasket.fr/les-lakers-arrachent-une-cinquieme-victoire-de-suite-les-hornets-surprennent-les-sixers"}},
+        {"titre": "Ligue 1, samedi 2 janvier :", "texte": "Reprise à Brest pour l'OM, à 17 h.", "source": {"nom": "Foot Marseille", "url": "https://www.footmarseille.com/om/mercato"}},
+        {"titre": "Coupe de France, 9-10 janvier :", "texte": "16es de finale avec Thaon – OM, Concarneau – PSG, Lens – Auxerre, Brest – Rennes et un derby d'un genre particulier : Marseille Endoume, tombeur de Bourg-en-Bresse (1-0, but à la 90e), reçoit l'OL.", "source": {"nom": "Ouest-France", "url": "https://www.ouest-france.fr/sport/football/coupe-de-france/direct/direct-coupe-de-france-suivez-le-tirage-au-sort-des-16es-de-finale-de-la-competition-en-live-eaa55148-1cd0-4a19-b5ea-85f6b23816f5"}}
+      ]
+    },
+    {
+      "nom": "Culture G",
+      "articles": [
+        {
+          "surtitre": "Le saviez-vous ?",
+          "titre": "23 décembre 1947 : le transistor présenté aux patrons des Bell Labs",
+          "chapo": "Il y a 79 ans, dans un laboratoire du New Jersey, un bout de germanium et deux pointes d'or ouvraient l'ère de l'électronique moderne. Un écho aux puces d'IA qui ont fait plonger la Bourse mardi.",
+          "corps": [
+            "Le 16 décembre 1947, à Murray Hill, John Bardeen et Walter Brattain obtiennent pour la première fois une amplification avec un dispositif rudimentaire : une plaque de germanium très pur, deux contacts en or très rapprochés maintenus par un coin de plastique. Le 23 décembre, ils en font la démonstration devant la hiérarchie des Bell Labs. Le gain atteint jusqu'à 100. William Shockley, qui dirige le groupe, y voit un magnifique cadeau de Noël.",
+            "Le nom de « transistor » est trouvé par l'ingénieur John Pierce. L'invention n'est révélée au public que le 30 juin 1948, lors d'une conférence de presse à New York, que le New York Times relègue en page 46. Shockley, Bardeen et Brattain partageront le prix Nobel de physique en 1956 ; les puces d'aujourd'hui en alignent des dizaines de milliards."
+          ],
+          "sources": [
+            {"nom": "Computer History Museum", "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"},
+            {"nom": "Engineering and Technology History Wiki", "url": "https://ethw.org/Bell_Demonstrates_Transistor"}
+          ]
+        },
+        {
+          "surtitre": "L'anecdote à ressortir",
+          "titre": "« Eurêka ! » : Archimède, la couronne du roi… et un bain qu'il n'a peut-être jamais pris",
+          "chapo": "La plus célèbre illumination de l'histoire des sciences doit tout à un récit écrit deux siècles après les faits. Elle n'en reste pas moins la meilleure histoire pour parler de l'idée qui surgit quand on arrête de chercher.",
+          "corps": [
+            "Syracuse, IIIe siècle avant notre ère. Le tyran Hiéron II soupçonne l'orfèvre qui lui a fabriqué une couronne d'or d'y avoir glissé un métal moins noble. Il charge Archimède (287-212 av. J.-C.) de le vérifier sans abîmer l'objet. Le savant sèche, jusqu'au jour où, entrant dans son bain, il voit l'eau déborder à mesure qu'il s'immerge : le volume déplacé permet de comparer la couronne à un lingot d'or de même poids. Fou de joie, il aurait traversé la ville tout nu en criant « Eurêka ! », « J'ai trouvé ! ».",
+            "La nuance : Archimède n'a jamais écrit une ligne sur cet épisode. La seule source est l'architecte romain Vitruve, dans l'introduction du livre IX de son De architectura, rédigé au Ier siècle avant J.-C., environ deux cents ans plus tard. La course nue relève de la légende, et la méthode elle-même est douteuse : Galilée, dans La Bilancetta, estimait qu'Archimède avait plus probablement opéré avec une balance précise et son principe de la poussée, bien plus fiable que la mesure d'un débordement. Le cri est donc probablement apocryphe ; le principe, lui, est bien d'Archimède.",
+            "Quand la placer : au moment où une équipe bute sur un problème depuis des semaines, ou pour défendre une vraie pause avant un atelier de réflexion. Phrase prête à dire : « Archimède a trouvé la solution de la couronne en prenant un bain, pas en restant à sa table. C'est sans doute une légende écrite deux siècles plus tard, mais l'idée tient : laissons décanter ce sujet ce soir, on y voit souvent plus clair à tête reposée. »"
+          ],
+          "sources": [
+            {"nom": "Hérodote.net", "url": "https://www.herodote.net/_Eureka_Eureka_-synthese-532.php"},
+            {"nom": "Scientific American", "url": "https://www.scientificamerican.com/article/fact-or-fiction-archimede"}
+          ]
+        }
+      ]
+    }
+  ],
+  "agenda": [
+    {"quand": "Mer. 23", "quoi": "Le taux de dépôt de la BCE passe à 2,75 % ; indice d'inflation PCE américain"},
+    {"quand": "Jeu. 24", "quoi": "Bourse de Paris fermée à 14 h 05 ; début de la trêve de Noël en Ukraine"},
+    {"quand": "Ven. 25", "quoi": "Noël : Bourses fermées ; Knicks – Spurs au Madison Square Garden"},
+    {"quand": "Jeu. 31", "quoi": "Début du retrait progressif de la Finul au Sud-Liban"},
+    {"quand": "Ven. 1er janv.", "quoi": "Ouverture du mercato d'hiver (jusqu'au 1er février)"},
+    {"quand": "Sam. 2 janv. · 17 h", "quoi": "Reprise de la Ligue 1 : Brest – OM"}
+  ]
+}
