@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-24",
+ "numero": 20,
+ "genere_le": "2026-12-24T06:40:00+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 355,68",
+   "variation": "+1,07 %",
+   "note": "clôture de mercredi 23 : cinquième séance de hausse d'affilée, dernière séance complète avant Noël"
+  },
+  {
+   "label": "Offre Arnault sur Christian Dior",
+   "valeur": "426 €",
+   "variation": "+0,8 %",
+   "note": "prime sur la clôture de mercredi (422,60 €) ; 469 € avaient été évoqués en septembre"
+  },
+  {
+   "label": "Emprunt de l'État en 2027",
+   "valeur": "340 Md€",
+   "variation": "+9,7 %",
+   "note": "programme confirmé par l'Agence France Trésor, contre 310 Md€ en 2026 : un record"
+  },
+  {
+   "label": "Imperial Brands",
+   "valeur": "40 £ par action",
+   "variation": "",
+   "note": "offre « finale » d'Altria et Japan Tobacco, environ 30 Md£ ; réponse attendue ce jeudi"
+  }
+ ],
+ "une": {
+  "rubrique": "Économie",
+  "titre": "Dior : la famille Arnault siffle la fin de la partie, à 426 euros l'action",
+  "chapo": "La holding familiale veut racheter les derniers actionnaires minoritaires de Christian Dior. Le prix, quasi collé au cours de Bourse, est bien loin des 469 euros esquissés à la rentrée.",
+  "corps": [
+   "C'est l'ultime étage d'une fusée lancée en septembre. Mercredi soir, le groupe familial Arnault a fixé le prix de son offre en numéraire sur les actions Christian Dior qu'il ne détient pas encore : 426 euros par titre. La famille contrôle déjà, indirectement, 96 % de cette holding qui coiffe LVMH. L'offre doit ouvrir au premier trimestre 2027, sous réserve du feu vert du régulateur.",
+   "La formule de calcul n'a pas changé : 95 % de l'actif net réévalué de Dior au 31 août, lui-même tiré de la moyenne sur un mois du cours de LVMH. C'est justement là que le bât blesse pour les minoritaires. En septembre, ce mode de calcul donnait 469,05 euros, soit 28 % de prime. Depuis, l'action LVMH a reculé (372,30 euros mercredi soir, contre 396,90 euros fin septembre) et le prix final ne dépasse plus que de 0,8 % la clôture de Dior, à 422,60 euros.",
+   "L'opération s'inscrit dans une simplification de l'organigramme : Christian Dior, rebaptisée Agache, doit absorber deux holdings familiales et devenir une société en commandite par actions, ce que l'assemblée générale du 30 décembre doit entériner. À l'arrivée, elle détiendra en direct 49,76 % du capital et 65,55 % des droits de vote de LVMH. Point clé pour les petits porteurs : la famille n'a pas prévu de retrait obligatoire, ceux qui le souhaitent pourront donc garder leurs titres.",
+   "Angle finance : une structure en commandite par actions verrouille le contrôle, puisque les associés commandités dirigent quelle que soit la répartition du capital. Pour un actionnaire minoritaire, rester au capital d'une holding encore moins liquide, sans prime, sera un pari sur la seule décote. Pour la famille, c'est la garantie d'une succession sans bataille de droits de vote."
+  ],
+  "sources": [
+   {
+    "nom": "ABC Bourse / Agefi-Dow Jones",
+    "url": "https://www.abcbourse.com/marches/la-famille-arnault-lance-une-offre-publique-de-retrait-sur-le-solde-des-actions_708102"
+   },
+   {
+    "nom": "Zonebourse",
+    "url": "https://ch.zonebourse.com/actualite-bourse/christian-dior-le-groupe-familial-arnault-fixe-le-prix-de-son-offre-publique-da-achat-en-numerair-ce7959dade80fe20"
+   },
+   {
+    "nom": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/arnault-christian-dior-tender-offer-426-euros-december-23-2026"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Ukraine",
+     "titre": "La trêve de Noël a commencé, au lendemain d'un déluge de missiles",
+     "chapo": "Le premier des trois cessez-le-feu de 48 heures est entré en vigueur mercredi soir, après l'une des attaques russes les plus lourdes de l'hiver.",
+     "corps": [
+      "Les armes doivent se taire depuis mercredi 21 h 01 GMT, et jusqu'à vendredi soir. C'est la première des trois trêves négociées sous l'égide américaine : Noël (24-26 décembre), Nouvel An (31 décembre-2 janvier) et Noël orthodoxe (6-8 janvier). Moscou a promis une riposte « massive et immédiate » en cas de violation ; Volodymyr Zelensky a prévenu qu'il répondrait de la même manière.",
+      "Les heures précédentes ont été meurtrières. Selon Kiev, la Russie a tiré dans la nuit de mardi à mercredi 76 missiles, dont 36 balistiques, et 240 drones, suivis d'une nouvelle salve dans la matinée. Les autorités ukrainiennes ont compté au moins 19 morts, dont neuf dans la région de Zaporijjia et cinq à Kiev, où 330 000 foyers ont été privés d'électricité. Un drone a mis le feu au bâtiment du Comité international de la Croix-Rouge dans la capitale.",
+      "Donald Trump dit attendre des deux camps qu'ils « respectent pleinement » la pause. Mais aucune avancée n'est en vue vers un accord durable : la trêve reste un répit, pas un début de paix."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama / AFP",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/ukraine-debut-de-la-treve-de-noel-apres-une-journee-de-frappes-russes-massives-1fc6cc3532ff46fe30b0f51ded744f50"
+      },
+      {
+       "nom": "Boursorama / Reuters",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/la-russie-pilonne-l-ukraine-juste-avant-la-treve-de-noel-au-moins-19-morts-6ae5e7e4486694df4f56299c51569d46"
+      }
+     ]
+    },
+    {
+     "surtitre": "Dette publique",
+     "titre": "340 milliards d'euros : l'État empruntera comme jamais en 2027",
+     "chapo": "L'Agence France Trésor a confirmé un programme de financement record pour l'an prochain, en hausse de 30 milliards.",
+     "corps": [
+      "Le chiffre est tombé mardi : la France lèvera 340 milliards d'euros de dette à moyen et long terme sur les marchés en 2027, contre 310 milliards cette année. Il faut à la fois financer le déficit et rembourser les emprunts arrivant à échéance, de plus en plus nombreux.",
+      "L'AFT a aussi annoncé un calendrier d'adjudications plus souple. Le signal est scruté par les investisseurs au moment où l'OAT à 10 ans évolue près de ses plus hauts de trois semaines : chaque point de taux supplémentaire alourdit, à terme, une charge de la dette qui pèse déjà sur chaque budget."
+     ],
+     "sources": [
+      {
+       "nom": "Atlantico",
+       "url": "https://atlantico.fr/article/video/l-agence-france-tresor-confirme-qu-elle-empruntera-un-montant-record-de-340-milliards-d-euros-sur-les-marches-en-2027"
+      },
+      {
+       "nom": "Échos Plus",
+       "url": "https://echosplus.com/2026/12/22/dette-la-france-va-emprunter-340-milliards-deuros-en-2027/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Moyen-Orient",
+     "titre": "Trump calme le jeu sur l'Iran, le pétrole dégringole",
+     "chapo": "Après avoir reçu le nouveau Premier ministre israélien, le président américain a écarté toute frappe imminente contre Téhéran.",
+     "corps": [
+      "À Mar-a-Lago, face à Gadi Eisenkot, Donald Trump a pris ses distances avec la ligne dure défendue par Benyamin Netanyahou : il n'y a « pas de plan immédiat » contre l'Iran, a-t-il assuré. Les deux hommes ont surtout parlé du désarmement du Hamas dans le cadre du plan de paix américain et d'un possible retrait israélien de Syrie.",
+      "Les marchés ont pris la nouvelle au mot : mercredi, le baril de Brent a perdu plus de 3 %, à 90,91 dollars, et le WTI 3,4 %, à 81,36 dollars. Une bonne nouvelle pour les automobilistes, moins pour TotalEnergies, en repli à Paris."
+     ],
+     "sources": [
+      {
+       "nom": "Euronews",
+       "url": "https://fr.euronews.com/2026/12/23/trump-ecarte-de-nouvelles-frappes-contre-liran-apres-sa-rencontre-avec-le-premier-ministre"
+      },
+      {
+       "nom": "Boursorama",
+       "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-recu-5-sur-5-de06d5464cbda902e5d2b26a84904eed"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Brésil.",
+     "texte": "Alstom décroche un contrat de 107 M€ pour dix rames de métro à Salvador de Bahia, après l'échec du chinois CRRC ; le titre a bondi de plus de 6 %.",
+     "source": {
+      "nom": "XTB",
+      "url": "https://www.xtb.com/fr/analyses-marches/cac-40-banques-alstom-pce-23-12-2026"
+     }
+    },
+    {
+     "titre": "Justice.",
+     "texte": "Le PNF et le SFO britannique ont classé sans suite l'enquête pour corruption visant Thales sur un contrat indonésien de 2014.",
+     "source": {
+      "nom": "XTB",
+      "url": "https://www.xtb.com/fr/analyses-marches/cac-40-banques-alstom-pce-23-12-2026"
+     }
+    },
+    {
+     "titre": "États-Unis.",
+     "texte": "L'inflation PCE de novembre ressort à 3,8 % sur un an, un dixième au-dessus des attentes ; les inscriptions au chômage restent basses (181 000).",
+     "source": {
+      "nom": "Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-recu-5-sur-5-de06d5464cbda902e5d2b26a84904eed"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "M&A · Industrie",
+     "titre": "Michelin s'offre IMPREG et part réparer les canalisations sans creuser",
+     "chapo": "Le pneumaticien rachète au fonds FSN Capital un spécialiste allemand de la rénovation des réseaux d'eau, pour muscler sa branche composites.",
+     "corps": [
+      "Michelin a signé mercredi l'acquisition d'IMPREG Group, cédé par le fonds nordique FSN Capital V. La cible fabrique des gaines en fibre de verre qui, une fois glissées puis durcies dans une conduite, la réhabilitent sans ouvrir la chaussée. Elle emploie environ 350 personnes sur quatre sites (Allemagne, États-Unis, Chine) et a réalisé près de 90 M€ de ventes en 2025. Le prix n'est pas dévoilé ; l'opération est payée en numéraire, sur la trésorerie, et doit être bouclée au premier semestre 2027.",
+      "L'entreprise rejoint la division Polymer Composite Solutions, aux côtés des courroies et des tuyaux : Michelin y voit un débouché pour ses savoir-faire en matériaux, sur un marché porté par le vieillissement des réseaux d'eau.",
+      "Angle intégration : petite taille, technologie de niche, management en place : le scénario type d'une intégration « légère », où l'enjeu est de garder les ingénieurs et les clients municipaux tout en ouvrant à IMPREG les achats et la R&D du groupe."
+     ],
+     "sources": [
+      {
+       "nom": "Michelin (communiqué, GlobeNewswire)",
+       "url": "https://www.globenewswire.com/news-release/2026/12/23/3427013/0/en/michelin-to-acquire-impreg-group-continuing-its-growth-in-polymer-composite-solutions.html"
+      },
+      {
+       "nom": "Zonebourse",
+       "url": "https://www.zonebourse.com/actualite-bourse/michelin-signe-un-accord-pour-racheter-impreg-group-ce7959dade8ef121"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech · IA",
+     "titre": "Mistral lance « Discovery » et se pose en champion de la science ouverte",
+     "chapo": "La pépite française dévoile une équipe d'une douzaine de chercheurs dédiée à l'IA scientifique, avec une pique pour ses rivaux américains.",
+     "corps": [
+      "Mistral AI a présenté mardi Mistral Discovery, une cellule d'environ douze scientifiques qui travaillait en discrétion depuis plusieurs mois. Objectif : mettre des modèles de pointe au service des mathématiques, de la physique, de la chimie ou de la biologie, et en ouvrir l'accès aux chercheurs. Des recrutements, stages compris, sont ouverts pour 2027.",
+      "Le message vise clairement la concurrence d'outre-Atlantique, accusée de choisir quels scientifiques ont droit aux meilleurs outils. Pour les entreprises européennes, c'est un argument de souveraineté de plus : Mistral avait déjà signé en octobre une déclaration d'intention avec le CERN pour une IA entraînée sur les simulations de collisions du LHC."
+     ],
+     "sources": [
+      {
+       "nom": "Socialnetlink",
+       "url": "https://www.socialnetlink.org/2026/12/22/mistral-lance-discovery-une-equipe-de-recherche-pour-democratiser-lia-scientifique/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Cinq sur cinq : le CAC 40 file vers les 8 400 points",
+     "chapo": "Banques et Stellantis en tête, la Bourse de Paris a signé mercredi sa cinquième hausse d'affilée, une série inédite depuis mi-novembre.",
+     "corps": [
+      "Le CAC 40 a gagné 1,07 %, à 8 355,68 points, soit environ 4,3 % en cinq séances. Stellantis (+2,91 %) a poursuivi son rebond après avoir démenti toute augmentation de capital et cédé sa participation dans McEwen Copper à Rio Tinto pour 228 M$. BNP Paribas (+1,39 %) et Société Générale (+1,23 %) ont suivi. Hors indice, Alstom s'est envolé de 6,28 %, tandis qu'Eurazeo a chuté de 11,05 % en annonçant une baisse de 7 à 9 % de la valeur de son portefeuille en 2026.",
+      "Francfort a pris 1,44 %. Ce jeudi, la séance est écourtée : Euronext Paris ferme à 14 h 05, avant deux jours de relâche."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama",
+       "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-recu-5-sur-5-de06d5464cbda902e5d2b26a84904eed"
+      },
+      {
+       "nom": "XTB",
+       "url": "https://www.xtb.com/fr/analyses-marches/cac-40-banques-alstom-pce-23-12-2026"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Altria et Japan Tobacco – Imperial Brands",
+     "texte": "Offre « finale » à 40 £ par action en numéraire (environ 30 Md£), après quatre refus ; offre ferme ou retrait avant ce jeudi 17 h GMT.",
+     "source": {
+      "nom": "Virginia Business / Reuters",
+      "url": "https://virginiabusiness.com/altria-japan-tobacco-raise-imperial-brands-bid-to-38-37b-in-cash/"
+     }
+    },
+    {
+     "titre": "Brink's – NCR Atleos",
+     "texte": "Le régulateur britannique de la concurrence approuve le rachat à 6,6 Md$, moyennant des remèdes.",
+     "source": {
+      "nom": "Boursorama / Reuters",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-ac6eba7d94603fe8f706e040a26ba52b"
+     }
+    },
+    {
+     "titre": "Clairvest – Churchill Downs",
+     "texte": "Deux casinos régionaux (New York, Indiana) cédés pour 940 M$, afin de réduire la dette du vendeur.",
+     "source": {
+      "nom": "Boursorama / Reuters",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-ac6eba7d94603fe8f706e040a26ba52b"
+     }
+    },
+    {
+     "titre": "Saat&Saat – Maurice Lacroix",
+     "texte": "Le turc reprend la marque horlogère suisse au groupe DKSH, pour un montant non communiqué.",
+     "source": {
+      "nom": "Boursorama / Reuters",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-ccad1404f467682789105d8e9c210055"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "OM",
+     "titre": "Blas en ligne de mire, Thaon à Nancy : l'OM prépare janvier",
+     "chapo": "Le milieu rennais a donné son accord aux Marseillais, et le 16e de finale de Coupe de France a trouvé son stade.",
+     "corps": [
+      "Ludovic Blas, 28 ans, a dit oui à l'OM, selon la presse spécialisée. En fin de contrat en juin 2027 et peu utilisé à Rennes cette saison (9 matchs, aucun but), le milieu offensif pourrait être lâché pour environ 5 M€ dès janvier ; sinon, il partira libre l'été prochain. Marseille, contraint par la DNCG, doit d'abord libérer de la place, avec Amine Harit en première ligne.",
+      "Côté terrain, le 16e de finale face à l'ES Thaon, club vosgien de N2, se jouera au stade Marcel-Picot de Tomblaine, l'antre de Nancy (20 087 places), selon un accord de principe. Les Olympiens s'étaient qualifiés en étrillant Castanet (0-5) dimanche. Avant cela, reprise de la Ligue 1 le 2 janvier à Brest, avec un OM deuxième (27 points) derrière le PSG (35)."
+     ],
+     "sources": [
+      {
+       "nom": "DailyMercato",
+       "url": "https://www.dailymercato.com/news/mercato-om-ludovic-blas-accord-rennes-5-millions-janvier-dncg"
+      },
+      {
+       "nom": "FootMarseille",
+       "url": "https://www.footmarseille.com/169261-thaon-om-se-jouera-dans-un-stade-de-ligue-2"
+      }
+     ]
+    },
+    {
+     "surtitre": "Disparition",
+     "titre": "Bernard Bosquier, le défenseur des Verts et de l'OM, s'est éteint",
+     "chapo": "L'ancien international, 42 sélections, est mort à 84 ans. L'OM lui a rendu hommage.",
+     "corps": [
+      "Né à Thonon-les-Bains, Bernard Bosquier a été l'un des défenseurs majeurs du football français des années 1960 : 209 matchs sous le maillot de Saint-Étienne, 114 avec l'OM, et 42 capes en équipe de France entre 1964 et 1972. Il était aussi passé par Alès, Martigues et Sochaux. Le club marseillais a salué sa mémoire mardi."
+     ],
+     "sources": [
+      {
+       "nom": "Foot01",
+       "url": "https://www.foot01.com/info/legende-de-lasse-et-de-lom-bernard-bosquier-est-decede"
+      },
+      {
+       "nom": "OM.fr",
+       "url": "https://www.om.fr/fr/actualites/bernard-bosquier-nous-a-quittes"
+      }
+     ]
+    },
+    {
+     "surtitre": "NBA",
+     "titre": "Wembanyama arrache le succès face aux Nets avant le choc de Noël",
+     "chapo": "Le Français a signé un double-double dans un match fermé à Brooklyn.",
+     "corps": [
+      "San Antonio s'est imposé 94-90 chez les Nets mercredi. Wembanyama a compilé 25 points (7 sur 19 au tir, 10 sur 13 aux lancers francs), 16 rebonds, 2 interceptions et 2 contres. Les Spurs filent maintenant à New York : vendredi, ils défient les Knicks au Madison Square Garden, l'affiche de Noël."
+     ],
+     "sources": [
+      {
+       "nom": "NBC Sports",
+       "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/victor-wembanyama-has-25-points-16-boards-in-win"
+      },
+      {
+       "nom": "Sports.ws",
+       "url": "https://www.sports.ws/nba/2026-12-23"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "NBA, vendredi 25 décembre :",
+     "texte": "Knicks – Spurs au Madison Square Garden, l'affiche de Noël de Wembanyama.",
+     "source": {
+      "nom": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/victor-wembanyama-has-25-points-16-boards-in-win"
+     }
+    },
+    {
+     "titre": "Ligue 1, samedi 2 janvier :",
+     "texte": "reprise avec Brest – OM.",
+     "source": {
+      "nom": "Foot Marseillais",
+      "url": "https://www.footmarseillais.com/"
+     }
+    },
+    {
+     "titre": "Coupe de France, 9-10 janvier :",
+     "texte": "Thaon – OM à Tomblaine ; Endoume – Lyon à Martigues (stade Francis-Turcan).",
+     "source": {
+      "nom": "FootMarseille",
+      "url": "https://www.footmarseille.com/169261-thaon-om-se-jouera-dans-un-stade-de-ligue-2"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "24 décembre 1968 : le premier « lever de Terre »",
+     "chapo": "Il y a 58 ans, l'équipage d'Apollo 8 passait le réveillon en orbite lunaire et rapportait l'une des photos les plus célèbres du XXe siècle.",
+     "corps": [
+      "Partis de Floride le 21 décembre 1968 sur le premier Saturn V habité, Frank Borman, Jim Lovell et William Anders se placent en orbite autour de la Lune le 24 décembre, pour dix révolutions. Ce jour-là, vers 15 h 40 TU, ils voient la Terre émerger au-dessus de l'horizon lunaire : Anders saisit l'image, devenue « Earthrise ».",
+      "Le soir même, l'équipage lit en direct les premiers versets de la Genèse devant des centaines de millions de téléspectateurs, avant que Borman ne souhaite un joyeux Noël à « la bonne vieille Terre ». Le lendemain, la manœuvre de retour réussit ; Lovell lance alors qu'il y a bien un Père Noël. Amerrissage le 27 décembre dans le Pacifique."
+     ],
+     "sources": [
+      {
+       "nom": "Cité de l'espace",
+       "url": "https://www.cite-espace.com/actualites-spatiales/apollo-8-noel-autour-de-la-lune/"
+      },
+      {
+       "nom": "Futura Sciences",
+       "url": "https://www.futura-sciences.com/sciences/actualites/categorie-principale-premier-lever-terre-vu-lune-24-decembre-1968-90213/"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "« Douce nuit », ou le tube mondial né d'un plan B à la guitare",
+     "chapo": "Le chant de Noël le plus repris au monde a été créé un 24 décembre, dans un village autrichien, avec les moyens du bord. Et pendant des décennies, personne ne savait qui l'avait écrit.",
+     "corps": [
+      "Oberndorf, près de Salzbourg, 24 décembre 1818. Le jeune vicaire Joseph Mohr apporte à Franz Xaver Gruber, instituteur et organiste du village voisin, un poème qu'il a écrit deux ans plus tôt, « Stille Nacht ». Il lui demande une mélodie pour deux voix et une guitare. Le soir même, à la messe de minuit de l'église Saint-Nicolas, les deux hommes la chantent, Mohr à la guitare. Aujourd'hui, le chant est traduit dans quelque 300 langues et inscrit depuis 2011 au patrimoine culturel immatériel de l'Autriche, au titre de la convention de l'UNESCO.",
+      "La nuance : la belle histoire de l'orgue rongé par les souris, qui aurait forcé ce recours à la guitare, est une légende. Les historiens évoquent au mieux un instrument peut-être abîmé par les crues de la Salzach, sans preuve. Autre surprise : le chant s'est répandu sans ses auteurs, porté par un facteur d'orgues puis par des familles de chanteurs tyroliens, au point d'être attribué à Haydn, Mozart ou Schubert… Gruber a dû rédiger lui-même un récit des faits en 1854, et un manuscrit de Mohr retrouvé en 1995 a définitivement tranché.",
+      "Quand la placer : en réunion de lancement, quand une solution de repli est accueillie avec une moue, ou quand on discute de qui porte le mérite d'un projet. Phrase prête à dire : « Douce nuit a été créée un soir de Noël avec une guitare, faute de mieux, et elle a fait le tour du monde ; et ses auteurs ont failli ne jamais être crédités. Un bon plan B, ça se soigne, et ça se signe. »"
+     ],
+     "sources": [
+      {
+       "nom": "Wikipédia – Silent Night",
+       "url": "https://en.wikipedia.org/wiki/Silent_Night"
+      },
+      {
+       "nom": "History Today",
+       "url": "https://www.historytoday.com/archive/months-past/first-performance-silent-night"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Jeu. 24",
+   "quoi": "Bourse de Paris fermée à 14 h 05 ; date limite (18 h, heure de Paris) pour une offre ferme d'Altria et JT sur Imperial Brands ; trêve en Ukraine jusqu'à vendredi soir"
+  },
+  {
+   "quand": "Ven. 25",
+   "quoi": "Noël : Bourses fermées ; Knicks – Spurs au Madison Square Garden"
+  },
+  {
+   "quand": "Mer. 30",
+   "quoi": "Assemblée générale de Christian Dior sur sa transformation en société en commandite par actions"
+  },
+  {
+   "quand": "Jeu. 31 – sam. 2 janv.",
+   "quoi": "Deuxième trêve de 48 heures en Ukraine, pour le Nouvel An"
+  },
+  {
+   "quand": "Sam. 2 janv. · 17 h",
+   "quoi": "Reprise de la Ligue 1 : Brest – OM"
+  },
+  {
+   "quand": "9-10 janv.",
+   "quoi": "16es de finale de la Coupe de France : Thaon – OM à Tomblaine"
+  }
+ ]
+}
