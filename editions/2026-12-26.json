@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-26",
+ "numero": 21,
+ "genere_le": "2026-12-26T06:35:00+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 382,20",
+   "variation": "+0,32 %",
+   "note": "clôture de la demi-séance du jeudi 24 : sixième hausse d'affilée, +4,6 % en six séances ; reprise lundi 28"
+  },
+  {
+   "label": "Offre sur Imperial Brands",
+   "valeur": "30,2 Md£",
+   "variation": "",
+   "note": "40 £ par action en numéraire : le conseil se dit « enclin à recommander » l'offre d'Altria et Japan Tobacco"
+  },
+  {
+   "label": "Inondations à Kinshasa",
+   "valeur": "115 morts",
+   "variation": "",
+   "note": "bilan provisoire du 21 au 24 décembre, 12 disparus et plus de 5 600 ménages touchés"
+  },
+  {
+   "label": "Victor Wembanyama",
+   "valeur": "41 points",
+   "variation": "",
+   "note": "et 13 rebonds lors de la victoire des Spurs à New York (93-91), le soir de Noël"
+  }
+ ],
+ "une": {
+  "rubrique": "Actualités",
+  "titre": "Ukraine : une heure après la trêve de Noël, les missiles s'abattent sur Kiev",
+  "chapo": "Quarante-huit heures de calme relatif, puis le retour des sirènes : la Russie a visé la capitale ukrainienne dans la nuit de vendredi à samedi, peu après l'expiration du cessez-le-feu négocié par Washington.",
+  "corps": [
+   "La trêve aura tenu jusqu'au bout, mais pas une minute de plus. Vers minuit, heure de Kiev, environ une heure après la fin du cessez-le-feu de Noël, des journalistes de l'AFP ont entendu au moins deux explosions dans la capitale. Le maire Vitali Klitschko a signalé sur Telegram une attaque aux missiles balistiques, une infrastructure touchée puis des dégâts sur un immeuble d'habitation.",
+   "Le coup est rude pour une ville où des milliers de logements étaient déjà privés de chauffage, par des températures proches de 0 °C. Dans la région de Donetsk, des drones explosifs ont fait deux morts vendredi, dont un à Sloviansk, et plusieurs blessés, selon le gouverneur Vadym Filachkine.",
+   "La bataille des récits a repris aussitôt. Le ministère russe de la Défense accuse les forces ukrainiennes d'avoir enfreint la trêve 3 556 fois en 48 heures ; Volodymyr Zelensky dénonce lui aussi des violations, tout en reconnaissant un front calme sur la plupart des secteurs. Vladimir Poutine a parlé de quelques entorses mineures, mais Moscou a refusé vendredi de prolonger le dispositif.",
+   "Le calendrier reste celui négocié avec l'administration Trump, que le Kremlin revendique : deux autres pauses de 48 heures sont prévues, du 31 décembre au 2 janvier pour le Nouvel An, puis du 6 au 8 janvier pour le Noël orthodoxe. L'émissaire américain Jared Kushner veut y voir le début d'une série ; la nuit dernière rappelle combien la paix reste fragile entre deux trêves."
+  ],
+  "sources": [
+   {
+    "nom": "Boursorama / AFP",
+    "url": "https://www.boursorama.com/actualite-economique/actualites/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-def026337e8856531e7b6af90e34c384"
+   },
+   {
+    "nom": "Ouest-France",
+    "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-fin-des-48-heures-de-treve-de-noel-les-tirs-de-missiles-russes-reprennent-de-plus-belle-le-point-sur-la-nuit-8720a906-00c3-11f2-a58a-82dd8596aa49"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Vatican",
+     "titre": "Pour son Urbi et Orbi, Léon XIV sonne le « réveil des consciences »",
+     "chapo": "Le pape a consacré sa bénédiction de Noël à la violence qui gagne les guerres comme les villes.",
+     "corps": [
+      "Depuis la loggia de Saint-Pierre, devant quelque 30 000 fidèles selon Aleteia, Léon XIV a ouvert son message par une phrase de saint Augustin invitant l'homme à se réveiller. Le fil rouge : un sursaut face au sommeil de la raison et de la responsabilité.",
+      "Le pape a cité les enfants d'Ukraine, Gaza et le Soudan, ravagé par une guerre sans fin, avant d'évoquer la violence urbaine chez les jeunes, la solitude et les sans-abri. Il a aussi souligné le paradoxe d'avancées technologiques extraordinaires qui cohabitent avec de profondes contradictions."
+     ],
+     "sources": [
+      {
+       "nom": "Vatican News",
+       "url": "https://www.vaticannews.va/fr/pape/news/2026-12/urbi-et-orbi-leon-xiv-reveil-consciences-pour-paix-dans-le-monde.html"
+      },
+      {
+       "nom": "Aleteia",
+       "url": "https://fr.aleteia.org/2026/12/25/face-a-la-violence-leon-xiv-appelle-a-un-reveil-des-consciences-lors-de-la-benediction-urbi-et-orbi/"
+      }
+     ]
+    },
+    {
+     "surtitre": "RD Congo",
+     "titre": "Kinshasa sous les eaux : au moins 115 morts en quatre jours",
+     "chapo": "Les pluies diluviennes ont fait déborder trois rivières à la fois et font craindre une épidémie de choléra.",
+     "corps": [
+      "Entre le 21 et le 24 décembre, les crues simultanées de la N'djili, de la Funa et de la Lukunga ont inondé au moins dix zones de santé de la capitale congolaise. La seule nuit du 23 au 24 a fait 81 morts, selon la division provinciale de la santé, qui recense aussi 12 disparus et plus de 5 600 ménages sinistrés.",
+      "Binza Météo et Mont-Ngafula paient le plus lourd tribut. Avec plus de 2 800 latrines débordées et des puits contaminés, les autorités sanitaires appellent à désinfecter en urgence et à reloger les familles ; des cas de diarrhée sont déjà signalés à Matete."
+     ],
+     "sources": [
+      {
+       "nom": "Actualite.cd",
+       "url": "https://actualite.cd/2026/12/24/kinshasa-115-morts-et-12-disparus-apres-quatre-jours-de-pluies-diluviennes"
+      }
+     ]
+    },
+    {
+     "surtitre": "Japon",
+     "titre": "Tokyo adopte un budget record, porté par la défense",
+     "chapo": "Le gouvernement de Sanae Takaichi a validé un budget initial 2027 jamais vu.",
+     "corps": [
+      "Le conseil des ministres japonais a approuvé un budget initial de 151 700 milliards de yens pour 2027, soit plus de 875 milliards d'euros. Les dépenses militaires atteignent elles aussi un sommet, à plus de 77 milliards d'euros, dans un contexte de tensions régionales persistantes. Un signal de plus pour une dette publique nippone déjà parmi les plus lourdes du monde développé."
+     ],
+     "sources": [
+      {
+       "nom": "BFM Business",
+       "url": "https://www.bfmtv.com/economie/entreprises/defense/plus-de-77-milliards-d-euros-sont-consacres-a-la-defense-le-japon-adopte-le-plus-important-budget-initial-jamais-presente_AD-202612250035.html"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "IA.",
+     "texte": "Sam Altman, patron d'OpenAI, propose une agence fédérale américaine qui imposerait aux laboratoires de prouver qu'ils maîtrisent les risques avant de franchir certains seuils de performance.",
+     "source": {
+      "nom": "Le Monde Informatique",
+      "url": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees"
+     }
+    },
+    {
+     "titre": "Commerce.",
+     "texte": "Washington et Pékin prolongent leur trêve commerciale de six mois, jusqu'au 10 juillet 2027 ; les semi-conducteurs restent absents de la déclaration commune.",
+     "source": {
+      "nom": "BFM Bourse",
+      "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-la-pause-de-noel-le-cac-40-termine-en-hausse-porte-par-l-extension-de-la-treve-commerciale-entre-pekin-et-washington-1176274.html"
+     }
+    },
+    {
+     "titre": "Séries.",
+     "texte": "La nouvelle adaptation de Harry Potter est arrivée sur HBO Max le jour de Noël ; elle pourrait rapporter jusqu'à 50 millions de dollars par saison à J. K. Rowling, sur fond d'appels au boycott.",
+     "source": {
+      "nom": "BFM Business",
+      "url": "https://www.bfmtv.com/economie/economie-social/certains-fans-sont-prets-a-la-boycotter-la-nouvelle-serie-harry-potter-pourrait-rapporter-jusqu-a-50-millions-de-dollars-par-saison-a-j-k-rowling-critiquee-pour-son-militantisme-transphobe_AV-202612250026.html"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "M&A · Tabac",
+     "titre": "Imperial Brands cède à la cinquième offre d'Altria et Japan Tobacco",
+     "chapo": "À 40 livres par action, le propriétaire de Gauloises et Davidoff se dit prêt à recommander un rachat de 30,2 milliards de livres.",
+     "corps": [
+      "Après quatre propositions repoussées, entre 36,40 et 38,50 £, le conseil d'Imperial Brands s'est déclaré à l'unanimité enclin à recommander l'offre en numéraire du duo américano-japonais, soit environ 38,5 milliards de dollars. Le président John Rishton y voit une offre « meilleure et ultime ». Les actionnaires conserveraient en outre leurs dividendes jusqu'à l'exercice 2028.",
+      "Rien n'est encore signé : le Takeover Panel britannique a repoussé au 15 janvier 2027 la date limite pour déposer une offre ferme ou renoncer, et les conditions sociales et réglementaires restent à négocier. Jefferies juge l'opération en bonne voie, à près de 10,9 fois les bénéfices attendus.",
+      "Angle intégration : un rachat à deux acquéreurs implique de découper le groupe entre marques et marchés avant même le closing. C'est là que se jouent les synergies, et les risques de dyssynergies sur les fonctions partagées (achats, IT, distribution)."
+     ],
+     "sources": [
+      {
+       "nom": "Option Finance / Zonebourse",
+       "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-24-imperial-brands-feu-vert-de-principe-a-loffre-finale-daltria-et-japan-tobacco-1.html"
+      },
+      {
+       "nom": "Quartz",
+       "url": "https://fr.qz.com/imperial-brands-altria-japan-tobacco-takeover-board-122426"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech · IA",
+     "titre": "Lunettes connectées : la justice néerlandaise met Meta à l'arrêt",
+     "chapo": "Le tribunal d'Amsterdam ordonne la suspension immédiate des ventes, au nom du RGPD. Un coup de semonce pour l'IA « portée ».",
+     "corps": [
+      "Saisi en référé par l'association de consommateurs Consumentenbond et par les collectifs Offlimits et The Firewall, le tribunal a estimé le 24 décembre que la caméra trop discrète et le voyant d'enregistrement peu visible facilitaient le filmage à l'insu des passants. Meta doit cesser de commercialiser ses lunettes aux Pays-Bas et ne peut plus exploiter, faute de base légale, les enregistrements de résidents, y compris pour entraîner ses modèles d'IA.",
+      "Faute de s'exécuter, Meta s'expose à trois astreintes de 100 000 euros par jour, plafonnées chacune à 10 millions, à partir du 18 janvier. Le groupe va faire appel. Les demandes visant EssilorLuxottica, qui fabrique les Ray-Ban et Oakley connectées, ont été rejetées faute d'être suffisamment étayées. Pour les DSI, le message est clair : la conformité « dès la conception » devient un critère de mise sur le marché."
+     ],
+     "sources": [
+      {
+       "nom": "Le Monde Informatique",
+       "url": "https://www.lemondeinformatique.fr/it-direction/la-justice-neerlandaise-ordonne-a-meta-de-suspendre-la-vente-de-ses-lunettes-connectees"
+      },
+      {
+       "nom": "Économie Matin",
+       "url": "https://www.economiematin.fr/ray-ban-meta-interdiction-vente-pays-bas-essilorluxottica"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Six sur six : le CAC 40 part en vacances sur un sommet de décembre",
+     "chapo": "La prolongation de la trêve commerciale sino-américaine a offert un dernier coup de pouce avant Noël.",
+     "corps": [
+      "Lors d'une demi-séance très calme, moins de 700 millions d'euros échangés, l'indice parisien a gagné 0,32 % jeudi, à 8 382,20 points. C'est sa sixième hausse d'affilée, une première depuis août, pour un gain de 4,6 % depuis le 16 décembre. Renault et Stellantis ont profité de l'apaisement entre Pékin et Washington.",
+      "Sur l'année, le CAC 40 ne gagne toutefois que 2,9 %, loin de l'Euro Stoxx 50 (+8 %) et du FTSE londonien (+10,2 %). Paris rouvre lundi 28 pour trois séances pleines, avant la demi-séance du 31 décembre."
+     ],
+     "sources": [
+      {
+       "nom": "BFM Bourse",
+       "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-la-pause-de-noel-le-cac-40-termine-en-hausse-porte-par-l-extension-de-la-treve-commerciale-entre-pekin-et-washington-1176274.html"
+      },
+      {
+       "nom": "Upside",
+       "url": "https://www.upside24.com/articles/cac-40-cinq-hausses-avant-demi-seance-noel"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "EssilorLuxottica – New Look Vision",
+     "texte": "Le géant de l'optique rachète le distributeur québécois et ses quelque 500 magasins en Amérique du Nord (environ 380 M€ de chiffre d'affaires) ; montant non communiqué, closing attendu au second semestre 2027.",
+     "source": {
+      "nom": "Votre Leader",
+      "url": "https://votreleader.com/2026/12/essilorluxottica-rachete-le-canadien-new-look-vision-et-ses-quelque-500-magasins/"
+     }
+    },
+    {
+     "titre": "Ares – XPLR Infrastructure",
+     "texte": "Ares Management rachète les parts cotées du spécialiste des renouvelables pour environ 1,04 Md$ en numéraire, afin de simplifier sa structure de capital.",
+     "source": {
+      "nom": "Boursorama / Reuters",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-7cae4125d4a635f1553081ac521c401f"
+     }
+    },
+    {
+     "titre": "Goldman Sachs – TMAP Mobility",
+     "texte": "La banque américaine va devenir le premier actionnaire de l'application de navigation sud-coréenne, pour 600 Md de wons (environ 449 M$).",
+     "source": {
+      "nom": "Boursorama / Reuters",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-7cae4125d4a635f1553081ac521c401f"
+     }
+    },
+    {
+     "titre": "Huayou Cobalt – Andrada Mining",
+     "texte": "Une filiale du chinois est en discussions avancées pour racheter le minier coté à Londres, spécialiste des métaux critiques, pour environ 322 M$.",
+     "source": {
+      "nom": "Boursorama / Reuters",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-7cae4125d4a635f1553081ac521c401f"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "OM",
+     "titre": "Ludovic Blas aurait dit oui à Marseille",
+     "chapo": "Le milieu offensif rennais serait d'accord pour rejoindre Bruno Genesio, mais rien n'est encore conclu entre les clubs.",
+     "corps": [
+      "Selon le média 433, relayé par Mediasportif, Ludovic Blas (28 ans) a donné son accord à l'OM. Sous contrat jusqu'en juin 2027 et peu utilisé cette saison (cinq titularisations, une passe décisive), il pourrait partir pour environ 5 millions d'euros, trois fois moins que son prix d'achat en 2023. Aucun accord officiel avec Rennes n'a été annoncé.",
+      "Libéré de ses restrictions de recrutement par la DNCG, l'OM cherche d'abord un relayeur et un ailier gauche, profils que Blas ne coche pas exactement. Retour à la compétition le 2 janvier à Brest, avant le 16e de finale de Coupe de France face à Thaon."
+     ],
+     "sources": [
+      {
+       "nom": "Mediasportif",
+       "url": "https://www.mediasportif.fr/2026/12/25/om-mercato-ludovic-blas-dit-oui-a-marseille/"
+      },
+      {
+       "nom": "Foot Marseillais",
+       "url": "https://www.footmarseillais.com/actualite.php"
+      }
+     ]
+    },
+    {
+     "surtitre": "NBA",
+     "titre": "41 points au Garden : Wembanyama gâche le Noël des Knicks",
+     "chapo": "Dans la revanche de la finale 2026, les Spurs se sont imposés 93-91 à New York.",
+     "corps": [
+      "Le Français a signé 41 points et 13 rebonds, dont 12 des 14 derniers points de son équipe, avec notamment une action à trois points qui a donné l'avantage 84-80 et envoyé Karl-Anthony Towns sur le banc pour six fautes. Les Knicks, menés de 16 points, étaient revenus à 79-79 grâce à Jalen Brunson (32 points).",
+      "San Antonio, qui avait battu New York 4-1 en finale en juin, compte désormais le meilleur bilan de la ligue (27-6). De quoi installer Wembanyama dans la course au titre de MVP."
+     ],
+     "sources": [
+      {
+       "nom": "Europe 1 / AFP",
+       "url": "https://www.europe1.fr/sport/nba-les-spurs-gachent-le-noel-des-knicks-41-points-pour-victor-wembanyama-1263877"
+      },
+      {
+       "nom": "LFM / Keystone-ATS",
+       "url": "https://www.lfm.ch/actualite/sport/les-spurs-gachent-le-noel-des-knicks-41-points-pour-wembanyama/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Rugby · Top 14",
+     "titre": "Toulouse – Toulon, l'affiche du dimanche soir",
+     "chapo": "La 13e journée se dispute ce dimanche 27 décembre, avec Pau en leader.",
+     "corps": [
+      "Le Stade Toulousain, deuxième, reçoit le RC Toulon, sixième, à 21 h 05 pour clore une journée dense. Le leader palois ouvre le bal à 14 h face à Clermont, tandis que Montpellier (4e) accueille Bayonne et que Castres reçoit l'UBB à 16 h. Dans le bas du tableau, Perpignan (13e) défie le LOU (3e) et Vannes, lanterne rouge, reçoit La Rochelle."
+     ],
+     "sources": [
+      {
+       "nom": "LNR – Top 14",
+       "url": "https://top14.lnr.fr/calendrier-et-resultats"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Premier League, samedi 26 :",
+     "texte": "Boxing Day avec Aston Villa – Leeds (13 h 30), cinq matchs à 16 h dont Tottenham – Bournemouth, Hull – Liverpool (18 h 30) et Newcastle – Manchester City (21 h).",
+     "source": {
+      "nom": "beIN Sports",
+      "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/the-2026-premier-league-boxing-day-schedule-2026-12-25"
+     }
+    },
+    {
+     "titre": "Premier League, dimanche 27 :",
+     "texte": "Coventry – Chelsea (15 h), Manchester United – Nottingham Forest (17 h 30), Crystal Palace – Arsenal (20 h).",
+     "source": {
+      "nom": "beIN Sports",
+      "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/the-2026-premier-league-boxing-day-schedule-2026-12-25"
+     }
+    },
+    {
+     "titre": "Ligue 1, samedi 2 janvier :",
+     "texte": "Reprise du championnat, Brest – OM à 17 h ; le Brestois Pathé Mboup, exclu en Coupe de France, devrait manquer le match.",
+     "source": {
+      "nom": "Foot Marseillais",
+      "url": "https://www.footmarseillais.com/actualite.php"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "26 décembre 1898 : les Curie annoncent le radium",
+     "chapo": "Il y a 128 ans, une note de trois pages à l'Académie des sciences révélait un élément 900 fois plus radioactif que l'uranium.",
+     "corps": [
+      "Ce lundi-là, Pierre Curie, Marie Curie et le chimiste Gustave Bémont publient dans les Comptes rendus de l'Académie des sciences une note sur « une nouvelle substance fortement radio-active » extraite de la pechblende. En juillet, le couple avait déjà identifié le polonium, baptisé en hommage à la Pologne natale de Marie.",
+      "Pour aller plus loin, l'Autriche leur fournira des résidus de minerai de Joachimsthal. La suite est connue : prix Nobel de physique en 1903, partagé avec Henri Becquerel, puis Nobel de chimie pour Marie seule en 1911."
+     ],
+     "sources": [
+      {
+       "nom": "American Institute of Physics",
+       "url": "https://history.aip.org/exhibits/curie/discover.htm"
+      },
+      {
+       "nom": "Live Science",
+       "url": "https://www.livescience.com/physics-mathematics/science-history-marie-curie-discovers-a-strange-radioactive-substance-that-would-eventually-kill-her-dec-26-1898"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "Trenton, 26 décembre 1776 : « La victoire ou la mort », pendant que l'adversaire fêtait Noël",
+     "chapo": "Le lendemain de Noël, une armée en lambeaux traverse le Delaware gelé et renverse le cours de la guerre d'Indépendance.",
+     "corps": [
+      "Le soir du 25 décembre 1776, George Washington fait franchir le Delaware à environ 2 400 hommes, sous la neige et la grêle. Après une marche de nuit où deux soldats meurent de froid, ils surprennent vers 8 heures la garnison hessoise de Trenton, dans le New Jersey. Le colonel Rall est mortellement blessé, environ 900 soldats sont faits prisonniers ; côté américain, aucun tué au combat. Le mot de passe de la nuit, griffonné par Washington : « Victory or Death ».",
+      "La nuance : la légende de Hessois ivres après le réveillon est tenace, mais rien ne prouve que Rall ou ses hommes étaient saouls ; ils étaient surtout épuisés par des semaines de harcèlement et avaient baissé la garde. Rall avait aussi balayé un renseignement reçu le 24 annonçant l'attaque. L'enjeu était autant moral que militaire : les engagements de nombreux soldats arrivaient à échéance, et la victoire convainc beaucoup d'entre eux de rester.",
+      "Quand la placer : lors d'un point de fin d'année, quand l'équipe est à bout et que tout le monde attend janvier. « Le 26 décembre 1776, Washington n'avait plus d'armée ou presque. Il a choisi le moment où personne n'attendait rien pour aller chercher une petite victoire, et elle a suffi à remobiliser tout le monde. Parfois, il faut un quick win avant le grand plan. »"
+     ],
+     "sources": [
+      {
+       "nom": "World History Encyclopedia",
+       "url": "https://www.worldhistory.org/trans/fr/2-2365/bataille-de-trenton/"
+      },
+      {
+       "nom": "American Battlefield Trust",
+       "url": "https://www.battlefields.org/learn/revolutionary-war/battles/trenton"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Sam. 26",
+   "quoi": "Boxing Day en Premier League, dont Newcastle – Manchester City à 21 h"
+  },
+  {
+   "quand": "Dim. 27 · 21 h 05",
+   "quoi": "13e journée de Top 14 : Stade Toulousain – RC Toulon en clôture"
+  },
+  {
+   "quand": "Lun. 28",
+   "quoi": "Réouverture de la Bourse de Paris"
+  },
+  {
+   "quand": "Mar. 29",
+   "quoi": "Dernier jour pour passer des cessions de titres comptabilisées dans l'exercice fiscal 2026"
+  },
+  {
+   "quand": "Jeu. 31",
+   "quoi": "Demi-séance à la Bourse de Paris ; début de la trêve du Nouvel An en Ukraine (jusqu'au 2 janvier)"
+  },
+  {
+   "quand": "Sam. 2 janv. · 17 h",
+   "quoi": "Reprise de la Ligue 1 : Brest – OM"
+  }
+ ]
+}
