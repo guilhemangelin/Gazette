@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-27",
+ "numero": 22,
+ "genere_le": "2026-12-27T07:10:00+01:00",
+ "chiffres": [
+  {
+   "label": "Données revendiquées chez Darrois",
+   "valeur": "991 Go",
+   "variation": "",
+   "note": "selon le groupe de rançongiciel Anubis, qui menace de les publier vers le 29 décembre"
+  },
+  {
+   "label": "CAC 40",
+   "valeur": "8 382,20",
+   "variation": "+0,32 %",
+   "note": "clôture de la demi-séance du jeudi 24 ; environ +2,9 % sur l'année, reprise lundi 28"
+  },
+  {
+   "label": "Valorisation de DAZN",
+   "valeur": "16 Md£",
+   "variation": "",
+   "note": "estimation d'août citée par Reuters ; la plateforme étudie une vente, une fusion ou une cotation"
+  },
+  {
+   "label": "Écart en tête de la Premier League",
+   "valeur": "3 points",
+   "variation": "",
+   "note": "entre Arsenal, qui joue ce dimanche à Crystal Palace, et Manchester City, vainqueur à Newcastle"
+  }
+ ],
+ "une": {
+  "rubrique": "Actualités",
+  "titre": "Darrois Villey, cabinet phare des grandes opérations, frappé par une cyberattaque",
+  "chapo": "Le cabinet d'affaires parisien confirme un « incident de cybersécurité ». Un groupe de pirates affirme détenir près d'un téraoctet de documents confidentiels et menace de les mettre en ligne d'ici la fin de l'année.",
+  "corps": [
+   "C'est l'un des noms qui reviennent le plus souvent dans les grandes opérations du CAC 40. Fondé en 1987, Darrois Villey Maillot Brochier a confirmé samedi à l'AFP avoir été victime d'une cyberattaque. Le cabinet indique avoir porté plainte, ouvert des investigations et prévenu directement ses clients, en rappelant que le secret professionnel reste sa priorité.",
+   "La revendication est venue la veille de Noël : le groupe de rançongiciel Anubis s'est attribué l'attaque le 24 décembre et dit avoir dérobé 991 Go de documents judiciaires, financiers et commerciaux, portant notamment sur de grandes entreprises et leurs dirigeants. Il menace de les publier aux alentours du 29 décembre. Ni le volume ni la nature des fichiers n'ont été confirmés par le cabinet. Le même groupe est soupçonné d'avoir frappé le CHU de Bordeaux en novembre.",
+   "La liste des clients cités dans la presse donne la mesure de l'affaire : Nicolas Sarkozy, François Bayrou, le fondateur de Telegram Pavel Durov ou encore le groupe Altrad. Le cabinet met aussi en garde contre des escrocs qui se font passer pour ses associés afin d'obtenir documents ou signatures, et a ouvert une adresse dédiée aux signalements.",
+   "Angle intégration / finance : un cabinet d'affaires concentre ce que les deals ont de plus sensible, des projets de cession non annoncés aux due diligences. Pour les entreprises clientes, l'urgence est double : vérifier si des données personnelles sont touchées, ce qui déclencherait l'obligation de notifier la CNIL sous 72 heures, et durcir les procédures de validation face aux tentatives d'usurpation. Un rappel utile pour toute équipe qui partage des data rooms avec ses conseils."
+  ],
+  "sources": [
+   {
+    "nom": "franceinfo",
+    "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cabinet-d-avocat-de-nicolas-sarkozy-francois-bayrou-ou-pavel-durov-victime-d-une-cyberattaque_8345423.html"
+   },
+   {
+    "nom": "20 Minutes / AFP",
+    "url": "https://fr.news.yahoo.com/sport/paris-grand-cabinet-d-avocats-182338344.html"
+   },
+   {
+    "nom": "DPO Partage",
+    "url": "https://www.dpo-partage.fr/cyberattaque-darrois-villey-maillot-brochier-anubis-decembre-2026-rgpd/"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Caraïbes",
+     "titre": "Un navire de guerre américain croise au large de Cuba, la tension monte d'un cran",
+     "chapo": "Des passagers d'un paquebot ont filmé l'USS Hershel « Woody » Williams à une douzaine de kilomètres des côtes cubaines, le soir de Noël.",
+     "corps": [
+      "La scène a été filmée le 24 décembre au soir depuis le MS Volendam, un navire de croisière : un bâtiment de l'US Navy, identifié par Reuters comme l'USS Hershel « Woody » Williams, passait à environ 12 km de Playa Covarrubias, dans l'est de l'île. Les données de suivi maritime confirment qu'il a frôlé le paquebot.",
+      "L'apparition intervient alors que Donald Trump laisse planer la menace d'une action militaire et que le blocus américain, durci par son administration, asphyxie l'économie cubaine. Washington n'a confirmé aucun plan, mais La Havane dit avoir mis à jour ses plans de défense et renforcé ses préparatifs face à d'éventuelles attaques, après des manœuvres navales et amphibies américaines dans les Caraïbes."
+     ],
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/un-navire-de-guerre-americain-repere-au-large-de-cuba-sur-fond-de-menaces-de-donald-trump-denvahir-lile-c0b86f2e-00d1-11f2-a58a-82dd8596aa49"
+      },
+      {
+       "nom": "Boursorama / Reuters",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/un-navire-de-guerre-americain-repere-au-large-de-cuba-1d027241dae9e6283263e70611081537"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ukraine",
+     "titre": "Zelensky redoute une frappe « massive » avant la trêve du Nouvel An",
+     "chapo": "Au lendemain du bombardement de Kiev qui a suivi la fin de la trêve de Noël, le président ukrainien appelle ses partenaires à la vigilance.",
+     "corps": [
+      "Dans son allocution vidéo de samedi, Volodymyr Zelensky a affirmé que le renseignement ukrainien voyait la Russie préparer une nouvelle attaque d'ampleur, possiblement quelques jours avant la prochaine trêve, prévue du 30 décembre au 1er janvier. Il a demandé à Moscou de faire preuve de désescalade et de respecter les premiers acquis de la diplomatie.",
+      "La nuit précédente, une heure après l'expiration du cessez-le-feu de 48 heures négocié par Washington, des frappes sur Kiev ont fait un mort et treize blessés, visant l'énergie, l'eau et les transports. Une troisième pause est prévue du 5 au 7 janvier, pour le Noël orthodoxe."
+     ],
+     "sources": [
+      {
+       "nom": "Bluewin / ATS",
+       "url": "https://bluewin.ch/fr/infos/monde/zelensky-possibles-frappes-russes-massives-avant-le-nouvel-an-li.3728849"
+      },
+      {
+       "nom": "Kyiv Independent",
+       "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/"
+      }
+     ]
+    },
+    {
+     "surtitre": "États-Unis",
+     "titre": "Fêtes record dans le ciel américain, malgré neige et tempêtes",
+     "chapo": "Plus de 305 000 vols étaient programmés du 21 au 27 décembre, la période la plus chargée depuis vingt ans selon le ministre des Transports.",
+     "corps": [
+      "Mercredi 23 décembre, près de 50 000 vols étaient prévus, un record, alors qu'un système dépressionnaire balayait le pays. À la mi-journée, FlightAware recensait plus de 3 000 retards, Dallas, Atlanta et Chicago étant les plus touchés. Dans l'Iowa, plus de 300 km d'autoroutes ont été fermés sous des chutes de neige atteignant 5 cm par heure.",
+      "Plusieurs compagnies, de Delta à United, ont assoupli leurs conditions de changement de billet. À Seattle, une dizaine de centimètres de neige avaient déjà fermé les trois pistes de l'aéroport le week-end précédent."
+     ],
+     "sources": [
+      {
+       "nom": "Air Journal",
+       "url": "https://www.air-journal.fr/2026-12-24-noel-aux-etats-unis-la-tempete-secoue-le-ciel-americain-record-de-trafic-et-vols-annules-en-cascade-5285153.html"
+      },
+      {
+       "nom": "20 Minutes / AFP",
+       "url": "https://fr.news.yahoo.com/sport/etats-unis-routes-ferm%C3%A9es-vols-194056978.html"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Montagne.",
+     "texte": "Météo-France maintenait samedi une vigilance jaune avalanche dans cinq départements, avec des départs spontanés possibles après d'abondantes chutes de neige, notamment dans les Pyrénées.",
+     "source": {
+      "nom": "franceinfo",
+      "url": "https://www.franceinfo.fr/environnement/meteo/alertes-meteo-et-vigilances/vigilance-jaune-avalanche-departs-spontanes-possibles-localement-dans-5-departements-ce-26-decembre-2026_8344964.html"
+     }
+    },
+    {
+     "titre": "Singapour.",
+     "texte": "Le groupe hospitalier NHG et l'agence Synapxe ont signalé un accès non autorisé aux données personnelles d'environ 1,1 million de personnes ; les dossiers médicaux ne seraient pas concernés.",
+     "source": {
+      "nom": "Marguerite Revue",
+      "url": "https://margueriterevue.substack.com/p/ai-24h-monde-26-dec-2026"
+     }
+    },
+    {
+     "titre": "Japon.",
+     "texte": "Le gouvernement a adopté le 25 décembre un plan de croissance de 160 000 milliards de yens sur cinq ans dans 17 secteurs, avec un objectif de 350 000 robots dotés d'IA d'ici 2030.",
+     "source": {
+      "nom": "Marguerite Revue",
+      "url": "https://margueriterevue.substack.com/p/ai-24h-monde-26-dec-2026"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "M&A · Médias",
+     "titre": "DAZN, géant du streaming sportif, se cherche un avenir et peut-être un acheteur",
+     "chapo": "La plateforme de streaming sportif de Len Blavatnik étudie une vente, une fusion ou une introduction en Bourse, selon Reuters.",
+     "corps": [
+      "D'après plusieurs sources citées par l'agence, DAZN explore ses options stratégiques : cession à un concurrent, rapprochement, partenariats ou cotation. Un interlocuteur évoque aussi des discussions avec Disney pour un partenariat commercial. Rien n'est acquis, et le groupe n'a pas commenté.",
+      "La plateforme aurait été valorisée 16 milliards de livres en août, lors du rachat d'Everpass destiné à ouvrir le marché américain. Son chiffre d'affaires 2025 a progressé de 22 % à 3,8 milliards de dollars, mais sa perte s'est creusée à près de 980 millions.",
+      "Angle intégration / finance : dans les droits sportifs, la valeur tient aux contrats de diffusion, souvent assortis de clauses de changement de contrôle. Tout acquéreur devra les auditer ligne à ligne avant de chiffrer les synergies d'abonnés et de technologie."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama / Reuters",
+       "url": "https://www.boursorama.com/bourse/actualites/selon-certaines-sources-la-plateforme-de-streaming-sportif-dazn-etudierait-une-vente-et-d-autres-options-5bff33c8574cd9fcfe13c6ea42bb1c11"
+      },
+      {
+       "nom": "Zonebourse",
+       "url": "https://www.zonebourse.com/actualite-bourse/la-plateforme-de-streaming-sportif-dazn-etudie-une-cession-ainsi-que-da-autres-options-selon-des-ce7959dade80f426"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech · IA",
+     "titre": "Data centers : Orange et Morrison scellent leur coentreprise pour l'ère de l'IA",
+     "chapo": "L'opérateur apporte cinq centres de données, le fonds apporte le capital : objectif, multiplier les capacités par dix.",
+     "corps": [
+      "Orange et la société d'investissement Morrison ont signé, la veille de Noël, les accords définitifs de leur coentreprise sous contrôle conjoint. Elle réunira cinq data centers de l'opérateur répartis sur quatre campus, à Chevilly-Larue, Aubervilliers, Chartres et Val-de-Reuil, avec une cible d'environ 400 MW. La finalisation est attendue au premier semestre 2027, sous réserve des autorisations.",
+      "Orange Business deviendra le partenaire commercial exclusif de la structure pour l'hébergement des entreprises et des administrations françaises. Un montage classique de « carve-out » d'infrastructures : l'opérateur garde la relation client et l'exploitation, et partage l'effort d'investissement colossal qu'exige la demande en calcul pour l'IA."
+     ],
+     "sources": [
+      {
+       "nom": "Univers Freebox",
+       "url": "https://www.universfreebox.com/article/603378/orange-concretise-son-projet-de-creer-un-geant-des-data-centers-en-france-en-duo"
+      },
+      {
+       "nom": "KultureGeek",
+       "url": "https://kulturegeek.fr/news-366780/orange-signe-data-centers-france-morrison"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Dernière ligne droite : quatre séances pour sauver l'année du CAC 40",
+     "chapo": "Après six hausses d'affilée, l'indice parisien aborde la semaine de clôture avec un modeste gain annuel.",
+     "corps": [
+      "Le CAC 40 a terminé la demi-séance du 24 décembre à 8 382,20 points (+0,32 %), au terme d'un rallye de fin d'année qui n'efface pas une année décevante : environ +3 % depuis janvier, loin des grands indices européens. Stellantis reste la lanterne rouge, avec une chute proche de 70 % sur l'année.",
+      "La Bourse de Paris rouvre lundi 28 pour trois séances pleines, avant la demi-séance du 31 décembre. Côté valeurs, Vinci a profité de la finalisation de son rachat autoroutier en Inde, tandis qu'Eurazeo a lourdement chuté après avoir annoncé une baisse de 7 à 9 % de la valeur de son portefeuille."
+     ],
+     "sources": [
+      {
+       "nom": "BFM Bourse",
+       "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-la-pause-de-noel-le-cac-40-termine-en-hausse-porte-par-l-extension-de-la-treve-commerciale-entre-pekin-et-washington-1176274.html"
+      },
+      {
+       "nom": "Boursier.com / Fortuneo",
+       "url": "https://bourse.fortuneo.fr/actualites/cloture-paris-le-cac-40-confirme-son-rallye-de-fin-d-annee-7955640"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Vinci – Safeway Concessions",
+     "texte": "Le groupe a finalisé le rachat de neuf concessions autoroutières à péage en Inde (environ 700 km, Gujarat et Andhra Pradesh), pour une valeur d'environ 1,5 milliard d'euros.",
+     "source": {
+      "nom": "Option Finance",
+      "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-22-vinci-finalise-lacquisition-de-safeway-concessions-en-inde-pour-environ-15-milliard-deuros.html"
+     }
+    },
+    {
+     "titre": "Helleniq Energy – ExxonMobil",
+     "texte": "Le pétrolier grec rachète les 70 % d'ExxonMobil dans le bloc offshore du sud-ouest de la Crète et en détiendra 100 % ; montant non communiqué.",
+     "source": {
+      "nom": "Option Finance",
+      "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-24-exxonmobil-vend-ses-parts-dans-une-concession-offshore-en-grece.html"
+     }
+    },
+    {
+     "titre": "XRG – Browse (Woodside)",
+     "texte": "Woodside cède 10,67 % du projet gazier australien Browse au véhicule d'Abu Dhabi XRG, pour un montant pouvant atteindre 400 millions de dollars.",
+     "source": {
+      "nom": "Boursorama / Reuters",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-7cae4125d4a635f1553081ac521c401f"
+     }
+    },
+    {
+     "titre": "Nippon Light Metal – Kobe Steel",
+     "texte": "Les deux industriels japonais ont signé un accord définitif pour fusionner leurs activités domestiques d'extrusion d'aluminium.",
+     "source": {
+      "nom": "Boursorama / Reuters",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-7cae4125d4a635f1553081ac521c401f"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "Premier League",
+     "titre": "Haaland et Doku font tomber Newcastle, City revient à trois points d'Arsenal",
+     "chapo": "Vainqueurs 2-1 à St James' Park le soir du Boxing Day, les Citizens mettent la pression sur les Gunners, attendus ce dimanche à Crystal Palace.",
+     "corps": [
+      "Erling Haaland a ouvert le score à la 17e minute sur un service de Joško Gvardiol. Newcastle a égalisé juste avant la pause grâce à Jacob Murphy, profitant d'une relance ratée de Gianluigi Donnarumma, mais Jérémy Doku a redonné l'avantage aux visiteurs 39 secondes plus tard. Rayan Cherki a même trouvé le poteau dans le temps additionnel.",
+      "Manchester City reprend la deuxième place et revient à trois longueurs d'Arsenal. Brighton a aussi frappé fort en s'imposant 4-0 à Fulham, quand Liverpool a été tenu en échec à Hull (1-1). Arsenal se déplace à Crystal Palace ce dimanche à 20 h."
+     ],
+     "sources": [
+      {
+       "nom": "Pulse",
+       "url": "https://www.pulse.ng/story/newcastle-man-city-boxing-day-haaland-doku-2026122622254581974"
+      },
+      {
+       "nom": "Fish4News",
+       "url": "https://fish4news.co.uk/boxing-day-football-results-2026-premier-league-efl-uk/"
+      }
+     ]
+    },
+    {
+     "surtitre": "OM",
+     "titre": "Fin des vacances mardi : l'OM attaque un mois de janvier chargé",
+     "chapo": "Les Marseillais reprennent l'entraînement le 29 décembre, avant un enchaînement Brest, Thaon puis Anderlecht.",
+     "corps": [
+      "Après avoir bouclé 2026 par une large victoire à Castanet (0-5) en Coupe de France, les joueurs de Roberto De Zerbi retrouvent la Commanderie mardi, selon La Provence. La reprise de la Ligue 1 se fera dès le samedi 2 janvier à Brest, pour la 15e journée.",
+      "Suivront le déplacement à Thaon en 16e de finale de la Coupe de France, puis la réception d'Anderlecht en Ligue Europa, avec la menace d'un Vélodrome à huis clos en raison d'une sanction de l'UEFA. Le dossier Ludovic Blas, lui, reste au cœur du mercato."
+     ],
+     "sources": [
+      {
+       "nom": "Cœur Marseillais",
+       "url": "https://www.coeurmarseillais.fr/om-la-treve-hivernale-sera-de-courte-duree"
+      },
+      {
+       "nom": "Footeo",
+       "url": "https://news.footeo.com/2026/12/23/om-ludovic-blas-aurait-donne-son-accord-pour-rejoindre-marseille-cet-hiver-20891"
+      }
+     ]
+    },
+    {
+     "surtitre": "NBA",
+     "titre": "Alex Sarr en double-double, les Wizards dominent Portland",
+     "chapo": "Le pivot français a signé 24 points et 10 rebonds dans la victoire de Washington (123-113).",
+     "corps": [
+      "Au lendemain de Noël, Alex Sarr a porté les Wizards face aux Trail Blazers, épaulé par AJ Dybantsa (25 points), malgré les 35 points de Ja Morant côté Portland. Ailleurs, Orlando a renversé Toronto (94-84) grâce aux 29 points de Desmond Bane, après avoir été mené de dix points à la pause, et Detroit a battu Chicago (115-106)."
+     ],
+     "sources": [
+      {
+       "nom": "RDS",
+       "url": "https://www.rds.ca/basketball/nba/article/les-raptors-museles-en-deuxieme-demie-a-orlando/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Premier League, dimanche 27 :",
+     "texte": "Coventry – Chelsea (15 h), Manchester United – Nottingham Forest (17 h 30), Crystal Palace – Arsenal (20 h).",
+     "source": {
+      "nom": "Fish4News",
+      "url": "https://fish4news.co.uk/boxing-day-football-results-2026-premier-league-efl-uk/"
+     }
+    },
+    {
+     "titre": "Top 14, dimanche 27 :",
+     "texte": "Racing 92 – Stade Français (18 h 05), puis Stade Toulousain, 2e derrière Pau, – RC Toulon, 6e, au Stadium (21 h 05, Canal+) pour clore la phase aller.",
+     "source": {
+      "nom": "Le Rugbynistère",
+      "url": "https://www.lerugbynistere.fr/news/stade-toulousain-toulon-a-quelle-heure-et-sur-quelle-chaine-voir-le-choc-du-boxing-day-en-top-14/"
+     }
+    },
+    {
+     "titre": "Ligue 1, samedi 2 janvier :",
+     "texte": "Reprise du championnat avec le déplacement de l'OM à Brest (15e journée).",
+     "source": {
+      "nom": "Cœur Marseillais",
+      "url": "https://www.coeurmarseillais.fr/om-la-treve-hivernale-sera-de-courte-duree"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "27 décembre 1831 : le Beagle lève l'ancre avec un jeune Darwin à bord",
+     "chapo": "Il y a 195 ans, un naturaliste de 22 ans quittait Plymouth pour ce qui devait être une mission de deux ans. Elle en durera cinq.",
+     "corps": [
+      "Après des semaines de faux départs dus aux vents contraires, le HMS Beagle quitte enfin Plymouth le 27 décembre 1831 pour cartographier les côtes de l'Atlantique sud et du Pacifique. À bord, Charles Darwin, embarqué comme compagnon et naturaliste du capitaine Robert FitzRoy.",
+      "Le voyage, prévu pour deux ans, s'étire sur près de cinq ans, des Galápagos à la Nouvelle-Zélande. Darwin rentre en 1836 avec des carnets et des spécimens qui nourriront, vingt-trois ans plus tard, De l'origine des espèces (1859)."
+     ],
+     "sources": [
+      {
+       "nom": "History.com",
+       "url": "https://www.history.com/this-day-in-history/december-27/hms-beagle-departs-england"
+      },
+      {
+       "nom": "Darwin Correspondence Project",
+       "url": "https://darwinproject.ac.uk/beagle-voyage-begins"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "« Le hasard ne favorise que les esprits préparés » : Pasteur, Lille et l'aiguille d'Œrsted",
+     "chapo": "Né un 27 décembre, en 1822, Louis Pasteur a laissé une formule parfaite pour répondre à ceux qui parlent de « coup de chance ».",
+     "corps": [
+      "Le 7 décembre 1854, Louis Pasteur, 31 ans, tout juste nommé doyen de la nouvelle faculté des sciences de Lille, prononce son discours d'installation lors d'une séance solennelle commune avec la faculté des lettres de Douai. Évoquant la découverte de l'électromagnétisme par le Danois Hans Christian Œrsted, qui avait vu en 1820 une aiguille aimantée dévier près d'un fil parcouru par un courant, il lance : « Dans les champs de l'observation, le hasard ne favorise que les esprits préparés. »",
+      "La phrase est authentique et bien documentée : elle figure dans le texte du discours, publié à l'époque. La nuance porte sur l'exemple : Œrsted était convaincu depuis des années d'un lien entre électricité et magnétisme, et les récits de sa découverte, faite ou non devant ses étudiants, varient ; le « pur hasard » est donc en partie une légende. Et la version courte « la chance sourit aux esprits préparés », souvent citée, est une simplification de l'original.",
+      "Quand la placer : quand une équipe attribue un succès, un deal décroché ou une synergie trouvée en cours de projet, à la seule chance. Phrase prête à dire : « Pasteur disait en 1854 que le hasard ne favorise que les esprits préparés. Si on a vu l'opportunité, c'est parce que le travail de préparation était fait. Continuons comme ça. »"
+     ],
+     "sources": [
+      {
+       "nom": "Wikiquote",
+       "url": "https://en.wikiquote.org/wiki/Louis_Pasteur"
+      },
+      {
+       "nom": "Wikipédia – Louis Pasteur",
+       "url": "https://www.wikipedia.org/wiki/Pasteur"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Dim. 27",
+   "quoi": "Crystal Palace – Arsenal (20 h) ; Stade Toulousain – RC Toulon en clôture de la 13e journée de Top 14 (21 h 05)"
+  },
+  {
+   "quand": "Lun. 28",
+   "quoi": "Réouverture de la Bourse de Paris pour trois séances pleines"
+  },
+  {
+   "quand": "Mar. 29",
+   "quoi": "Reprise de l'entraînement à l'OM ; date évoquée par les pirates pour publier les données de Darrois Villey"
+  },
+  {
+   "quand": "Mer. 30 – ven. 1er janv.",
+   "quoi": "Trêve du Nouvel An en Ukraine"
+  },
+  {
+   "quand": "Jeu. 31",
+   "quoi": "Demi-séance à la Bourse de Paris, dernière séance de 2026"
+  },
+  {
+   "quand": "Sam. 2 janv.",
+   "quoi": "Reprise de la Ligue 1 : Brest – OM"
+  }
+ ]
+}
