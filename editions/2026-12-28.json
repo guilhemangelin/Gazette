@@ -1,0 +1,390 @@
+{
+ "date": "2026-12-28",
+ "numero": 23,
+ "genere_le": "2026-12-28T06:45:00+01:00",
+ "chiffres": [
+  {
+   "label": "Radomir Saicic",
+   "valeur": "86,6 %",
+   "variation": "",
+   "note": "score revendiqué par la Liste étudiante au premier tour de la présidentielle serbe, selon des résultats préliminaires"
+  },
+  {
+   "label": "Participation en Serbie",
+   "valeur": "≈ 33 %",
+   "variation": "",
+   "note": "estimation à la sortie des urnes, contre environ 70 % aux législatives de novembre"
+  },
+  {
+   "label": "CAC 40",
+   "valeur": "8 382,20",
+   "variation": "+0,32 %",
+   "note": "clôture de la demi-séance du jeudi 24 ; environ +2,9 % sur l'année avant la réouverture de ce lundi"
+  },
+  {
+   "label": "Action Nvidia",
+   "valeur": "141,83 $",
+   "variation": "-40,7 %",
+   "note": "cours du 24 décembre, contre 239,24 $ le 6 octobre, selon Cointribune"
+  }
+ ],
+ "une": {
+  "rubrique": "Actualités",
+  "titre": "Serbie : un professeur de chimie, candidat des étudiants, élu président dès le premier tour",
+  "chapo": "Novice en politique, Radomir Saicic l'emporte largement face à deux anciens alliés d'Aleksandar Vucic, dont le parti n'a présenté personne. Une victoire écrasante, mais dans une élection boudée par deux électeurs sur trois.",
+  "corps": [
+   "C'est l'aboutissement politique de près de deux ans de contestation. Radomir Saicic, 65 ans, professeur de chimie sans aucun passé électoral, a été élu dimanche président de la Serbie dès le premier tour, avec 86,6 % des voix selon les résultats préliminaires publiés par la Liste étudiante, le mouvement qui le soutenait. Il est élu pour cinq ans.",
+   "Ses deux adversaires étaient d'anciens compagnons de route du pouvoir : le ministre sortant de l'Intérieur Ivica Dacic, crédité d'environ 9 %, et l'homme d'affaires Bogoljub Karic, autour de 4,4 %. Le SNS, le parti d'Aleksandar Vucic, n'avait ni candidat ni consigne de vote. Ce scrutin anticipé découle de la démission de Vucic, qui avait quitté la présidence pour tenter, sans succès, de devenir Premier ministre lors des législatives de l'automne, remportées par la Liste étudiante.",
+   "Le revers du triomphe tient dans la participation, estimée à un tiers seulement des inscrits, contre environ 70 % en novembre. Une ONG d'observation y voit l'effet d'un vote placé juste avant la Saint-Sylvestre et d'une issue jugée acquise. La fonction, surtout protocolaire, donne tout de même au président le commandement de l'armée et des prérogatives diplomatiques.",
+   "Saicic hérite d'un pays endeuillé par les explosions du 12 décembre dans l'usine d'armement de Baric, près de Belgrade : 20 morts et près de 1 800 blessés. Le nouveau président, qui fait de l'aide aux victimes sa priorité, a promis que « tous les aspects de ce tragique incident » seraient éclaircis, et appelle à attendre la fin de l'enquête. Moscou dément toute implication."
+  ],
+  "sources": [
+   {
+    "nom": "L'Avenir / Belga",
+    "url": "https://www.lavenir.net/actu/monde/2026/12/27/radomir-saicic-le-candidat-des-etudiants-et-professeur-de-chimie-elu-president-en-serbie-TOHNEISQBZBENFWOCADKNA5SGY/"
+   },
+   {
+    "nom": "RTS",
+    "url": "https://www.rts.ch/info/monde/2026/article/serbie-radomir-saicic-elu-president-avec-86-6-des-voix-29459998.html"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Liban",
+     "titre": "Le Hezbollah confirme la mort de son chef militaire, tué près de Beyrouth",
+     "chapo": "La frappe israélienne de samedi à Dohat al-Hoss est la plus proche de la capitale libanaise depuis le cessez-le-feu, et la première du genre depuis l'arrivée de Gadi Eisenkot à la tête du gouvernement israélien.",
+     "corps": [
+      "Le Hezbollah a confirmé dimanche la mort de son chef d'état-major, Bilal Abou Issa (identifié par le mouvement sous le nom de Mohamed Ali Charf), visé la veille au sud de Beyrouth. Selon l'armée israélienne, il avait dirigé les opérations et occupé le poste d'adjoint de la force d'élite Radwan avant d'être promu en 2025.",
+      "Le président libanais Joseph Aoun dénonce une « dangereuse escalade ». Israël a poursuivi dimanche ses raids dans la plaine de la Bekaa. Le contexte reste fragile : le Hezbollah est sommé de désarmer par le gouvernement libanais, et le mandat de la Finul arrive à échéance le 31 décembre."
+     ],
+     "sources": [
+      {
+       "nom": "IntelliNews / L'Express (Reuters)",
+       "url": "https://intelli.news/2026/12/27/liban-israel-tue-un-haut-responsable-militaire-du-hezbollah-et-intensifie-ses-frappes/"
+      },
+      {
+       "nom": "The Defense Post",
+       "url": "https://thedefensepost.com/2026/12/27/hezbollah-confirms-its-military-chief-was-killed-in-israeli-strike-near-beirut/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Cameroun",
+     "titre": "Bousculade mortelle à Yaoundé avant un concert de Tiakola",
+     "chapo": "Au moins 21 personnes sont mortes samedi soir devant le stade militaire de Ngoa-Ekellé, où le rappeur français devait se produire. L'artiste a annulé la suite de sa tournée africaine.",
+     "corps": [
+      "La foule, bien plus nombreuse que les quelque 15 000 spectateurs attendus selon un membre de l'organisation, s'est pressée aux entrées vers 19 heures sans que la file d'attente soit tenue. Le premier bilan, donné par un médecin légiste à la radio publique, faisait état de neuf corps, dont ceux de jeunes filles ; il a ensuite été relevé à au moins 21 morts.",
+      "Tiakola, 27 ans, n'est jamais monté sur scène. Une semaine plus tôt, le 20 décembre, son concert d'Abidjan avait déjà été interrompu après des débordements. Le gouvernement camerounais a tenu une réunion de crise."
+     ],
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cameroun/au-cameroun-un-concert-de-tiakola-tourne-une-nouvelle-fois-au-drame-une-bousculade-fait-au-moins-neuf-morts-9dd32b26-0193-11f2-8655-5e6c9321deed"
+      },
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert"
+      }
+     ]
+    },
+    {
+     "surtitre": "Soudan",
+     "titre": "Le front s'étend à l'est, Kassala décrète la mobilisation générale",
+     "chapo": "Des milliers de civils fuient les combats dans l'État d'El-Gedaref, où l'armée du général Burhan promet de repousser les Forces de soutien rapide.",
+     "corps": [
+      "Le gouverneur de Kassala a appelé à la mobilisation générale, tandis que le chef de l'armée soudanaise, Abdel Fattah al-Burhan, s'engage à chasser les FSR de Gedaref. Khartoum accuse l'Éthiopie voisine d'avoir soutenu l'offensive, ce qu'Addis-Abeba dément. Washington réclame un cessez-le-feu immédiat."
+     ],
+     "sources": [
+      {
+       "nom": "Afreeque",
+       "url": "https://afreeque.com/en/news/kassala-governor-in-sudan-decrees-general-mobilisation"
+      },
+      {
+       "nom": "Afreeque",
+       "url": "https://afreeque.com/en/news/thousands-of-civilians-flee-fighting-in-sudan-s-el-gedaref-state"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Nigeria.",
+     "texte": "À Bauchi, une bousculade lors d'une distribution de cadeaux de Noël a coûté la vie à une vingtaine de femmes ; l'État a décrété trois jours de deuil.",
+     "source": {
+      "nom": "Afreeque",
+      "url": "https://afreeque.com/en/news/bauchi-declares-three-days-of-mourning-after-christmas-homage-stampede"
+     }
+    },
+    {
+     "titre": "RD Congo.",
+     "texte": "L'épidémie d'Ebola dépasse les 14 000 cas confirmés et 7 000 décès ; une septième soignante est morte à Mutwanga, au Nord-Kivu.",
+     "source": {
+      "nom": "Afreeque",
+      "url": "https://afreeque.com/en/news/ebola-in-dr-congo-14-001-confirmed-cases-and-7-066-deaths"
+     }
+    },
+    {
+     "titre": "Équateur.",
+     "texte": "Inondations et glissements de terrain ont fait au moins 17 morts.",
+     "source": {
+      "nom": "Euronews",
+      "url": "https://fr.euronews.com/2026/12/26/equateur-au-moins-17-morts-dans-des-inondations-et-des-glissements-de-terrain"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "M&A · Télécoms",
+     "titre": "Au Bénin, Maroc Telecom avale Celtiis et détrône MTN",
+     "chapo": "Le groupe marocain rachète l'opérateur public béninois pour le fusionner avec sa filiale Moov Africa. Le nouvel ensemble revendiquera plus de 11 millions d'abonnements.",
+     "corps": [
+      "Le contrat signé le 22 décembre avec l'État béninois prévoit l'acquisition de la SBIN, qui exploite la marque Celtiis, par Moov Africa Bénin, filiale à 100 % de Maroc Telecom, puis une fusion-absorption. Le groupe marocain contrôlera 61 % de l'ensemble, l'État conservant 39 %. Aucun montant n'a été communiqué.",
+      "D'après l'Arcep béninoise, Celtiis (33,85 %) et Moov (24,97 %) pèsent ensemble près de 59 % des abonnements mobiles, loin devant MTN (41,19 %). L'opération attend encore le feu vert du régulateur et des autorités de concurrence.",
+      "Angle intégration / finance : fusionner un opérateur public et un concurrent privé, c'est marier deux réseaux, deux systèmes de facturation et deux cultures sociales. Le vrai gisement de synergies (sites mutualisés, fréquences, informatique) dépendra des remèdes qu'exigera le régulateur face à un numéro un aussi dominant."
+     ],
+     "sources": [
+      {
+       "nom": "Capmad",
+       "url": "https://www.capmad.com/article/benin-maroc-telecom-prend-61-du-futur-geant-issu-de-la-fusion-moov-africaceltiis"
+      },
+      {
+       "nom": "Osiris",
+       "url": "https://www.osiris.sn/benin-maroc-telecom-rachete-celtiis-et-prepare-sa-fusion-avec-moov-africa.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech · IA",
+     "titre": "Nvidia veut concevoir ses propres modèles d'IA de pointe, au risque de froisser ses clients",
+     "chapo": "Dans le podcast « No Priors », Jensen Huang annonce que le roi des puces entend devenir aussi un acteur des modèles de frontière, avec la famille ouverte Nemotron 4.",
+     "corps": [
+      "Le premier modèle, Nemotron 4 Super, est attendu début 2027 et vise notamment la programmation, avec le soutien du français Mistral AI. Un investissement d'environ 26 milliards de dollars sur cinq ans dans les modèles ouverts est évoqué.",
+      "Le pari est délicat : les data centers représentent 93 % des revenus du groupe, et trois clients directs pèsent à eux seuls 36 % du chiffre d'affaires. Se poser en concurrent d'OpenAI ou d'Anthropic intervient alors que l'action a perdu environ 40 % depuis début octobre."
+     ],
+     "sources": [
+      {
+       "nom": "Briefia",
+       "url": "https://www.briefia.fr/article/nvidia-vise-les-modeles-d-ia-de-pointe-annonce-jensen-huang"
+      },
+      {
+       "nom": "Cointribune",
+       "url": "https://www.cointribune.com/nvidia-veut-concurrencer-ses-propres-clients-openai-et-anthropic"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Retour à la corbeille : le CAC 40 joue ses dernières cartes de 2026",
+     "chapo": "Après six hausses d'affilée avant Noël, la Bourse de Paris rouvre ce lundi pour trois séances pleines et une demi-séance le 31.",
+     "corps": [
+      "L'indice a fini jeudi à 8 382,20 points (+0,32 %), soit +4,6 % en six séances, porté par la prolongation de la trêve commerciale sino-américaine jusqu'en juillet 2027. Sur l'année, le gain reste modeste, autour de +2,9 %, quand le Footsie affiche plus de 10 % et l'Euro Stoxx 50 environ 8 %.",
+      "Pour les particuliers, mardi 29 est la date à retenir : c'est le dernier jour pour qu'une vente à perte sur compte-titres soit imputée sur les plus-values de 2026, certains courtiers fixant une limite plus précoce."
+     ],
+     "sources": [
+      {
+       "nom": "Upside",
+       "url": "https://www.upside24.com/articles/cac-40-cinq-hausses-avant-demi-seance-noel"
+      },
+      {
+       "nom": "Bourse Direct",
+       "url": "https://www.boursedirect.fr/fr/actualites/categorie/cloture-paris"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Darag – R&Q Insurance",
+     "texte": "Le spécialiste des portefeuilles d'assurance en run-off a finalisé le rachat de l'assureur de l'île de Man, dont l'activité sera transférée à sa plateforme de Guernesey.",
+     "source": {
+      "nom": "Reinsurance News",
+      "url": "https://www.reinsurancene.ws/darag-finalises-acquisition-of-isle-of-man-based-rq-insurance-business/"
+     }
+    },
+    {
+     "titre": "Posco – Harbour Energy",
+     "texte": "Le groupe coréen reprend trois licences d'exploration en mer d'Andaman pour 120 millions de dollars.",
+     "source": {
+      "nom": "Bourse Direct / Zonebourse",
+      "url": "https://www.boursedirect.fr/fr/actualites/categorie/actualites-financieres/harbour-energy-cede-trois-licences-en-mer-d-andaman-a-posco-pour-120-millions-de-dollars-zone-bourse-60a7f98edcecbda113ef4aa98d55a048b46e4a92"
+     }
+    },
+    {
+     "titre": "IHG – Plum Guide",
+     "texte": "L'hôtelier britannique s'offre la plateforme de locations de vacances haut de gamme pour entrer sur ce segment.",
+     "source": {
+      "nom": "Bourse Direct / Zonebourse",
+      "url": "https://www.boursedirect.fr/fr/actualites/categorie/actualites-financieres/ihg-se-lance-dans-la-location-de-vacances-haut-de-gamme-avec-plum-guide-zone-bourse-f165a5c6594b7132c9ef9177e36de29ebcead7e6"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "Premier League",
+     "titre": "Arsenal accroché à Selhurst Park, City revient à quatre points",
+     "chapo": "Le leader a laissé filer deux points chez la lanterne rouge Crystal Palace (1-1), qui quitte du même coup la dernière place.",
+     "corps": [
+      "Kai Havertz pensait avoir fait le plus dur à la 71e minute, sur un service de Martin Ødegaard, but validé après vérification de la VAR. Mais Axel Disasi a égalisé de la tête sur coup de pied arrêté à la 80e.",
+      "Arsenal reste en tête avec quatre longueurs d'avance sur Manchester City et cinq sur Brighton. Dans les autres matchs du dimanche, Chelsea s'est imposé 3-1 à Coventry grâce à un triplé de João Pedro, et Manchester United a battu Nottingham Forest (2-0)."
+     ],
+     "sources": [
+      {
+       "nom": "TitresPresse",
+       "url": "https://www.titrespresse.com/34353262603/crystal-palace-boxing"
+      },
+      {
+       "nom": "NBC Sports",
+       "url": "https://www.nbcsports.com/soccer/live/crystal-palace-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-27?cid=nbcnews"
+      }
+     ]
+    },
+    {
+     "surtitre": "OM",
+     "titre": "Deuxième à la trêve, l'OM entre dans un janvier à sept matchs",
+     "chapo": "Brest, Thaon, Lille, le Celtic, Lorient, Anderlecht et Troyes : le mois de vérité commence samedi pour les hommes de Bruno Genesio.",
+     "corps": [
+      "Dix-septième après cinq journées, Marseille a passé les fêtes sur la deuxième marche de la Ligue 1. Genesio, qui avait fixé fin novembre le seuil de la Ligue des champions entre 60 et 62 points, reste prudent sur le recrutement : le 18 décembre, il disait n'avoir aucune information sur d'éventuelles arrivées, même si la DNCG a levé l'encadrement de la masse salariale.",
+      "Côté rumeurs, la piste Rayan Aït-Nouri (Manchester City) a fait long feu : selon Maxifoot, elle viendrait d'une traduction automatique erronée d'un message en arabe qui visait en réalité la Juventus."
+     ],
+     "sources": [
+      {
+       "nom": "Le Phocéen",
+       "url": "https://www.lephoceen.fr/infos-om/saison/et-si-les-choses-serieuses-commencaient-maintenant-240560"
+      },
+      {
+       "nom": "Maxifoot",
+       "url": "https://www.maxifoot.fr/football/article-66985.htm"
+      }
+     ]
+    },
+    {
+     "surtitre": "Rugby · Top 14",
+     "titre": "Toulouse écrase Toulon, Pau reste champion d'automne",
+     "chapo": "Le Stade Toulousain a conclu la phase aller par un succès bonifié (31-6) au Stadium, sans détrôner le leader palois.",
+     "corps": [
+      "Vainqueur de Clermont (30-26), Pau termine la phase aller en tête avec 46 points, trois de plus que Toulouse. Le Stade Français a remporté un derby fou face au Racing 92 (39-37), Vannes a battu La Rochelle (32-30) et Bordeaux-Bègles s'est largement imposé à Castres (45-17). Montpellier, vainqueur de Bayonne (27-13), complète le podium."
+     ],
+     "sources": [
+      {
+       "nom": "Stéphane Larue",
+       "url": "https://stephanelarue.com/top-14-pau-champion-dautomne-le-stade-francais-arrache-le-derby-au-racing/"
+      },
+      {
+       "nom": "Eurosport",
+       "url": "https://www.eurosport.fr/rugby/top-14/2026-2027/top-14-13e-journee-toulouse-ecrase-toulon-31-6-et-conclut-la-phase-aller-sur-les-talons-de-pau_sto23367941/story.shtml"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Ski alpin, lundi 28 :",
+     "texte": "Descente messieurs à Bormio (11 h 30), avec Nils Allègre et huit autres Français mais sans Cyprien Sarrazin ; géant dames à Gosau (10 h et 13 h).",
+     "source": {
+      "nom": "Équipe de France",
+      "url": "https://www.equipe-france.fr/ski-alpin/coupe-du-monde-2026-2027-allegre-a-bormio-chevrier-a-gosau-le-programme-francais-des-28-et-29-decembre"
+     }
+    },
+    {
+     "titre": "Ski alpin, mardi 29 :",
+     "texte": "Super-G messieurs à Bormio (11 h 30) et slalom dames à Gosau (10 h et 13 h).",
+     "source": {
+      "nom": "Équipe de France",
+      "url": "https://www.equipe-france.fr/ski-alpin/coupe-du-monde-2026-2027-allegre-a-bormio-chevrier-a-gosau-le-programme-francais-des-28-et-29-decembre"
+     }
+    },
+    {
+     "titre": "Ligue 1 et Top 14, 2-3 janvier :",
+     "texte": "Reprise du championnat pour l'OM à Brest samedi ; 14e journée de Top 14 tout le week-end.",
+     "source": {
+      "nom": "Le Phocéen",
+      "url": "https://www.lephoceen.fr/infos-om/saison/et-si-les-choses-serieuses-commencaient-maintenant-240560"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "28 décembre 1908 : Messine rasée en moins d'une minute",
+     "chapo": "Il y a 118 ans, le séisme le plus meurtrier de l'histoire européenne moderne frappait le détroit entre la Sicile et la Calabre.",
+     "corps": [
+      "À 5 h 20 du matin, une secousse de magnitude estimée autour de 7,1 dévaste Messine et Reggio de Calabre. Une dizaine de minutes plus tard, un tsunami de plusieurs mètres balaie les deux rives du détroit.",
+      "La protection civile italienne évalue le bilan à environ 80 000 morts ; certaines estimations anciennes vont bien au-delà. Près de neuf bâtiments sur dix sont endommagés à Messine, qui sera reconstruite selon des normes parasismiques pionnières."
+     ],
+     "sources": [
+      {
+       "nom": "Protezione Civile",
+       "url": "https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/earthquake-and-tsunami-messina-and-reggio-calabria/"
+      },
+      {
+       "nom": "Scientific American",
+       "url": "https://www.scientificamerican.com/blog/history-of-geology/december-28-1908-the-tsunami-of-messina/"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "« Le cinéma est une invention sans avenir » : les Lumière, le Grand Café et une prophétie bien mal inspirée",
+     "chapo": "Le 28 décembre 1895, à Paris, naissait le spectacle cinématographique payant. Ses inventeurs auraient pourtant douté de son avenir.",
+     "corps": [
+      "Le 28 décembre 1895, au sous-sol du Grand Café, boulevard des Capucines, le « Salon indien » accueille la première séance publique et payante du cinématographe Lumière : un franc l'entrée, dix films d'une cinquantaine de secondes, de La Sortie de l'usine Lumière à L'Arroseur arrosé. C'est Antoine Lumière, le père, qui l'organise, contre l'avis de ses fils Louis et Auguste, qui jugeaient le lancement prématuré. Quelques jours plus tard, les recettes atteignent certains jours 2 500 francs et la file d'attente s'étire sur le boulevard.",
+      "La nuance : la célèbre formule « le cinéma est une invention sans avenir » n'est pas documentée dans les sources d'époque. National Geographic écrit seulement que Louis Lumière « aurait » tenu ce propos ; la tradition la prête aussi à Antoine, répondant à Georges Méliès qui voulait acheter un appareil. Ce qui est sûr, c'est que les Lumière, industriels de la photographie, ont vite cessé de produire des films pour se consacrer à d'autres inventions, comme l'autochrome, laissant à d'autres le spectacle et le récit.",
+      "Quand la placer : en comité d'investissement ou face à une innovation qu'on juge gadget. Phrase prête à dire : « Le 28 décembre 1895, les Lumière lançaient le cinéma… et on leur prête l'idée que c'était une invention sans avenir. Les inventeurs ne sont pas toujours les mieux placés pour voir le marché : écoutons aussi ceux qui font la queue sur le trottoir. »"
+     ],
+     "sources": [
+      {
+       "nom": "National Geographic",
+       "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/creation-of-the-motion-picture-lumiere-brothers"
+      },
+      {
+       "nom": "Science and Media Museum",
+       "url": "https://blog.scienceandmediamuseum.org.uk/the-lumiere-brothers-pioneers-of-cinema-and-colour-photography"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Lun. 28",
+   "quoi": "Réouverture de la Bourse de Paris ; descente de Bormio (11 h 30) et géant dames de Gosau en Coupe du monde de ski"
+  },
+  {
+   "quand": "Mar. 29",
+   "quoi": "Dernier jour pour une vente à perte imputable sur les plus-values 2026 ; super-G de Bormio et slalom dames de Gosau"
+  },
+  {
+   "quand": "Mer. 30",
+   "quoi": "Dernière séance pleine de l'année à la Bourse de Paris"
+  },
+  {
+   "quand": "Jeu. 31",
+   "quoi": "Demi-séance de clôture de 2026 à Paris ; fin du mandat de la Finul au Liban"
+  },
+  {
+   "quand": "Sam. 2 janv.",
+   "quoi": "Reprise de la Ligue 1 : Brest – OM"
+  },
+  {
+   "quand": "Sam. 2 – dim. 3 janv.",
+   "quoi": "14e journée de Top 14, début de la phase retour"
+  }
+ ]
+}
