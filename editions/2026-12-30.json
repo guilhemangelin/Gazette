@@ -1,0 +1,393 @@
+{
+ "date": "2026-12-30",
+ "numero": 25,
+ "genere_le": "2026-12-30T06:24:41+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 396,09",
+   "variation": "-0,06 %",
+   "note": "fin d'une série de sept hausses, mardi"
+  },
+  {
+   "label": "Prisonniers échangés",
+   "valeur": "700 contre 700",
+   "variation": "",
+   "note": "Russie-Ukraine, pendant la trêve du Nouvel An"
+  },
+  {
+   "label": "Wyre",
+   "valeur": "711 M€",
+   "variation": "",
+   "note": "prix payé par Ardian pour 56,8 % du réseau belge"
+  },
+  {
+   "label": "Brent",
+   "valeur": "87,48 $",
+   "variation": "-0,6 %",
+   "note": "le baril, contrat de février, mardi"
+  }
+ ],
+ "une": {
+  "rubrique": "Monde · Cuba",
+  "titre": "À l'ONU, Washington seul contre presque tous sur Cuba",
+  "chapo": "Réuni en urgence mardi à New York, le Conseil de sécurité a vu défiler les condamnations des frappes américaines sur La Havane. Seules la Colombie et l'Argentine ont soutenu les États-Unis.",
+  "corps": [
+   "Convoquée à la demande de Moscou et de Pékin au lendemain du bombardement d'installations militaires du port de La Havane, la séance s'est ouverte sur un avertissement d'António Guterres : selon le secrétaire général, la force du droit doit primer sur la loi du plus fort. Il avait déjà qualifié lundi les frappes de violation du droit international.",
+   "Face à lui, l'ambassadeur américain Mike Waltz a sorti cartes et photos d'armements présumés cubains. Donald Trump a agi, selon lui, pour protéger le territoire américain d'une menace militaire croissante, et il a promis que l'île ne deviendrait pas « les Houthis des Caraïbes ». Il a aussi réclamé des élections libres à Cuba.",
+   "La riposte a été quasi unanime. Le représentant cubain a dénoncé un « acte criminel » et demandé à l'ONU d'empêcher toute nouvelle agression. Le Russe Vassily Nebenzia a accusé Washington de traiter l'Amérique latine en arrière-cour, tandis que le Chinois Fu Cong a jugé « totalement infondées » les accusations de bases chinoises sur l'île et exigé l'arrêt immédiat des opérations. Aucun texte n'a été mis aux voix.",
+   "Donald Trump, lui, a assuré mardi mener des « discussions extrêmement bonnes » avec La Havane, sans plus de détails. À Kiev, le chef de la diplomatie Andrii Sybiha s'inquiète d'un autre effet : que l'affaire cubaine détourne l'attention de la guerre en Ukraine."
+  ],
+  "sources": [
+   {
+    "nom": "Orange Actu (AFP)",
+    "url": "https://actu.orange.fr/monde/les-etats-unis-isoles-devant-le-conseil-de-securite-de-l-onu-sur-cuba-CNT000002ujDYP.html"
+   },
+   {
+    "nom": "Radio-Canada",
+    "url": "https://ici.radio-canada.ca/info/en-direct/1014768/trump-frappe-cuba-etats-unis-missile-drone?publication=2309751"
+   },
+   {
+    "nom": "Boursorama (AFP)",
+    "url": "https://www.boursorama.com/actualite-economique/actualites/ukraine-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an-eb35da87ea9be8d1754a972451ed3479"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Ukraine",
+     "titre": "Kiev frappée à la veille de la trêve, 1 400 prisonniers attendus",
+     "chapo": "Une nouvelle pause de 48 heures doit débuter ce mercredi soir. Elle a été précédée d'une nuit d'explosions et d'un black-out géant à Kryvyï Rih.",
+     "corps": [
+      "Peu après minuit, au moins quatre fortes explosions ont secoué Kiev, où le maire Vitali Klitschko signale deux sites touchés sur la rive gauche du Dniepr. À Kryvyï Rih, ville natale de Volodymyr Zelensky, la coupure totale d'électricité a bloqué 223 mineurs sous terre ; Kharkiv a aussi été privée de courant, et une personne a été tuée à Boryspil.",
+      "La trêve, deuxième des trois pauses négociées par Washington pour les fêtes, doit commencer à 21 h 01 GMT (22 h 01 à Paris). Elle doit permettre un échange de 700 prisonniers de chaque côté, confirmé par Kiev, Moscou et Donald Trump. Aucun progrès n'est en revanche signalé vers un cessez-le-feu durable."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama (AFP)",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/ukraine-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an-eb35da87ea9be8d1754a972451ed3479"
+      },
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-et-la-russie-annoncent-un-echange-de-700-prisonniers-fin-decembre_8348213.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Russie · Finlande",
+     "titre": "Le geste rare de Poutine : des excuses à Helsinki",
+     "chapo": "Le président russe a reconnu la responsabilité de Moscou après l'intrusion d'un missile abattu dans le ciel finlandais.",
+     "corps": [
+      "Au téléphone avec son homologue finlandais Alexander Stubb, Vladimir Poutine a attribué l'incident, survenu quelques jours plus tôt, à une défaillance technique qui aurait dévié le missile de sa trajectoire. Il s'est excusé, a rapporté Alexander Stubb, qui y voit un geste « très rare » de la part du Kremlin tout en exigeant que cela ne se reproduise jamais.",
+      "L'épisode rappelle la fragilité du flanc nord de l'Otan, que la Finlande a rejoint en 2023 et qui partage avec la Russie plus de 1 300 km de frontière."
+     ],
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-poutine-presente-ses-excuses-a-la-finlande-quatre-morts-a-kharkiv-visite-slovaque-a-moscou-le-point-sur-la-nuit-a7659336-033c-11f2-9efb-48a3d252f214"
+      }
+     ]
+    },
+    {
+     "surtitre": "Europe",
+     "titre": "Robert Fico au Kremlin, la voix dissonante des Vingt-Sept",
+     "chapo": "Le Premier ministre slovaque a dénoncé à Moscou les sanctions européennes, à quelques jours de l'arrêt du GNL russe dans l'UE.",
+     "corps": [
+      "Reçu lundi par Vladimir Poutine, pour sa deuxième visite en Russie cette année, Robert Fico a de nouveau critiqué les sanctions de l'Union. Il a averti qu'une rupture complète avec le pétrole et le gaz russes provoquerait une crise énergétique en 2027.",
+      "Le dirigeant slovaque assure avoir prévenu Ursula von der Leyen et António Costa avant son départ et promet de rendre compte de ses entretiens. Le calendrier n'est pas anodin : l'interdiction des importations de GNL russe dans l'UE entre en vigueur le 1er janvier."
+     ],
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-poutine-presente-ses-excuses-a-la-finlande-quatre-morts-a-kharkiv-visite-slovaque-a-moscou-le-point-sur-la-nuit-a7659336-033c-11f2-9efb-48a3d252f214"
+      },
+      {
+       "nom": "Yahoo Actualités",
+       "url": "https://fr.news.yahoo.com/%C3%A0-moscou-premier-ministre-slovaque-141913278.html"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Corée du Nord.",
+     "texte": "Kim Jong-un a qualifié de « barbare » la frappe américaine sur Cuba.",
+     "source": {
+      "nom": "Boursorama (AFP)",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/ukraine-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an-eb35da87ea9be8d1754a972451ed3479"
+     }
+    },
+    {
+     "titre": "Kharkiv.",
+     "texte": "Quatre civils ont été tués à Barvinkove quand des drones russes ont frappé deux véhicules.",
+     "source": {
+      "nom": "Ouest-France",
+      "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-poutine-presente-ses-excuses-a-la-finlande-quatre-morts-a-kharkiv-visite-slovaque-a-moscou-le-point-sur-la-nuit-a7659336-033c-11f2-9efb-48a3d252f214"
+     }
+    },
+    {
+     "titre": "Soumy.",
+     "texte": "Trois personnes sont mortes sous les décombres après des frappes de drones ; les secours accusent Moscou d'avoir frappé de nouveau pendant leur intervention.",
+     "source": {
+      "nom": "Ouest-France",
+      "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-poutine-presente-ses-excuses-a-la-finlande-quatre-morts-a-kharkiv-visite-slovaque-a-moscou-le-point-sur-la-nuit-a7659336-033c-11f2-9efb-48a3d252f214"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "M&A · Télécoms",
+     "titre": "Ardian s'offre la majorité de Wyre, le réseau fixe belge de Liberty Global",
+     "chapo": "Le fonds français met 711 millions d'euros sur la table pour 56,8 % de l'infrastructure haut débit belge.",
+     "corps": [
+      "Liberty Global, coté aux États-Unis, a annoncé mardi la cession à Ardian d'une participation majoritaire dans Wyre, la coentreprise qui porte son réseau fixe en Belgique. Le gestionnaire flamand Fluvius reste au capital et Liberty Global conserve une part minoritaire. La finalisation est attendue vers la mi-2027.",
+      "L'opération s'inscrit dans le grand ménage du groupe de John Malone, qui prépare aussi pour 2027 une introduction en Bourse de ses activités au Benelux, dont l'ensemble VodafoneZiggo-Telenet à Amsterdam.",
+      "Angle intégration : séparer le réseau (« netco ») des services commerciaux suppose des contrats de capacité solides entre opérateur et nouveau propriétaire. C'est là, plus que dans le prix, que se joue la valeur pour un fonds d'infrastructure comme Ardian."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama (Reuters)",
+       "url": "https://boursorama.com/bourse/actualites/liberty-global-societe-cotee-aux-etats-unis-va-ceder-a-ardian-sa-participation-majoritaire-dans-la-societe-belge-wyre-003dc8e0f5918e96842a8be54cc79c8a"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech · IA",
+     "titre": "Chez Meta, le patron de l'IA s'excuse d'avoir traité les humains d'« attardés »",
+     "chapo": "Alexandr Wang, 29 ans, regrette des propos tenus lors d'une réunion privée et révélés par le New York Times.",
+     "corps": [
+      "Le directeur de l'IA de Meta, venu de Scale AI, a présenté ses excuses mardi sur X. L'enregistrement de 45 minutes, capté à son insu lors d'une rencontre avec des fondateurs de start-up, le montre jugeant les humains « tellement stupides ». Il affirme qu'on l'avait poussé à jouer la provocation, ce qu'a confirmé son interlocuteur Neil Mehta (Greenoaks), et dénonce des extraits sortis de leur contexte.",
+      "L'audio révèle aussi des tensions internes : Alexandr Wang y qualifie Llama 4 de « mauvais modèle » et dit vouloir retirer du pouvoir aux dirigeants qui pilotaient l'IA chez Meta. Une leçon de gouvernance pour toute entreprise qui confie sa transformation IA à un profil star : la conduite du changement passe aussi par les mots."
+     ],
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://ouest-france.fr/high-tech/facebook/le-patron-de-lia-de-meta-sexcuse-apres-avoir-qualifie-les-humains-d-attardes-0380e0da-0400-11f2-a857-f1736a6d7287"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Le CAC 40 marque une pause, la série s'arrête à sept",
+     "chapo": "À l'avant-veille de la clôture annuelle, Paris a fini quasiment à l'équilibre, dans des volumes très faibles.",
+     "corps": [
+      "L'indice a cédé 0,06 % mardi, à 8 396,09 points. TotalEnergies a mené la cote (+1 %), porté par un pétrole toujours cher malgré un Brent en léger recul à 87,48 dollars ; Danone a fermé la marche (-1,4 %). Société Générale (+0,7 %) a déjà exécuté 43 % de son rachat d'actions exceptionnel de 1,25 milliard d'euros.",
+      "Sur l'année, le CAC 40 gagne environ 3 % hors dividendes, 6,3 % dividendes réinvestis. Ce mercredi, dernière séance pleine de 2026, les investisseurs guetteront le compte rendu de la dernière réunion de la Fed, alors que le taux américain à dix ans est repassé au-dessus de 5 %."
+     ],
+     "sources": [
+      {
+       "nom": "BFM Bourse",
+       "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-a-court-d-elan-le-cac-40-termine-en-tres-legere-baisse-et-met-fin-a-une-serie-de-sept-hausses-consecutives-1176356.html"
+      },
+      {
+       "nom": "MoneyVox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111927/societe-generale-poursuit-son-ascension-le-journal-de-la-bourse-du-mardi-29-decembre-2026"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "NEXTDC – Goodman / Digital Realty",
+     "texte": "L'australien NEXTDC rejette la proposition d'Ackland, coentreprise de Goodman et Digital Realty, qui réclamait deux sièges au conseil et un échange d'actifs contre actions.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-9e1cfac414248d6bef533eaf71c1c062"
+     }
+    },
+    {
+     "titre": "The Platform Group – Comvalue",
+     "texte": "Le groupe allemand rachète ce fournisseur de solutions numériques pour pharmacies européennes, conditions non dévoilées, et remanie sa direction.",
+     "source": {
+      "nom": "Boursorama (Zonebourse)",
+      "url": "https://www.boursorama.com/bourse/actualites/the-platform-group-renforce-ses-positions-dans-la-pharmacie-et-remanie-sa-direction-c3e2c9a463a0dc8d02990b0abc23dd70"
+     }
+    },
+    {
+     "titre": "CSN – activité ciment",
+     "texte": "Le brésilien chercherait un prêt d'environ 1 milliard de dollars lié à la vente de sa branche ciment, selon des sources.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://boursorama.com/bourse/actualites/selon-certaines-sources-le-groupe-bresilien-csn-chercherait-a-obtenir-un-pret-d-environ-1-milliard-de-dollars-lie-a-la-vente-de-son-activite-ciment-5c1511ecd22beb6fbd5d68acdf85eac8"
+     }
+    },
+    {
+     "titre": "Perspectives 2027",
+     "texte": "Les banquiers attendent une nouvelle année faste après 5 200 milliards de dollars de deals en 2026 (+15 %, LSEG), portés par les méga-opérations.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://boursorama.com/bourse/actualites/selon-les-banquiers-des-operations-de-grande-envergure-devraient-alimenter-la-vague-mondiale-de-fusions-acquisitions-jusqu-en-2027-953f406767b3ac4957dfb0ee9df2589f"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "OM",
+     "titre": "Gouiri, Emerson, Mmadi : le mercato frappe à la porte de la Commanderie",
+     "chapo": "Groupe au complet pour la reprise, mais le marché d'hiver, ouvert le 1er janvier en Ligue 1, pourrait rebattre les cartes avant un mois de janvier à sept matchs.",
+     "corps": [
+      "Bruno Genesio devrait disposer de tout son effectif pour le déplacement à Brest, samedi à 17 h au stade Francis-Le Blé. Deuxième avec 26 points après la pénalité de la DNCG, l'OM compte neuf longueurs de retard sur le PSG et deux d'avance sur le Paris FC.",
+      "Côté départs, Naples s'intéresserait à Amine Gouiri, auteur de 11 buts en 14 journées, Santos veut rapatrier Emerson, sous contrat jusqu'en juin 2027, et Tadjidine Mmadi, très peu utilisé, pourrait être prêté.",
+      "Le programme ne laisse aucun répit : Thaon en Coupe de France le 10 janvier, Lille le 15, puis le Celtic à Glasgow le 21 en Ligue Europa avant Lorient, Anderlecht et Troyes."
+     ],
+     "sources": [
+      {
+       "nom": "Football Club de Marseille",
+       "url": "https://www.footballclubdemarseille.fr/om-actualites/om-bruno-genesio-devrait-recuperer-tout-son-groupe-des-la-reprise.html"
+      },
+      {
+       "nom": "Football Club de Marseille",
+       "url": "https://www.footballclubdemarseille.fr/om-actualites/om-brest-lens-psg-le-scenario-ideal-pour-marseille-des-le-premier-week-end-de-2027.html"
+      },
+      {
+       "nom": "Le Phocéen",
+       "url": "https://www.lephoceen.fr/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ski alpin",
+     "titre": "Haaser fait plier la Suisse sur la Stelvio",
+     "chapo": "L'Autrichien a remporté le super-G de Bormio devant trois Suisses, dont Marco Odermatt, troisième ex aequo.",
+     "corps": [
+      "Vainqueur pour la deuxième fois en Coupe du monde, trois semaines après Beaver Creek, Raphael Haaser a devancé Stefan Rogentin de 33 centièmes. Odermatt et le jeune Lenz Hächler, pour son tout premier podium, se partagent la troisième place à 35 centièmes : un podium à quatre.",
+      "Au classement général, Odermatt reste à 112 points du Brésilien Lucas Pinheiro Braathen."
+     ],
+     "sources": [
+      {
+       "nom": "Sud Radio (AFP)",
+       "url": "https://www.sudradio.fr/sport-rugby/sport/ski-lautrichien-haaser-prive-la-suisse-dun-triple-a-bormio"
+      },
+      {
+       "nom": "La Télé (Keystone-ATS)",
+       "url": "https://latele.ch/articles/les-suisses-encore-battus-par-haaser-en-super-g"
+      }
+     ]
+    },
+    {
+     "surtitre": "NBA",
+     "titre": "Wembanyama revient, les Spurs écrasent Memphis",
+     "chapo": "Remis de son entorse, le Français a signé 25 points, 9 rebonds et 7 contres dans une sixième victoire d'affilée.",
+     "corps": [
+      "San Antonio s'est imposé 123-104 à Memphis après avoir mené de 30 points à la pause (65-35). Dylan Harper (20 points) et Stephon Castle (19) ont épaulé Victor Wembanyama, qui avait manqué le match contre Atlanta dimanche.",
+      "Avec 29 victoires pour 6 défaites, les Spurs restent en tête de la Conférence Ouest."
+     ],
+     "sources": [
+      {
+       "nom": "ESPN",
+       "url": "https://www.espn.com/nba/recap?gameId=401910215"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "NBA, nuit de jeudi à vendredi :",
+     "texte": "Charlotte – San Antonio, prochaine sortie des Spurs de Wembanyama.",
+     "source": {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/recap?gameId=401910215"
+     }
+    },
+    {
+     "titre": "Ligue 1, samedi 2 janvier :",
+     "texte": "Brest – OM à 17 h, puis Monaco – Nice, Troyes – Rennes, Toulouse – Angers, Lorient – Auxerre et Paris FC – Le Havre à 21 h, sur Ligue 1+.",
+     "source": {
+      "nom": "Football Club de Marseille",
+      "url": "https://www.footballclubdemarseille.fr/om-actualites/om-brest-lens-psg-le-scenario-ideal-pour-marseille-des-le-premier-week-end-de-2027.html"
+     }
+    },
+    {
+     "titre": "Ligue 1, dimanche 3 janvier :",
+     "texte": "Le Mans – Lyon (15 h), Lille – Strasbourg (17 h 15) et Lens – PSG (20 h 45).",
+     "source": {
+      "nom": "Football Club de Marseille",
+      "url": "https://www.footballclubdemarseille.fr/om-actualites/om-brest-lens-psg-le-scenario-ideal-pour-marseille-des-le-premier-week-end-de-2027.html"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "30 décembre 1916 : la nuit où Raspoutine est mort… et où sa légende est née",
+     "chapo": "Il y a 110 ans, le guérisseur de la famille impériale était assassiné à Petrograd. Le récit de ses meurtriers a longtemps éclipsé les faits.",
+     "corps": [
+      "Dans la nuit du 29 au 30 décembre 1916, le prince Félix Ioussoupov attire Grigori Raspoutine dans son palais de la Moïka. Avec le grand-duc Dmitri Pavlovitch, il veut en finir avec l'influence du moujik sur le couple impérial, qu'on soupçonne même de pousser à une paix séparée avec l'Allemagne. Le corps est jeté dans la Neva gelée et repêché quelques jours plus tard.",
+      "La version popularisée par Ioussoupov, exilé après 1917, est spectaculaire : gâteaux au cyanure sans effet, balles, puis noyade d'un homme encore vivant. Mais l'autopsie a confirmé les blessures par balle sans trouver trace ni de poison ni de noyade. Une leçon de méfiance envers les témoins qui écrivent leurs Mémoires pour les vendre."
+     ],
+     "sources": [
+      {
+       "nom": "Origins (Ohio State University)",
+       "url": "https://origins.osu.edu/read/assassination-rasputin-myth-mystic"
+      },
+      {
+       "nom": "History.com",
+       "url": "https://www.history.com/this-day-in-history/december-30/rasputin-is-murdered"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "« Veni, vidi, vici » : le compte rendu le plus court de l'histoire",
+     "chapo": "Trois mots pour une campagne éclair : César savait qu'un bon reporting tient en une ligne, et que sa forme fait partie du message.",
+     "corps": [
+      "En 47 av. J.-C., Jules César marche avec trois légions contre Pharnace II, fils de Mithridate, qui a profité des guerres civiles romaines pour s'emparer de territoires en Asie Mineure. Près de Zéla, dans le Pont (l'actuelle Turquie), il écrase son armée en une seule bataille. Pour annoncer la nouvelle à un ami de Rome, Amantius, il écrit trois mots : « Veni, vidi, vici », je suis venu, j'ai vu, j'ai vaincu.",
+      "La formule elle-même est bien attestée, mais les sources antiques divergent sur son support : Plutarque parle d'une lettre, Suétone d'un panneau porté lors du triomphe de César sur le Pont, en 46 av. J.-C., pour souligner la rapidité de la campagne, bouclée en quelques jours. Autrement dit, c'est autant un slogan de communication politique qu'un bulletin militaire : César se met en scène face à ses rivaux, qui s'étaient enlisés.",
+      "Quand la placer : en comité de pilotage, quand un chantier a été mené vite et qu'on vous demande un long bilan. « César a résumé sa campagne de Zéla en trois mots : je suis venu, j'ai vu, j'ai vaincu. Je vais faire presque aussi court : périmètre, délai, résultat. Le détail est en annexe. »"
+     ],
+     "sources": [
+      {
+       "nom": "Plutarque, Vie de César, 50 (Perseus)",
+       "url": "https://cts.perseids.org/read/greekLit/tlg0007/tlg048/perseus-eng2/50.1-50.2"
+      },
+      {
+       "nom": "La Culture Générale",
+       "url": "https://www.laculturegenerale.com/jules-cesar-veni-vedi-vici-je-suis-venu-jai-vu-jai-vaincu/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Mer. 30",
+   "quoi": "Dernière séance pleine de l'année à Paris ; compte rendu de la dernière réunion de la Fed ; échange de prisonniers Russie-Ukraine ; début de la trêve du Nouvel An à 22 h 01"
+  },
+  {
+   "quand": "Jeu. 31",
+   "quoi": "Demi-séance de clôture de 2026 à la Bourse de Paris ; Charlotte – San Antonio en NBA (nuit de jeudi à vendredi)"
+  },
+  {
+   "quand": "Ven. 1er janv.",
+   "quoi": "Interdiction du GNL russe dans l'UE ; ouverture du mercato d'hiver en Ligue 1 et en Premier League ; Bourse fermée"
+  },
+  {
+   "quand": "Sam. 2 janv.",
+   "quoi": "Reprise de la Ligue 1 : Brest – OM (17 h)"
+  },
+  {
+   "quand": "Dim. 3 janv.",
+   "quoi": "Lens – PSG (20 h 45), choc de la 15e journée"
+  },
+  {
+   "quand": "Dim. 10 janv.",
+   "quoi": "Coupe de France : Thaon – OM (21 h 10)"
+  }
+ ]
+}
