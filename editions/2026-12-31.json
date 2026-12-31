@@ -1,0 +1,403 @@
+{
+ "date": "2026-12-31",
+ "numero": 26,
+ "genere_le": "2026-12-31T06:45:00+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 405,01",
+   "variation": "+0,11 %",
+   "note": "clôture mercredi, avant la demi-séance du 31"
+  },
+  {
+   "label": "CAC 40 en 2026",
+   "valeur": "+3,1 %",
+   "variation": "+3,1 %",
+   "note": "hors dividendes, à une séance de la fin"
+  },
+  {
+   "label": "Kering",
+   "valeur": "147,06 €",
+   "variation": "-2,08 %",
+   "note": "lanterne rouge du CAC après les propos de Luca de Meo"
+  },
+  {
+   "label": "StarPlus Energy",
+   "valeur": "812 M$",
+   "variation": "",
+   "note": "prix des 49 % cédés par Stellantis à Samsung SDI"
+  }
+ ],
+ "une": {
+  "rubrique": "International · Ukraine",
+  "titre": "La trêve du Nouvel An est entrée en vigueur, les prisonniers rentrent par centaines",
+  "chapo": "Depuis mercredi soir, Kiev et Moscou observent une pause de 48 heures négociée sous l'égide américaine. Un nouvel échange de prisonniers a eu lieu, un autre est prévu ce jeudi.",
+  "corps": [
+   "Les armes doivent se taire jusqu'au 1er janvier au soir. La deuxième des trois trêves des fêtes, obtenue par la médiation de Washington, a pris effet mercredi à 22 h 01 (heure de Paris) pour 48 heures. Selon l'état-major ukrainien, elle couvre tous les types d'armes, sur l'ensemble du territoire et en mer Noire.",
+   "Quelques heures plus tôt, les deux camps avaient procédé à un nouvel échange : 350 prisonniers de guerre contre 350, troisième étape d'un accord global portant sur 3 404 personnes. Une autre opération est attendue ce jeudi, avant une quatrième phase de 500 contre 500 annoncée côté ukrainien pour le début de janvier, autour du 7.",
+   "Sur le plan diplomatique, Donald Trump dit avoir eu Vladimir Poutine au téléphone et l'impression que le maître du Kremlin souhaite la fin du conflit. Moscou répond qu'il vise une paix complète plutôt qu'un simple cessez-le-feu. Les émissaires américains Steve Witkoff et Jared Kushner doivent tenter d'organiser un nouveau cycle de discussions à Abou Dhabi en janvier.",
+   "La pause intervient après des jours de frappes intenses : Volodymyr Zelensky a fait état de 55 missiles et 350 drones lors de la dernière vague russe, qui a privé d'électricité Kiev et neuf régions. Des explosions ont encore été entendues dans la capitale peu après minuit. Après la trêve de Noël, Moscou avait accusé Kiev de milliers de violations : la solidité de celle-ci sera le vrai test."
+  ],
+  "sources": [
+   {
+    "nom": "Boursorama (Reuters)",
+    "url": "https://www.boursorama.com/actualite-economique/actualites/echange-de-prisonniers-entre-ukraine-et-la-russie-avant-la-treve-du-nouvel-an-def081057fd93e5bf69396745ffd8893"
+   },
+   {
+    "nom": "L'essentiel",
+    "url": "https://www.lessentiel.lu/fr/story/conflit-russie-ukraine-la-treve-du-nouvel-an-entre-en-vigueur-777902872998"
+   },
+   {
+    "nom": "Euronews",
+    "url": "https://fr.euronews.com/2026/12/30/russie-ukraine-700-prisonniers-echanges-de-chaque-cote-avant-la-treve"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Défense · Turquie",
+     "titre": "Ankara dit adieu à ses S-400 russes et lorgne de nouveau le F-35",
+     "chapo": "Le ministère turc de la Défense affirme que les batteries antiaériennes achetées à Moscou ont quitté le pays. Un pas vers la fin d'un différend de sept ans avec Washington.",
+     "corps": [
+      "Mercredi, Ankara a annoncé que ses systèmes S-400 n'étaient plus sur le sol turc. Le ministre Yaşar Güler l'a fait savoir par lettre à son homologue américain Pete Hegseth. Le contrat, signé fin 2017 pour environ 2,5 milliards de dollars, avait valu à la Turquie d'être écartée du programme F-35 en 2019, puis des sanctions américaines contre son industrie de défense fin 2020.",
+      "Reste une zone d'ombre : la Turquie ne dit ni où sont partis les missiles, ni s'ils ont changé de propriétaire, point décisif au regard du droit américain. L'Indonésie, citée comme acheteuse possible, a démenti. La levée des sanctions et un retour au F-35 restent des décisions distinctes, que Donald Trump et Recep Tayyip Erdoğan ont évoquées ce mois-ci."
+     ],
+     "sources": [
+      {
+       "nom": "Meta-Defense",
+       "url": "https://meta-defense.fr/2026/12/30/retrait-s-400-turquie-f-35/"
+      },
+      {
+       "nom": "Libnanews",
+       "url": "https://libnanews.com/turquie-le-retrait-des-s-400-relance-le-dossier-des-f-35/"
+      }
+     ]
+    },
+    {
+     "surtitre": "États-Unis · Cuba",
+     "titre": "Après les bombes, Trump vante des discussions « extrêmement bonnes » avec La Havane",
+     "chapo": "Deux jours après la frappe sur le port de La Havane, le président américain assure que le dialogue est engagé avec les autorités cubaines.",
+     "corps": [
+      "Depuis Palm Beach, Donald Trump a affirmé mardi soir que Washington menait des « discussions extrêmement bonnes » avec Cuba, son secrétaire d'État Marco Rubio échangeant selon lui quotidiennement avec des responsables de l'île. Ce dernier assure que les États-Unis ne cherchent pas à prendre le contrôle du pays.",
+      "Sur place, au moins sept opposants ont été arrêtés depuis l'attaque, selon deux ONG. Le pape Léon XIV a appelé à un dialogue sincère, tandis que l'aviation civile américaine a rouvert l'essentiel de l'espace aérien cubain, hormis la pointe orientale proche de Guantanamo."
+     ],
+     "sources": [
+      {
+       "nom": "La Libre (AFP)",
+       "url": "https://www.lalibre.be/dernieres-depeches/2026/12/30/les-etats-unis-en-pourparlers-avec-cuba-apres-les-frappes-affirme-trump-TW6L34663FC55O4QNGZIIRVE7I/"
+      }
+     ]
+    },
+    {
+     "surtitre": "France · Élysée",
+     "titre": "Ce soir, les derniers vœux d'Emmanuel Macron président",
+     "chapo": "À 20 heures, le chef de l'État s'adresse aux Français pour la dixième et dernière fois de ses deux mandats, à moins de quatre mois de la présidentielle.",
+     "corps": [
+      "L'allocution sera diffusée à la télévision, à la radio et sur les canaux de l'Élysée. Elle a une saveur particulière : Emmanuel Macron quittera ses fonctions le 14 mai 2027, après le scrutin d'avril, et deviendra à 49 ans le plus jeune ancien président de la République.",
+      "Défense du bilan, derniers chantiers, message aux prétendants à sa succession : les commentateurs s'interrogent sur le ton qu'il choisira. Rien n'a filtré de son contenu."
+     ],
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/politique/emmanuel-macron/emmanuel-macron-presentera-ses-derniers-vux-aux-francais-en-tant-que-president-jeudi-31-decembre-mais-que-pourrait-il-annoncer-a7898c52-0286-11f2-a58a-82dd8596aa49"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Kryvyï Rih.",
+     "texte": "Après la dernière vague de frappes russes et les coupures d'électricité, 223 personnes se sont retrouvées bloquées dans une mine de la ville industrielle ukrainienne.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/echange-de-prisonniers-entre-ukraine-et-la-russie-avant-la-treve-du-nouvel-an-def081057fd93e5bf69396745ffd8893"
+     }
+    },
+    {
+     "titre": "Koursk.",
+     "texte": "Le gouverneur de la région russe fait état de 10 morts et 27 blessés dans une frappe ukrainienne, juste avant l'entrée en vigueur de la trêve.",
+     "source": {
+      "nom": "L'essentiel",
+      "url": "https://www.lessentiel.lu/fr/story/conflit-russie-ukraine-la-treve-du-nouvel-an-entre-en-vigueur-777902872998"
+     }
+    },
+    {
+     "titre": "Chine.",
+     "texte": "Pékin introduit une identité numérique unique pour chaque robot, une première pour encadrer un parc qui explose.",
+     "source": {
+      "nom": "Euronews",
+      "url": "https://fr.euronews.com/2026/12/30/la-chine-introduit-une-identite-numerique-unique-pour-chaque-robot"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "M&A · Automobile",
+     "titre": "Stellantis cède sa part de StarPlus à Samsung SDI pour 812 millions de dollars",
+     "chapo": "Le constructeur se désengage de sa coentreprise américaine de batteries, nouvelle étape du grand recentrage engagé par Antonio Filosa.",
+     "corps": [
+      "Stellantis a accepté de vendre à Samsung SDI les 49 % qu'il détenait dans StarPlus Energy, la coentreprise de batteries montée avec le coréen dans l'Indiana. Montant : 812 millions de dollars. L'objectif affiché est de lever des fonds et de retrouver de la flexibilité financière pour le redressement du groupe, qui avait déjà cédé à LG sa part de NextStar Energy au Canada pour un dollar symbolique en février.",
+      "Le marché n'a pas applaudi : le titre a reculé de 0,46 %, à 2,89 euros, et termine l'année en chute d'environ 70 %, pire performance du CAC 40. Angle intégration : pour Samsung SDI, devenir seul maître de l'usine impose de reprendre en direct les contrats d'approvisionnement, les équipes et la gouvernance jusqu'ici partagées, tandis que Stellantis devra sécuriser ses volumes de cellules par simple contrat client."
+     ],
+     "sources": [
+      {
+       "nom": "Moneyvox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111938/le-cac-40-en-legere-hausse-kering-et-stellantis-souffrent-le-journal-de-la-bourse-du-mercredi-30-decembre-2026"
+      },
+      {
+       "nom": "Boursorama (Reuters)",
+       "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-7b944acef3e6c48c693f06b2f07f673b"
+      },
+      {
+       "nom": "WardsAuto",
+       "url": "https://www.wardsauto.com/news/stellantis-takes-26b-write-down-over-evs-sells-stake-in-battery-jv-for-1/811777/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech · IA en entreprise",
+     "titre": "Claude coupé chez SpaceX : Musk reconnaît avoir fermé le robinet… quelques jours",
+     "chapo": "Le patron de SpaceX et Tesla admet avoir suspendu en novembre l'accès de ses ingénieurs à l'IA d'Anthropic, sur fond de soupçons d'entraînement de Grok.",
+     "corps": [
+      "Selon le New York Times, des salariés de SpaceX auraient utilisé l'IA d'Anthropic pour produire des exemples de code destinés à entraîner Grok ; un projet visait un million d'exemples et en aurait réuni environ 100 000. Elon Musk, qui a coupé l'accès avant de le rétablir, juge cet apport négligeable face aux 130 000 milliards de jetons d'entraînement de son modèle, et annonce dans la foulée un accord d'usage de long terme entre Tesla et Anthropic.",
+      "L'affaire illustre l'enchevêtrement du secteur : Anthropic loue à SpaceX.AI d'énormes capacités de calcul, pour une facture pouvant atteindre 120,5 milliards de dollars d'ici 2029, avec des engagements fermes qui expirent en janvier et mars 2027. Pour les DSI, c'est un rappel utile : les conditions d'usage des modèles d'IA, notamment l'interdiction d'entraîner un concurrent, sont désormais des clauses contractuelles à surveiller."
+     ],
+     "sources": [
+      {
+       "nom": "Économie Matin",
+       "url": "https://www.economiematin.fr/spacex-claude-anthropic-grok-contrats-bourse"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Le CAC 40 grappille, Kering paie les mots de son patron",
+     "chapo": "Avant-dernière séance de l'année sans relief à Paris (+0,11 %), mais le luxe a encore souffert.",
+     "corps": [
+      "Dans des volumes très faibles, l'indice parisien a fini mercredi à 8 405,01 points. Il affiche un gain de 3,1 % sur l'année hors dividendes (+6,35 % dividendes réinvestis), loin des envolées de Soitec (+380 %) ou de STMicroelectronics (+88 %), et avec Stellantis, Alstom et Eramet en queue de peloton.",
+      "Kering a lâché 2,08 %, à 147,06 euros, après la diffusion d'une vidéo où Luca de Meo, lors d'une réunion interne de Gucci début décembre, parle de ses clients les plus riches en termes peu flatteurs. Le groupe dénonce des propos sortis de leur contexte, le dirigeant a reconnu être allé trop loin et la famille Pinault lui renouvelle sa confiance. À Wall Street, le S&P 500 a cédé 0,5 %, avec un taux à dix ans américain au-dessus de 5 %. Séance écourtée ce jeudi, clôture à 14 heures."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama (AFP)",
+       "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-a-plat-pour-son-avant-derniere-seance-1138c20f317e76fb7edbb13688002341"
+      },
+      {
+       "nom": "Moneyvox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111938/le-cac-40-en-legere-hausse-kering-et-stellantis-souffrent-le-journal-de-la-bourse-du-mercredi-30-decembre-2026"
+      },
+      {
+       "nom": "Boursorama (AFP)",
+       "url": "https://www.boursorama.com/bourse/actualites/kering-dans-la-tourmente-apres-des-propos-de-son-directeur-general-sur-ses-clients-3ebb01a026dd1c8383b1a146862c9fa3"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Thai Oil – Chandra Asri",
+     "texte": "Le pétrolier thaïlandais cède 15 % du chimiste indonésien Chandra Asri Pacific au milliardaire Prajogo Pangestu pour 900 millions de dollars.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-e366582f641407726423c8c4254dade8"
+     }
+    },
+    {
+     "titre": "Inszone – Quote Texas",
+     "texte": "Le courtier américain Inszone Insurance Services s'offre Quote Texas Insurance, agence spécialisée dans l'assurance des entrepreneurs ; montant non communiqué.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-e366582f641407726423c8c4254dade8"
+     }
+    },
+    {
+     "titre": "Samsung SDI – StarPlus Energy",
+     "texte": "En reprenant les 49 % de Stellantis, le coréen devient seul propriétaire de l'usine de batteries de l'Indiana.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-7b944acef3e6c48c693f06b2f07f673b"
+     }
+    },
+    {
+     "titre": "Entech – CATL",
+     "texte": "Pas un rachat mais une alliance élargie : la PME française s'associe davantage au géant chinois sur les batteries sodium-ion de stockage en Europe ; le titre a bondi de 16,26 %.",
+     "source": {
+      "nom": "Moneyvox",
+      "url": "https://www.moneyvox.fr/bourse/actualites/111938/le-cac-40-en-legere-hausse-kering-et-stellantis-souffrent-le-journal-de-la-bourse-du-mercredi-30-decembre-2026"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "OM · Mercato",
+     "titre": "Six Marseillais libres de négocier dès vendredi",
+     "chapo": "À l'ouverture du mercato d'hiver, six joueurs en fin de contrat en juin 2027 pourront s'engager librement ailleurs. La priorité du club s'appelle De Lange.",
+     "corps": [
+      "Jeffrey De Lange, Amine Harit, Emerson, Geoffrey Kondogbia, Jelle Van Neck et Théo Vermot entrent dans leurs six derniers mois de contrat. Selon Daily Mercato, l'OM négocie une prolongation revalorisée avec De Lange, son gardien titulaire (21 matchs, huit sans encaisser), mais rien n'est signé. Pour Harit et Kondogbia, le club aurait tranché avant Noël : pas de prolongation, leurs salaires dépassant largement la future grille marseillaise. Emerson, lui, discuterait d'une rupture pour rejoindre Santos.",
+      "Côté terrain, Bruno Genesio a demandé, d'après L'Équipe, à garder ses cadres jusqu'en juin. Troisième de Ligue 1 à la trêve et deuxième au classement à l'extérieur derrière le PSG, l'OM reprend samedi à Brest (17 h), premier des sept matchs d'un mois de janvier chargé."
+     ],
+     "sources": [
+      {
+       "nom": "Daily Mercato",
+       "url": "https://www.dailymercato.com/news/mercato-om-six-joueurs-libres-signer-vendredi"
+      },
+      {
+       "nom": "Football Club de Marseille",
+       "url": "https://www.footballclubdemarseille.fr/om-actualites/les-3-infos-om-du-soir-2026-12-30.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "Saut à ski",
+     "titre": "Lindvik survole Oberstdorf, la Tournée des Quatre Tremplins est lancée",
+     "chapo": "Le Norvégien a remporté le premier concours de la 75e édition, devant le Slovène Domen Prevc. Cap sur Garmisch pour le saut du Nouvel An.",
+     "corps": [
+      "Mardi, Marius Lindvik a dominé le tremplin bavarois, devançant Domen Prevc et l'Autrichien Stephan Embacher ; le Suisse Gregor Deschwanden a pris la 4e place. Meilleur Français, Valentin Foubert a terminé 22e avec des sauts à 121,5 et 129 mètres. Chez les femmes, Eirin Maria Kvandal s'est imposée la veille, la Française Joséphine Pagnier finissant 8e.",
+      "La tournée enchaîne avec le traditionnel concours du 1er janvier à Garmisch-Partenkirchen (16 h 30, qualifications ce jeudi), puis Innsbruck les 2 et 3 janvier et Bischofshofen les 5 et 6."
+     ],
+     "sources": [
+      {
+       "nom": "Ski-Biathlon.fr",
+       "url": "https://ski-biathlon.fr/competitions-680952-tournee-des-quatre-tremplins-lindvik-gagne-a-oberstdorf-foubert-22e-avant-garmisch"
+      }
+     ]
+    },
+    {
+     "surtitre": "Rallye-raid",
+     "titre": "Le Dakar 2027 renoue avec l'Afrique",
+     "chapo": "Chassé d'Arabie saoudite par la situation régionale, le rallye partira le 9 janvier de l'Algarve, au Portugal, avant douze étapes au Maroc.",
+     "corps": [
+      "Annoncé fin octobre, le nouveau tracé prévoit un prologue en Algarve le 9 janvier, puis 12 étapes dont onze en Afrique du Nord, pour 4 341 km de spéciales et une arrivée à Marrakech le 23 janvier. L'Arabie saoudite, hôte depuis 2020, a dû renoncer en raison de la guerre au Moyen-Orient ; elle accueillera la 50e édition en 2028.",
+      "Un retour aux sources pour une course née sur les pistes africaines, et un terrain qui sourit à l'Espagnol Edgar Canet, vainqueur du Rallye du Maroc en septembre."
+     ],
+     "sources": [
+      {
+       "nom": "DH Les Sports+",
+       "url": "https://www.dhnet.be/sports/moteurs/2026/10/30/cest-officiel-le-dakar-2027-demarrera-du-sud-du-portugal-pour-se-tenir-ensuite-exclusivement-au-maroc-RE44IXNNGJH5ZHFOHYNFOP55HE/"
+      },
+      {
+       "nom": "Moto Verte",
+       "url": "https://www.motoverte.com/mxsx/dakar-2027-la-course-retrouve-lafrique-au-maroc-explications/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Saut à ski, jeudi 31 et vendredi 1er :",
+     "texte": "Garmisch : concours dames jeudi à 14 h, qualifications messieurs à 16 h 30, concours messieurs du Nouvel An vendredi à 16 h 30.",
+     "source": {
+      "nom": "Ski-Biathlon.fr",
+      "url": "https://ski-biathlon.fr/competitions-680952-tournee-des-quatre-tremplins-lindvik-gagne-a-oberstdorf-foubert-22e-avant-garmisch"
+     }
+    },
+    {
+     "titre": "NBA, nuit de jeudi à vendredi :",
+     "texte": "Charlotte – San Antonio, dernière sortie de l'année pour Wembanyama et les Spurs.",
+     "source": {
+      "nom": "ESPN",
+      "url": "https://www.espn.com/nba/recap?gameId=401910215"
+     }
+    },
+    {
+     "titre": "Ligue 1, samedi 2 janvier :",
+     "texte": "Brest – OM à 17 h, puis Monaco – Nice, Troyes – Rennes, Toulouse – Angers, Lorient – Auxerre et Paris FC – Le Havre à 21 h.",
+     "source": {
+      "nom": "Football Club de Marseille",
+      "url": "https://www.footballclubdemarseille.fr/om-actualites/om-brest-lens-psg-le-scenario-ideal-pour-marseille-des-le-premier-week-end-de-2027.html"
+     }
+    },
+    {
+     "titre": "Ligue 1, dimanche 3 janvier :",
+     "texte": "Le Mans – Lyon (15 h), Lille – Strasbourg (17 h 15) et Lens – PSG (20 h 45).",
+     "source": {
+      "nom": "Football Club de Marseille",
+      "url": "https://www.footballclubdemarseille.fr/om-actualites/om-brest-lens-psg-le-scenario-ideal-pour-marseille-des-le-premier-week-end-de-2027.html"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "1er janvier 2002 : il y a 25 ans, l'euro passait dans nos poches",
+     "chapo": "Demain, la monnaie unique fête le quart de siècle de ses pièces et billets. Le basculement de douze pays fut l'une des plus grandes opérations logistiques de l'histoire monétaire.",
+     "corps": [
+      "Créé dès 1999 pour les marchés, l'euro n'existait jusque-là que sur les relevés bancaires. Le 1er janvier 2002, douze pays mettent en circulation pièces et billets. Selon la BCE, un tiers des paiements en espèces se faisaient déjà en euros le premier jour, et plus de 85 % fin février ; le 28 février à minuit, les monnaies nationales cessaient d'avoir cours légal dans toute la zone.",
+      "Aujourd'hui, l'euro sert à plus de 350 millions de personnes dans une vingtaine de pays. Pour l'anniversaire, la Monnaie de Paris émettra le 12 janvier une pièce de 2 euros commémorative « 25 ans des pièces en euros », dont le motif est encore tenu secret."
+     ],
+     "sources": [
+      {
+       "nom": "BCE",
+       "url": "https://www.ecb.europa.eu/press/pr/date/2002/html/pr020228.fr.html"
+      },
+      {
+       "nom": "Zwei-Euro",
+       "url": "https://zwei-euro.com/fr/actualites/piece-2-euros-france-2027-25-ans-euro/"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "« Rendez-nous nos onze jours ! » : quand l'Angleterre a sauté du 2 au 14 septembre",
+     "chapo": "Ce soir, on fête le passage au 1er janvier. Outre-Manche, cette date ne marque le début de l'année que depuis 1752… au prix d'une réforme restée célèbre pour une émeute qui n'a sans doute jamais eu lieu.",
+     "corps": [
+      "En 1750, le Parlement britannique vote le Calendar Act pour abandonner le calendrier julien, qui dérivait d'environ un jour tous les 128 ans, et rejoindre le calendrier grégorien adopté par l'Europe catholique depuis 1582. Deux décisions : l'année commencera désormais le 1er janvier et non plus le 25 mars (1751 ne dura donc que 282 jours), et pour rattraper le retard, le mercredi 2 septembre 1752 fut suivi du jeudi 14 septembre. Onze jours rayés du calendrier.",
+      "La légende veut que des foules en colère aient défilé en criant « Give us our eleven days ! », persuadées qu'on leur volait onze jours de vie. Les historiens n'en trouvent quasiment aucune trace : le mythe repose surtout sur le tableau satirique de William Hogarth, An Election Entertainment (1755), où une pancarte portant ce slogan traîne au sol lors d'une élection, et sur des polémiques politiques. Ce qui est avéré, en revanche, c'est la prudence du fisc : pour ne pas perdre onze jours de recettes, l'année fiscale fut décalée. C'est pourquoi elle commence encore le 6 avril au Royaume-Uni.",
+      "Quand la placer : face à un changement qui inquiète (nouvel ERP, nouveau calendrier de reporting, migration de systèmes), quand l'équipe craint de « perdre » quelque chose. Phrase prête : « En 1752, les Anglais ont sauté onze jours d'un coup. La légende dit qu'ils ont manifesté pour les récupérer ; en réalité, le seul qui a vraiment protesté, c'est le fisc, qui a décalé son année au 6 avril. Les résistances au changement font plus de bruit dans les récits que dans les faits, mais les impacts financiers, eux, sont bien réels : traitons-les d'abord. »"
+     ],
+     "sources": [
+      {
+       "nom": "Historic UK",
+       "url": "https://historic-uk.com/HistoryUK/HistoryofBritain/Give-us-our-eleven-days"
+      },
+      {
+       "nom": "IFLScience",
+       "url": "https://www.iflscience.com/the-calendar-riots-the-myth-and-truth-of-britains-missing-11-days-75336"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Jeu. 31",
+   "quoi": "Demi-séance de clôture de 2026 à Paris (fin à 14 h) ; vœux d'Emmanuel Macron (20 h) ; nouvel échange de prisonniers Russie-Ukraine ; Charlotte – San Antonio en NBA (nuit de jeudi à vendredi)"
+  },
+  {
+   "quand": "Ven. 1er janv.",
+   "quoi": "Interdiction du GNL russe dans l'UE ; ouverture du mercato d'hiver ; saut à ski du Nouvel An à Garmisch (16 h 30) ; fin de la trêve en Ukraine ; Bourse fermée"
+  },
+  {
+   "quand": "Sam. 2 janv.",
+   "quoi": "Reprise de la Ligue 1 : Brest – OM (17 h)"
+  },
+  {
+   "quand": "Dim. 3 janv.",
+   "quoi": "Lens – PSG (20 h 45) ; Quatre Tremplins à Innsbruck (16 h 30)"
+  },
+  {
+   "quand": "Sam. 9 janv.",
+   "quoi": "Prologue du Dakar 2027 en Algarve (Portugal)"
+  },
+  {
+   "quand": "Mar. 12 janv.",
+   "quoi": "Émission de la pièce de 2 € « 25 ans des pièces en euros » par la Monnaie de Paris"
+  }
+ ]
+}
