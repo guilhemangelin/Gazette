@@ -1,0 +1,388 @@
+{
+ "date": "2027-01-01",
+ "numero": 27,
+ "genere_le": "2027-01-01T06:45:00+01:00",
+ "chiffres": [
+  {
+   "label": "CAC 40",
+   "valeur": "8 377,92",
+   "variation": "-0,32 %",
+   "note": "clôture de la demi-séance du 31 décembre"
+  },
+  {
+   "label": "CAC 40 en 2026",
+   "valeur": "+2,80 %",
+   "variation": "+2,80 %",
+   "note": "contre près de +12 % pour le Stoxx 600"
+  },
+  {
+   "label": "STMicroelectronics en 2026",
+   "valeur": "+86,34 %",
+   "variation": "+86,34 %",
+   "note": "meilleure valeur du CAC ; Stellantis ferme la marche (-69,30 %)"
+  },
+  {
+   "label": "Timbre vert",
+   "valeur": "1,67 €",
+   "variation": "+9,9 %",
+   "note": "contre 1,52 € jusqu'au 31 décembre"
+  }
+ ],
+ "une": {
+  "rubrique": "France",
+  "titre": "« Gardez confiance » : Macron a refermé le chapitre de ses vœux présidentiels",
+  "chapo": "Pour sa dernière allocution du 31 décembre avant la fin de son mandat en mai, le chef de l'État a mêlé bilan, mea culpa et appel à voter, sans annonce nouvelle.",
+  "corps": [
+   "Il était 20 heures jeudi quand Emmanuel Macron s'est adressé aux Français depuis l'Élysée pour la dernière fois à l'occasion du Nouvel An. Dix vœux d'affilée, une présidence qui s'achèvera en mai 2027 : le président a choisi de regarder le chemin parcouru plutôt que d'ouvrir de nouveaux chantiers. « En dix ans, nous avons changé de monde », a-t-il résumé.",
+   "Côté bilan, il a mis en avant le service national volontaire et la loi sur la fin de vie, et redit son espoir de voir l'interdiction des réseaux sociaux avant 15 ans s'appliquer au printemps. Il a aussi admis ne pas avoir « tout réussi », citant les retraites, les finances publiques et l'indépendance du pays, et assuré en prendre sa part. Un aveu rare dans l'exercice.",
+   "Le discours a laissé une place aux hommages, aux victimes de l'attentat de Trappes et de La Verrière comme à la déportée et témoin Ginette Kolinka, et à l'international : paix « juste et durable » en Ukraine, soutien militaire et financier maintenu à Kiev.",
+   "Mais le cœur du message visait la présidentielle du printemps. Refusant « l'esprit de défaite », Emmanuel Macron a présenté le vote comme un acte de résistance, avant de conclure par un triple « gardez confiance » : en la France, en la République, en vous-mêmes. Une sortie tournée vers l'élection… dont il ne sera pas."
+  ],
+  "sources": [
+   {
+    "nom": "Bluewin (AFP)",
+    "url": "https://www.bluewin.ch/fr/infos/monde/macron-a-prononce-ses-derniers-voeux-de-nouvel-an-ce-qu-il-faut-retenir-li.3736068"
+   },
+   {
+    "nom": "Ouest-France",
+    "url": "https://www.ouest-france.fr/politique/emmanuel-macron/derniere-allocution-du-31-decembre-pour-emmanuel-macron-retour-sur-neuf-annees-de-vux-presidentiels-loin-davoir-tous-ete-exauces-74570f5c-0273-11f2-a58a-82dd8596aa49"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Météo · France",
+     "titre": "La tempête Éric gâche le jour de l'An sur les deux tiers du pays",
+     "chapo": "Une cinquantaine de départements en vigilance orange, des rafales jusqu'à 130 km/h attendues sur les côtes : 2027 démarre sous le vent.",
+     "corps": [
+      "Météo-France a placé 56 départements en vigilance orange pour vent violent ou inondations dès ce vendredi, et le nombre a encore été revu à la hausse dans la soirée selon la presse régionale. Les rafales pourraient atteindre 120 à 130 km/h sur le littoral normand et breton au passage du front, et approcher 100 km/h dans l'intérieur.",
+      "Normandie, Bretagne, Pays de la Loire, Aquitaine, Grand Est et Île-de-France sont concernés, avec fortes pluies en plaine et neige sur les reliefs. Les autorités redoutent chutes d'arbres, coupures de courant et perturbations sur les routes et les rails : en ce lendemain de réveillon, mieux vaut différer les trajets non indispensables."
+     ],
+     "sources": [
+      {
+       "nom": "Europe Infos",
+       "url": "https://www.europe-infos.fr/actualites/12680/tempete-eric-des-vents-violents-attendus-la-vigilance-monte-pour-le-1er-janvier/"
+      },
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/politique/emmanuel-macron/derniere-allocution-du-31-decembre-pour-emmanuel-macron-retour-sur-neuf-annees-de-vux-presidentiels-loin-davoir-tous-ete-exauces-74570f5c-0273-11f2-a58a-82dd8596aa49"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ukraine · Russie",
+     "titre": "Dernières heures de trêve, premières accusations de violations",
+     "chapo": "Le cessez-le-feu de 48 heures négocié par Washington expire ce soir à 22 h 01. Moscou dénonce déjà des centaines d'infractions.",
+     "corps": [
+      "Entrée en vigueur mercredi à 22 h 01 (heure de Paris), la trêve du Nouvel An couvre tous les types d'armes, sur terre comme en mer Noire, et doit s'achever ce vendredi à la même heure. Jeudi matin, le ministère russe de la Défense accusait déjà Kiev de 420 violations ; chaque camp se réserve le droit de riposter.",
+      "Les échanges de prisonniers, eux, ont bien eu lieu : 350 contre 350 mercredi, autant jeudi. Un nouvel échange de 500 personnes par camp est annoncé vers le 7 janvier, au moment d'une troisième trêve prévue pour le Noël orthodoxe, du 6 au 8 janvier. Le Kremlin évoque des pourparlers à Abou Dhabi en janvier, que Washington ne confirme pas."
+     ],
+     "sources": [
+      {
+       "nom": "Europe 1 (AFP)",
+       "url": "https://www.europe1.fr/international/la-treve-de-nouvel-an-en-vigueur-entre-lukraine-et-la-russie-1266607"
+      },
+      {
+       "nom": "Euronews via Yahoo Actualités",
+       "url": "https://fr.news.yahoo.com/russie-ukraine-tr%C3%AAve-n%C3%A9goci%C3%A9e-washington-054842189.html"
+      },
+      {
+       "nom": "Aleteia (AFP)",
+       "url": "https://fr.aleteia.org/2026/12/31/ukraine-une-treve-de-nouvel-an-a-lepreuve-de-la-defiance/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Moyen-Orient",
+     "titre": "Trump pèse de nouvelles frappes sur l'Iran, Téhéran met en garde",
+     "chapo": "Selon le New York Times, la Maison-Blanche étudie une reprise des bombardements. Le pétrole a aussitôt bondi.",
+     "corps": [
+      "Citant des responsables américains et israéliens, le quotidien new-yorkais affirme que Donald Trump envisage sérieusement des frappes d'ampleur contre l'Iran, sans décision arrêtée : le Pentagone lui a soumis plusieurs options. Le chef de la diplomatie iranienne, Abbas Araqchi, a répliqué qu'une telle attaque ruinerait les efforts pour clore la guerre entamée le 28 février et embraserait la région, assurant que l'armée était en alerte.",
+      "Les marchés ont réagi dans la foulée : le Brent a gagné plus de 5 % jeudi, autour de 89 dollars le baril."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama (Reuters)",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/iran-de-nouvelles-frappes-americaines-destabiliseraient-la-region-previent-teheran-0cf073854b328d20d64ecf86c2b5a78d"
+      },
+      {
+       "nom": "Moneyvox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Gaz.",
+     "texte": "Depuis minuit, plus aucune cargaison de GNL russe ne peut entrer dans l'UE, même sous contrat de long terme. Les stocks européens étaient remplis à 55 % au 20 décembre, contre 67 % un an plus tôt.",
+     "source": {
+      "nom": "La Nouvelle Tribune",
+      "url": "https://lanouvelletribune.info/2026/12/leurope-bannit-le-gnl-russe-le-1er-janvier-avec-des-reserves-a-55/"
+     }
+    },
+    {
+     "titre": "Ce qui change.",
+     "texte": "Retraites de base +1,8 % (versées le 9 février), prix repère du gaz +3,9 %, timbre vert à 1,67 €, remboursement des soins dentaires ramené de 60 % à 50 %. Le Smic reste à 12,51 € brut de l'heure.",
+     "source": {
+      "nom": "JeChange",
+      "url": "https://www.jechange.fr/banques/news/ce-qui-change-1er-janvier-2027-retraites-gaz-dentiste-timbre"
+     }
+    },
+    {
+     "titre": "Budget.",
+     "texte": "Plusieurs mesures des lois de finances 2027 adoptées le 18 décembre (CSG sur les indemnités, abattement des retraités) attendent la décision du Conseil constitutionnel, saisi le 21 décembre.",
+     "source": {
+      "nom": "economie.gouv.fr",
+      "url": "https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/particuliers-ce-qui-change-au-1er-janvier-2027"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "M&A · Santé",
+     "titre": "Carlyle veut sortir l'italien GPI de la Bourse",
+     "chapo": "Le fonds américain et FM, actionnaire de référence, lancent une offre de retrait de la cote valorisant le spécialiste des technologies de santé 434,8 millions d'euros.",
+     "corps": [
+      "Annoncée le 31 décembre, l'opération associe Carlyle à FM, déjà au capital de GPI, pour racheter les minoritaires et retirer le groupe de Trente de la Bourse de Milan. GPI fournit logiciels et services aux hôpitaux et systèmes de santé.",
+      "Angle intégration : un take-private de ce type permet de mener loin des marchés une consolidation par acquisitions successives, classique chez les fonds dans l'e-santé. Le vrai travail commencera après la clôture : harmoniser des briques logicielles hétérogènes et sécuriser les contrats publics, souvent assortis de clauses de changement de contrôle."
+     ],
+     "sources": [
+      {
+       "nom": "Boursorama (Reuters)",
+       "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-6d31222fe44d45632e54ac1e99e7fa3a"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech · IA en entreprise",
+     "titre": "SAP pose un péage devant son ERP pour les agents IA",
+     "chapo": "Avec Enterprise AI Gateway, attendu au premier trimestre, l'éditeur allemand veut contrôler quels agents accèdent aux données de ses clients, et comment.",
+     "corps": [
+      "Présentée à TechEd Berlin fin octobre et détaillée ces derniers jours, la passerelle doit authentifier chaque agent, appliquer des règles d'accès, mesurer la consommation et garder une trace auditable des échanges entre agents, modèles et applications. SAP l'accompagne d'un Ontology Manager, en bêta au premier trimestre, pour décrire les liens entre fournisseurs, contrats ou équipements.",
+      "Comme Microsoft et Salesforce, SAP s'appuie sur les protocoles ouverts MCP et A2A, mais garde la main sur la porte d'entrée. Pour les DSI, c'est une bonne nouvelle en matière de gouvernance, moins sur la facture, dont le modèle n'est pas encore connu. Le mouvement complète les négociations exclusives ouvertes avant Noël pour racheter le français Pigment."
+     ],
+     "sources": [
+      {
+       "nom": "Portal ERP",
+       "url": "https://portalerp.com/fr/actualites/sap-prepare-une-passerelle-commune-pour-controler-les-agents-d-ia-connectes-a-son-erp"
+      },
+      {
+       "nom": "IT for Business",
+       "url": "https://www.itforbusiness.fr/sap-pigment-acquisition-erp-ia-agentique-111476"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Le CAC 40 boucle 2026 en queue de peloton européen",
+     "chapo": "+2,80 % sur l'année seulement, quand le Stoxx 600 prend près de 12 %. Le luxe et Stellantis ont plombé Paris.",
+     "corps": [
+      "La demi-séance du réveillon s'est conclue sur un repli de 0,32 %, à 8 377,92 points, le pétrole et les tensions autour de l'Iran pesant sur la cote. Sur l'année, l'indice parisien gagne 2,80 % (6,15 % dividendes réinvestis), loin de Bruxelles (+22,9 %), Amsterdam (+20,6 %) ou Milan (+16,3 %). Son record de l'année remonte au 10 août (8 726 points).",
+      "Le palmarès dit tout : STMicroelectronics (+86 %), Eurofins (+52 %), ArcelorMittal (+47 %) et TotalEnergies (+45 %) en tête ; Stellantis (-69 %), Kering (-52 %), Hermès (-44 %) et LVMH (-43 %) en bas. Prochaine séance lundi 4 janvier, la Bourse étant fermée ce vendredi."
+     ],
+     "sources": [
+      {
+       "nom": "FranceTransactions",
+       "url": "https://www.francetransactions.com/actus/news-bourse/marches/bilan-bourse-2026.html"
+      },
+      {
+       "nom": "Le Conseil Patrimoine",
+       "url": "https://www.leconseilpatrimoine.fr/actualites/cac-40-bilan-2026-classement-40-valeurs/"
+      },
+      {
+       "nom": "Moneyvox",
+       "url": "https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Orlen – Grupa Azoty",
+     "texte": "Le pétrolier polonais a finalisé le rachat de la division polymères du chimiste Grupa Azoty ; montant non communiqué.",
+     "source": {
+      "nom": "Boursorama (Reuters)",
+      "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-6d31222fe44d45632e54ac1e99e7fa3a"
+     }
+    },
+    {
+     "titre": "Groupe ND – Carrefour",
+     "texte": "Le groupe ND reprend les magasins Carrefour de Beauvais et de Milly-la-Forêt (annonce du 31 décembre).",
+     "source": {
+      "nom": "Proplace",
+      "url": "https://proplace.co/actualites/pays/france/"
+     }
+    },
+    {
+     "titre": "Do It – Sunaero",
+     "texte": "Rachat finalisé du spécialiste de la maintenance aéronautique Sunaero (relevé du 29 décembre).",
+     "source": {
+      "nom": "Proplace",
+      "url": "https://proplace.co/actualites/pays/france/"
+     }
+    },
+    {
+     "titre": "Dachser – Chabas",
+     "texte": "Le logisticien allemand annonce l'acquisition du transporteur alimentaire français Chabas.",
+     "source": {
+      "nom": "Proplace",
+      "url": "https://proplace.co/actualites/pays/france/"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "OM · Ligue 1",
+     "titre": "À Brest sans Cornelius ni Garcia, et avec un mercato sous surveillance",
+     "chapo": "Deuxième de Ligue 1, l'OM reprend samedi (17 h) à Brest. Bruno Genesio prévient : la DNCG ne laisse pas les coudées franches.",
+     "corps": [
+      "Derek Cornelius et Ulisses Garcia manqueront le déplacement en Bretagne, mais l'entraîneur se veut rassurant : les deux défenseurs sont en phase de reprise, Garcia étant attendu la semaine prochaine. Marseille aborde la 15e journée avec 27 points, huit de moins que le PSG, qui se rend dimanche à Lens.",
+      "Le mercato ouvert ce vendredi s'annonce contraint. Genesio a reconnu que, malgré la décision de la DNCG, le club ne pourrait « pas faire tout » et devait respecter ses engagements. Avec un déficit de plus de 100 millions d'euros sur 2025-2026, Grégory Lorenzi cherche d'abord à alléger la masse salariale : Moumbagna, Maupay ou Emerson sont cités parmi les départs possibles, les éventuelles arrivées se limitant à des prêts."
+     ],
+     "sources": [
+      {
+       "nom": "Foot Marseille",
+       "url": "https://www.footmarseille.com/170113-genesio-annonce-deux-forfaits-pour-brest"
+      },
+      {
+       "nom": "Onze Mondial via Head Topics",
+       "url": "https://fr.headtopics.com/news/om-les-mains-liees-par-la-dncg-genesio-deja-fataliste-91174180"
+      },
+      {
+       "nom": "Foot-sur7",
+       "url": "https://www.foot-sur7.fr/800612-mercato-om-le-plan-drastique-de-lorenzi-se-precise-pour-janvier"
+      }
+     ]
+    },
+    {
+     "surtitre": "NBA",
+     "titre": "Wembanyama efface Gervin, les Spurs finissent l'année en trombe",
+     "chapo": "31 points, 13 rebonds et 4 contres à Charlotte : septième victoire de rang pour San Antonio (30-6).",
+     "corps": [
+      "Menés 58-55 à la pause, les Spurs ont étouffé les Hornets en seconde période pour s'imposer 115-93 jeudi. Victor Wembanyama a signé son 19e match d'affilée à au moins 25 points, nouveau record de la franchise devant George Gervin, tandis que Stephon Castle a ajouté 28 points et 14 passes.",
+      "San Antonio, désormais à 30 victoires pour 6 défaites, enchaîne dès ce vendredi soir à Washington."
+     ],
+     "sources": [
+      {
+       "nom": "WSLS (AP)",
+       "url": "https://www.wsls.com/sports/2026/12/31/victor-wembanyama-scores-31-as-spurs-beat-hornets-115-93-for-7th-straight-win/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Saut à ski, vendredi 1er :",
+     "texte": "Concours du Nouvel An de la Tournée des Quatre Tremplins à Garmisch-Partenkirchen, à 16 h 30.",
+     "source": {
+      "nom": "Ski-Biathlon.fr",
+      "url": "https://ski-biathlon.fr/competitions-680952-tournee-des-quatre-tremplins-lindvik-gagne-a-oberstdorf-foubert-22e-avant-garmisch"
+     }
+    },
+    {
+     "titre": "NBA, nuit de vendredi à samedi :",
+     "texte": "Washington – San Antonio ; Charlotte reçoit Cleveland samedi soir.",
+     "source": {
+      "nom": "WSLS (AP)",
+      "url": "https://www.wsls.com/sports/2026/12/31/victor-wembanyama-scores-31-as-spurs-beat-hornets-115-93-for-7th-straight-win/"
+     }
+    },
+    {
+     "titre": "Ligue 1, samedi 2 janvier :",
+     "texte": "Brest – OM à 17 h, puis Monaco – Nice, Troyes – Rennes, Toulouse – Angers, Lorient – Auxerre et Paris FC – Le Havre à 21 h.",
+     "source": {
+      "nom": "Football Club de Marseille",
+      "url": "https://www.footballclubdemarseille.fr/om-actualites/om-brest-lens-psg-le-scenario-ideal-pour-marseille-des-le-premier-week-end-de-2027.html"
+     }
+    },
+    {
+     "titre": "Ligue 1, dimanche 3 janvier :",
+     "texte": "Le Mans – Lyon (15 h), Lille – Strasbourg (17 h 15) et Lens – PSG (20 h 45).",
+     "source": {
+      "nom": "Football Club de Marseille",
+      "url": "https://www.footballclubdemarseille.fr/om-actualites/om-brest-lens-psg-le-scenario-ideal-pour-marseille-des-le-premier-week-end-de-2027.html"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "1er janvier 1877 : il y a 150 ans, Victoria devenait impératrice des Indes",
+     "chapo": "Sans quitter l'Angleterre, la reine a reçu un titre impérial lors d'un gigantesque durbar à Delhi.",
+     "corps": [
+      "Ce jour-là, dans la plaine de Delhi, le vice-roi Lord Lytton proclame la reine Victoria, alors âgée de 57 ans, impératrice des Indes. Elle n'a pas fait le voyage : c'est son représentant qui préside un rassemblement fastueux réunissant plus de 400 souverains indiens, dont 63 princes, devant des milliers de soldats en tunique rouge.",
+      "La cérémonie, inspirée des audiences des empereurs moghols, devait sceller la loyauté des princes à la Couronne. Elle fut critiquée pour son coût, alors que l'Inde sortait d'une terrible famine. Deux autres durbars suivront, en 1903 et en 1911."
+     ],
+     "sources": [
+      {
+       "nom": "World History Encyclopedia – Durbars de Delhi",
+       "url": "https://www.worldhistory.org/trans/Fr/1-21167/durbars-de-delhi/"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "Cortés n'a pas « brûlé ses vaisseaux »… il les a échoués",
+     "chapo": "L'expression la plus citée des discours sur l'engagement repose sur une image fausse, mais le geste, lui, a bien eu lieu.",
+     "corps": [
+      "En 1519, Hernán Cortés débarque sur la côte du golfe du Mexique avec une flotte d'une dizaine de navires, environ 500 soldats et une centaine de marins. Une partie de ses hommes, fidèles au gouverneur de Cuba qui a tenté d'annuler l'expédition, rêve de rentrer. Cortés fait alors échouer et démanteler ses bateaux pour que personne ne songe plus au retour : il ne reste qu'une issue, avancer vers l'intérieur des terres.",
+      "La nuance : les témoins de l'époque décrivent des navires sabordés ou jetés à la côte, pas un incendie. Les flammes sont venues plus tard, dans les récits qui ont fait de l'épisode une légende, aidées par les références antiques à des généraux brûlant leur flotte. Détail savoureux : le bois et les gréements récupérés servirent en 1521 à construire des brigantins sur le lac Texcoco, pour le siège de Tenochtitlan. Le « point de non-retour » fut donc aussi un recyclage très pragmatique.",
+      "Quand la placer : en ce 1er janvier, au moment des bonnes résolutions ou du lancement d'un projet où l'équipe garde un pied dans l'ancien système. Phrase prête : « On dit que Cortés a brûlé ses vaisseaux ; en réalité il les a échoués, et il a réutilisé le bois deux ans plus tard. Décommissionner l'ancien outil, ce n'est pas tout détruire : c'est s'interdire le retour en arrière tout en récupérant ce qui sert encore. »"
+     ],
+     "sources": [
+      {
+       "nom": "World History Encyclopedia – Hernán Cortés",
+       "url": "https://www.worldhistory.org/trans/fr/1-12267/hernan-cortes/"
+      },
+      {
+       "nom": "Mental Floss",
+       "url": "https://www.mentalfloss.com/history/did-hernan-cortes-really-say-burn-the-boats"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Ven. 1er janv.",
+   "quoi": "Tempête Éric sur les deux tiers du pays ; interdiction du GNL russe dans l'UE ; ouverture du mercato ; saut à ski à Garmisch (16 h 30) ; fin de la trêve en Ukraine à 22 h 01 ; Bourse fermée"
+  },
+  {
+   "quand": "Sam. 2 janv.",
+   "quoi": "Ligue 1 : Brest – OM (17 h)"
+  },
+  {
+   "quand": "Dim. 3 janv.",
+   "quoi": "Lens – PSG (20 h 45) ; Quatre Tremplins à Innsbruck"
+  },
+  {
+   "quand": "Lun. 4 janv.",
+   "quoi": "Reprise des cotations à la Bourse de Paris"
+  },
+  {
+   "quand": "Du 6 au 8 janv.",
+   "quoi": "Trêve du Noël orthodoxe en Ukraine, échange de 500 prisonniers par camp annoncé vers le 7 ; début des soldes d'hiver le 6 à 8 h"
+  },
+  {
+   "quand": "Dim. 10 janv.",
+   "quoi": "Coupe de France : Thaon – OM (21 h 10)"
+  }
+ ]
+}
