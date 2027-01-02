@@ -1,0 +1,415 @@
+{
+ "date": "2027-01-02",
+ "numero": 28,
+ "genere_le": "2027-01-02T06:45:00+01:00",
+ "chiffres": [
+  {
+   "label": "Brent",
+   "valeur": "88,65 $",
+   "variation": "+5,14 %",
+   "note": "le 31 décembre au matin, avant même les nouvelles frappes sur l'Iran"
+  },
+  {
+   "label": "Foyers sans électricité",
+   "valeur": "550 000",
+   "variation": "+150 000",
+   "note": "vendredi à 19 h 33 selon Enedis, contre 400 000 à 15 h (tempête Éric)"
+  },
+  {
+   "label": "CAC 40",
+   "valeur": "8 377,92",
+   "variation": "-0,32 %",
+   "note": "dernière séance, le 31 décembre ; reprise lundi 4 janvier"
+  },
+  {
+   "label": "Spurs",
+   "valeur": "30-6",
+   "variation": "+8",
+   "note": "huitième victoire de rang, 120-101 à Washington"
+  }
+ ],
+ "une": {
+  "rubrique": "International",
+  "titre": "La guerre d'Iran repart dès le premier jour de 2027",
+  "chapo": "Américains et Israéliens ont de nouveau bombardé l'Iran dans la nuit du Nouvel An. Téhéran a aussitôt tiré des missiles vers Israël, dont l'espace aérien est fermé.",
+  "corps": [
+   "L'année nouvelle n'a pas eu vingt-quatre heures de répit. Dans la nuit de vendredi à samedi, les États-Unis et Israël ont lancé une offensive conjointe baptisée « Alliance véritable ». Des explosions ont été signalées à Téhéran, Machhad, Ispahan et Bandar Abbas ; les médias d'État iraniens citent aussi Qom et Karaj. L'armée israélienne dit viser des commandants, des rampes de missiles et des défenses antiaériennes dans le centre et l'ouest du pays, avec pour objectif affiché d'affaiblir le programme nucléaire. Côté américain, des bombardiers B-1 ont volé plus de quinze heures depuis les États-Unis.",
+   "Sur Truth Social, Donald Trump a justifié l'attaque en affirmant que la diplomatie avait eu sa chance « à de nombreuses reprises » et en qualifiant les Gardiens de la révolution de « cancer ». Il menace d'anéantir le secteur énergétique iranien si Téhéran s'en prend aux installations pétrolières de la région, et doit s'exprimer ce samedi à 9 h (heure de la côte Est, 15 h à Paris) depuis Mar-a-Lago. Selon Axios, Israël aurait tenté d'éliminer le guide suprême Mojtaba Khamenei à Machhad ; son sort restait incertain samedi matin et rien n'est confirmé officiellement.",
+   "La riposte n'a pas tardé. Des missiles balistiques ont été tirés vers Israël, faisant retentir les sirènes dans tout le pays ; des détonations ont été entendues à Tel-Aviv et Jérusalem. Tous les vols sont suspendus en Israël jusqu'à nouvel ordre et l'espace aérien iranien est fermé. Aucun bilan humain n'était disponible à l'aube. Quelques heures plus tôt, le secrétaire du Conseil suprême de sécurité nationale, Mohsen Rezaï, avait promis une « crise économique mondiale » en cas d'attaque.",
+   "Ce retour du feu intervient après des mois d'accalmie relative : déclenchée le 28 février 2026, la guerre avait connu un cessez-le-feu au printemps puis un accord-cadre en juin, tombé en juillet. Le Premier ministre britannique Andy Burnham et le prince héritier saoudien avaient tenté de dissuader Washington. À Washington justement, les démocrates, qui prennent le contrôle du Congrès dans les prochains jours, veulent voter un texte pour arrêter la guerre. Pour l'économie mondiale, le test viendra lundi, à la réouverture des marchés."
+  ],
+  "sources": [
+   {
+    "nom": "La Libre (AFP)",
+    "url": "https://www.lalibre.be/dernieres-depeches/2027/01/02/les-etats-unis-et-israel-frappent-a-nouveau-liran-QRYQJEVGDZCMXCAY6HQBK5C6RY/"
+   },
+   {
+    "nom": "Zinfos974",
+    "url": "https://www.zinfos974.com/les-etats-unis-et-israel-bombardent-a-nouveau-liran-teheran-riposte/"
+   },
+   {
+    "nom": "Axios",
+    "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+   },
+   {
+    "nom": "Axios",
+    "url": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "nom": "Actualités",
+   "articles": [
+    {
+     "surtitre": "Météo · France",
+     "titre": "Tempête Éric : 550 000 foyers dans le noir, le rail jonché d'arbres",
+     "chapo": "Le premier jour de l'an s'est achevé avec un demi-million de foyers privés de courant et deux départements en vigilance rouge.",
+     "corps": [
+      "Selon Enedis, 400 000 foyers étaient coupés à 15 h vendredi, 550 000 à 19 h 30. La Gironde et les Landes sont restées en rouge, quarante départements en orange. Cinq personnes ont été blessées, dont deux grièvement. SNCF Réseau a recensé entre 500 et 700 arbres tombés sur les voies et prévient que des limitations de circulation pourraient durer.",
+      "En Franche-Comté, où 82 000 clients étaient privés d'électricité, une rafale à 150 km/h a été relevée au ballon de Servance, réveillant le souvenir de Lothar en 1999. En Sarthe, 39 000 foyers attendaient un retour du courant ce samedi entre 10 h et 14 h. Plus de 1 500 techniciens d'Enedis sont mobilisés, tandis que la neige continue de tomber en montagne, parfois dès 600 mètres."
+     ],
+     "sources": [
+      {
+       "nom": "CNEWS via Head Topics",
+       "url": "https://fr.headtopics.com/news/temp-te-eric-cinq-blesses-dont-deux-grievement-et-550-000-91189080"
+      },
+      {
+       "nom": "L'Appel",
+       "url": "https://www.lappelfrance.fr/2027/01/02/tempete-eric-le-reseau-electrique-de-franche-comte-fragilise-ravivant-le-souvenir-de-la-catastrophe-de-1999/"
+      },
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-en-sarthe-rafale-de-vent-a-114-km-h-39-000-foyers-sans-electricite-la-prefecture-fait-le-bilan-des-degats-1a0fc978-060e-11f2-8d15-f9bf5d599aa3"
+      }
+     ]
+    },
+    {
+     "surtitre": "Ukraine · Russie",
+     "titre": "La trêve du Nouvel An s'est refermée sous les sirènes de Kiev",
+     "chapo": "Quelques secondes avant la fin du cessez-le-feu, vendredi à 22 h 01, l'alerte rouge aux missiles retentissait dans la capitale ukrainienne.",
+     "corps": [
+      "Les quarante-huit heures de trêve n'auront été qu'une accalmie relative : Moscou et Kiev s'accusent mutuellement de violations par milliers. L'armée ukrainienne affirme qu'elles ont tué six civils et en ont blessé quinze. Les attaques ont néanmoins baissé pendant la pause, selon l'AFP.",
+      "Un nouveau rendez-vous est déjà fixé : une troisième trêve doit couvrir le Noël orthodoxe, du 6 au 8 janvier, à partir de 22 h 01 le 6. La veille du réveillon, les deux camps avaient échangé environ 200 prisonniers sous médiation américaine."
+     ],
+     "sources": [
+      {
+       "nom": "La Libre (AFP)",
+       "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2027/01/01/guerre-en-ukraine-la-treve-de-nouvel-an-est-terminee-alerte-aux-missiles-a-kiev-AGAIRWLNCJDSPHO2HELHSXWPWQ/"
+      }
+     ]
+    },
+    {
+     "surtitre": "États-Unis",
+     "titre": "Le nouveau Congrès démocrate veut couper court à la guerre",
+     "chapo": "À peine installés, les démocrates promettent un texte pour mettre fin aux hostilités avec l'Iran.",
+     "corps": [
+      "Les frappes de la nuit tombent au pire moment pour la Maison-Blanche sur le plan politique : les démocrates prennent le contrôle des deux chambres et le chef de file des démocrates à la Chambre, Hakeem Jeffries, annonce un texte dès la semaine prochaine pour arrêter la guerre. Chuck Schumer a lui aussi critiqué l'offensive.",
+      "La veille encore, Donald Trump confiait à Axios ne pas être sûr de relancer des frappes majeures. Sa conférence de presse de samedi à Mar-a-Lago dira s'il cherche une opération courte ou une nouvelle campagne."
+     ],
+     "sources": [
+      {
+       "nom": "La Libre (AFP)",
+       "url": "https://www.lalibre.be/dernieres-depeches/2027/01/02/les-etats-unis-et-israel-frappent-a-nouveau-liran-QRYQJEVGDZCMXCAY6HQBK5C6RY/"
+      },
+      {
+       "nom": "Zinfos974",
+       "url": "https://www.zinfos974.com/les-etats-unis-et-israel-bombardent-a-nouveau-liran-teheran-riposte/"
+      },
+      {
+       "nom": "Axios",
+       "url": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "En bref",
+   "breves": [
+    {
+     "titre": "Israël.",
+     "texte": "Tous les vols passagers sont suspendus « jusqu'à nouvel ordre » et l'espace aérien fermé après les tirs iraniens.",
+     "source": {
+      "nom": "La Libre (AFP)",
+      "url": "https://www.lalibre.be/dernieres-depeches/2027/01/02/les-etats-unis-et-israel-frappent-a-nouveau-liran-QRYQJEVGDZCMXCAY6HQBK5C6RY/"
+     }
+    },
+    {
+     "titre": "Neige.",
+     "texte": "Les flocons tombent dès 600 mètres ce samedi ; dans le Doubs, vigilance jaune neige-verglas à partir de 20 h.",
+     "source": {
+      "nom": "Actu Alt Plus",
+      "url": "https://www.actu-alt-plus.com/nature-science-planete/neige-2-janvier-2027-montagne-altitude-retours/51794/"
+     }
+    },
+    {
+     "titre": "WhatsApp.",
+     "texte": "L'assistant IA parisien Twin doit cesser ses conversations libres sur WhatsApp d'ici lundi 4 janvier, sur injonction de Meta ; au Royaume-Uni, le régulateur a ordonné l'inverse à titre provisoire.",
+     "source": {
+      "nom": "Le Fil IA",
+      "url": "https://www.lefilia.fr/analyse/agents-ia-controle-acces"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Économie",
+   "articles": [
+    {
+     "surtitre": "M&A · Médias",
+     "titre": "AMA s'offre Kercom en payant en actions",
+     "chapo": "Le spécialiste de la réalité assistée coté sur Euronext Growth a finalisé le 31 décembre le rachat de 100 % du producteur vannetais de vidéos courtes.",
+     "corps": [
+      "L'opération prend la forme d'un apport en nature valorisé 6,3 millions d'euros. En échange, AMA Corporation émet 42 millions d'actions nouvelles, soit près de 44 % de son capital, porté à environ 95,6 millions de titres. Les deux résolutions ont été adoptées à l'unanimité en assemblée extraordinaire, avec 84 % du capital représenté. Les nouvelles actions doivent être admises en Bourse mercredi 6 janvier.",
+      "Kercom, fondée en février 2023 à Vannes et connue pour sa marque Klippin, n'a publié ni chiffre d'affaires ni résultat, et l'opération s'est faite sans prospectus visé par l'AMF.",
+      "Angle intégration : quand le vendeur récupère près de la moitié du capital de l'acheteur, la question n'est plus seulement de fusionner deux équipes, mais de savoir qui pilote l'ensemble. La gouvernance post-closing et l'alignement des anciens actionnaires de la cible seront le vrai test de ce deal."
+     ],
+     "sources": [
+      {
+       "nom": "Refrance",
+       "url": "https://refrance.fr/ama-boucle-le-rachat-de-kercom-42-millions-dactions-nouvelles-attendues-en-bourse-le-6-janvier/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Tech · IA en entreprise",
+     "titre": "Former à l'IA : le plan « Impulsion IA 2027 » entre en scène",
+     "chapo": "Un premier parcours gratuit et une priorité IA au CPF démarrent en janvier ; le volet PME attendra le printemps.",
+     "corps": [
+      "Annoncé à l'automne, le plan compte douze mesures et 80 millions d'euros de crédits prévus au budget 2027, avec l'ambition de sensibiliser ou former plus de 30 millions de personnes. En janvier s'ouvrent le premier parcours de la plateforme publique Explore IA, conçue avec Pix, et une priorité donnée aux certifications IA dans le compte personnel de formation : France compétences doit les examiner en trois mois au lieu de six.",
+      "Pour les TPE et PME, le volet « Impulsion IA RH » (diagnostic et feuille de route) n'en est qu'au test auprès d'un petit groupe d'entreprises : cahier des charges attendu en mars, déploiement plus large en mai. Rien d'obligatoire pour l'employeur : c'est un dispositif d'accompagnement. Pour une direction de la transformation, c'est surtout un levier de financement pour acculturer les équipes avant de déployer des agents IA dans les processus."
+     ],
+     "sources": [
+      {
+       "nom": "Décodeur IA",
+       "url": "https://www.decodeur-ia.com/articles/impulsion-ia-2027-ce-qui-change-pme-janvier"
+      }
+     ]
+    },
+    {
+     "surtitre": "Marchés",
+     "titre": "Lundi, la Bourse rouvrira sous le choc iranien",
+     "chapo": "Le pétrole avait déjà bondi de plus de 5 % le 31 décembre, sur les seules rumeurs de frappes.",
+     "corps": [
+      "Jeudi matin, le Brent de mars gagnait 5,14 % à 88,65 dollars et le WTI 5,4 % à 80,45 dollars, après les informations de presse sur une réunion de Donald Trump consacrée à l'Iran. Le baril termine 2026 en hausse d'environ 46 %. Le CAC 40, lui, avait clôturé la demi-séance du réveillon en repli de 0,32 %, à 8 377,92 points, bouclant l'année sur un maigre +2,80 %.",
+      "Les frappes étant désormais une réalité, la séance de lundi 4 janvier s'annonce nerveuse, avec les pétrolières et les compagnies aériennes en première ligne. Reste un contrepoids : l'Agence internationale de l'énergie anticipe un excédent d'offre de 2,5 millions de barils par jour en 2027."
+     ],
+     "sources": [
+      {
+       "nom": "BFM Bourse",
+       "url": "https://www.tradingsat.com/brent-crude-dr-sp-FR0011227370/actualites/brent-crude-dr-sp-trump-rouvre-la-vanne-des-risques-geopolitiques-le-petrole-bondit-5-le-marche-redoutant-de-nouvelles-frappes-americaines-contre-l-iran-1176417.html"
+      },
+      {
+       "nom": "Quartz (fr)",
+       "url": "https://fr.qz.com/brent-crude-rises-near-89-trump-weighs-iran-strikes-123126"
+      },
+      {
+       "nom": "FranceTransactions",
+       "url": "https://www.francetransactions.com/actus/news-bourse/marches/bilan-bourse-2026.html"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le carnet M&A",
+   "breves": [
+    {
+     "titre": "Hopium – cible industrielle",
+     "texte": "Exclusivité prolongée jusqu'au 31 janvier pour racheter une société européenne de services techniques, via une acquisition inversée ; la trésorerie ne couvre que jusqu'à mi-janvier.",
+     "source": {
+      "nom": "Economie Matin",
+      "url": "https://www.economiematin.fr/hopium-acquisition-exclusivite-31-janvier-2027-tresorerie"
+     }
+    },
+    {
+     "titre": "Thales – Exail",
+     "texte": "L'offre à 134 € par action (3,9 Md€, prime de 44 %) n'est pas encore ouverte : rachat du bloc Gorgé visé d'ici le troisième trimestre 2027, clôture au plus tard début 2028.",
+     "source": {
+      "nom": "Platero",
+      "url": "https://platero.fr/exail-opa-thales-134-euros-action-eligible-pea-2027/"
+     }
+    },
+    {
+     "titre": "Bouygues, Free, Orange – SFR",
+     "texte": "Accord engageant signé le 19 décembre pour 20,35 Md€ ; 2027 sera l'année de l'instruction par les autorités de concurrence, pour une réalisation envisagée d'ici la fin de l'année.",
+     "source": {
+      "nom": "Le Monde Informatique",
+      "url": "https://www.lemondeinformatique.fr/it-direction/bouygues-telecom-free-et-orange-officialisent-le-rachat-de-sfr-pour-20-35-md"
+     }
+    },
+    {
+     "titre": "AMA – Kercom",
+     "texte": "Rachat finalisé le 31 décembre par apport en nature de 6,3 M€ ; 42 millions d'actions nouvelles cotées mercredi 6 janvier.",
+     "source": {
+      "nom": "Refrance",
+      "url": "https://refrance.fr/ama-boucle-le-rachat-de-kercom-42-millions-dactions-nouvelles-attendues-en-bourse-le-6-janvier/"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Sport",
+   "articles": [
+    {
+     "surtitre": "OM · Ligue 1",
+     "titre": "Brest – OM : arrivée le matin même, à cause de la tempête",
+     "chapo": "Vol annulé vendredi par Éric : les Marseillais ne rejoignent la Bretagne que ce samedi, quelques heures avant le coup d'envoi de 17 h.",
+     "corps": [
+      "Le club avait anticipé dès le milieu de semaine un possible contretemps ; le match n'est pas déplacé pour autant. Deuxième avec 26 points, l'OM reste sur cinq victoires de rang à l'extérieur et huit succès lors de ses neuf derniers matchs de Ligue 1. Derek Cornelius est forfait, Ulisses Garcia incertain, et Emerson pourrait retrouver le groupe.",
+      "En face, Brest (9e, 21 points) a perdu ses deux derniers matchs de championnat, contre Rennes puis Troyes, et s'appuie sur Ludovic Ajorque, auteur de six buts. Attention toutefois au terrain de Francis-Le Blé : Marseille y a perdu l'an dernier (2-0). Willy Delajod arbitrera la rencontre."
+     ],
+     "sources": [
+      {
+       "nom": "AfricaFootUnited",
+       "url": "https://africafootunited.com/ligue-1-la-meteo-contraint-lom-a-rejoindre-brest-le-jour-du-match/"
+      },
+      {
+       "nom": "Le Phocéen",
+       "url": "https://www.lephoceen.fr/infos-om/saison/brest-om-historique-dynamique-absents-tout-savoir-avant-brest-om-240638"
+      },
+      {
+       "nom": "Football Club de Marseille",
+       "url": "https://www.footballclubdemarseille.fr/om-actualites/brest-om-portrait-adversaire-classement-onze-type-2-janvier-2027.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "NBA",
+     "titre": "Sans Castle, Harper mène les Spurs à une huitième victoire de suite",
+     "chapo": "San Antonio a dominé Washington 120-101 ; Wembanyama, 24 points et 10 rebonds, voit sa série à 25 points s'arrêter à 19 matchs.",
+     "corps": [
+      "Privés de Stephon Castle et Julian Champagnie, les Spurs ont confié la mène à Dylan Harper, auteur d'un quasi triple-double (21 points, 9 rebonds, 12 passes). Le troisième quart-temps, remporté 37-20, a fait la différence. Wembanyama a largement dominé son duel avec Alexandre Sarr (2 points), tandis que le rookie des Wizards A.J. Dybantsa a inscrit 23 points.",
+      "Les Spurs (30-6) restent en tête de la Conférence Ouest et reçoivent dimanche Minnesota, avec un duel Wembanyama – Gobert en vitrine."
+     ],
+     "sources": [
+      {
+       "nom": "Archysport",
+       "url": "https://www.archysport.com/2027/01/victor-wembanyama-dylan-harper-lead-san-antonio-spurs-8th/"
+      }
+     ]
+    },
+    {
+     "surtitre": "Saut à ski",
+     "titre": "À Garmisch, Deschwanden gagne en un seul saut",
+     "chapo": "Le vent annonciateur de la tempête a réduit le concours du Nouvel An à une manche ; Lindvik garde la tête de la Tournée.",
+     "corps": [
+      "À 35 ans, le Suisse Gregor Deschwanden s'est imposé avec un saut à 136 mètres (151,5 points) devant l'Autrichien Jan Hörl et le Norvégien Marius Lindvik. Une première victoire suisse sur la Tournée des Quatre Tremplins depuis Simon Ammann en 2013. Au général, Lindvik (455,5 points) devance Deschwanden de 26,1 points et Stephan Embacher de 28,8 avant Innsbruck dimanche, puis Bischofshofen mercredi."
+     ],
+     "sources": [
+      {
+       "nom": "DH Les Sports+ (Belga)",
+       "url": "https://www.dhnet.be/dernieres-depeches/2027/01/01/tournee-des-4-tremplins-le-suisse-deschwandern-remporte-la-2e-etape-a-garmisch-partenkirchen-raccourcie-a-un-saut-HUFLY42YHNFHZFG552ZGZHWL7I/"
+      }
+     ]
+    }
+   ],
+   "titre_breves": "Le programme",
+   "breves": [
+    {
+     "titre": "Ligue 1, samedi 2 janvier :",
+     "texte": "Brest – OM à 17 h, puis Monaco – Nice, Troyes – Rennes, Toulouse – Angers, Lorient – Auxerre et Paris FC – Le Havre à 21 h.",
+     "source": {
+      "nom": "Football Club de Marseille",
+      "url": "https://www.footballclubdemarseille.fr/om-actualites/om-brest-lens-psg-le-scenario-ideal-pour-marseille-des-le-premier-week-end-de-2027.html"
+     }
+    },
+    {
+     "titre": "Ligue 1, dimanche 3 janvier :",
+     "texte": "Le Mans – Lyon (15 h), Lille – Strasbourg (17 h 15) et Lens – PSG (20 h 45).",
+     "source": {
+      "nom": "Football Club de Marseille",
+      "url": "https://www.footballclubdemarseille.fr/om-actualites/om-brest-lens-psg-le-scenario-ideal-pour-marseille-des-le-premier-week-end-de-2027.html"
+     }
+    },
+    {
+     "titre": "Saut à ski, dimanche 3 :",
+     "texte": "Troisième étape de la Tournée des Quatre Tremplins à Innsbruck ; finale à Bischofshofen mercredi 6.",
+     "source": {
+      "nom": "DH Les Sports+ (Belga)",
+      "url": "https://www.dhnet.be/dernieres-depeches/2027/01/01/tournee-des-4-tremplins-le-suisse-deschwandern-remporte-la-2e-etape-a-garmisch-partenkirchen-raccourcie-a-un-saut-HUFLY42YHNFHZFG552ZGZHWL7I/"
+     }
+    },
+    {
+     "titre": "NBA, dimanche soir :",
+     "texte": "San Antonio – Minnesota, Wembanyama contre Gobert.",
+     "source": {
+      "nom": "Archysport",
+      "url": "https://www.archysport.com/2027/01/victor-wembanyama-dylan-harper-lead-san-antonio-spurs-8th/"
+     }
+    }
+   ]
+  },
+  {
+   "nom": "Culture G",
+   "articles": [
+    {
+     "surtitre": "Le saviez-vous ?",
+     "titre": "2 janvier 1492 : Grenade rend ses clés, Colomb est dans le cortège",
+     "chapo": "Il y a 535 ans, le dernier sultan nasride remettait l'Alhambra aux Rois catholiques, refermant près de huit siècles de présence musulmane en péninsule Ibérique.",
+     "corps": [
+      "Ce jour-là, Boabdil (Muhammad XII), arrivé au pouvoir en 1482 et partisan de la négociation, remet la ville et les clés de l'Alhambra à Ferdinand d'Aragon et Isabelle de Castille, en application d'un accord conclu en 1491. Parmi les courtisans qui accompagnent les souverains figure un navigateur génois en quête de financement : Christophe Colomb. Quelques mois plus tard, libérée de la guerre de Grenade, la Couronne signe son projet de voyage vers l'ouest.",
+      "La légende a retenu une scène : en quittant son royaume, Boabdil se serait retourné pour pleurer, et sa mère Aïcha lui aurait lancé qu'il pleurait comme une femme ce qu'il n'avait su défendre. La réplique est célèbre, mais elle relève de la tradition plus que du témoignage établi, les récits de l'époque étant souvent partiaux."
+     ],
+     "sources": [
+      {
+       "nom": "The Conversation",
+       "url": "https://theconversation.com/these-are-the-keys-of-this-paradise-how-700-years-of-muslim-rule-in-spain-came-to-an-end-78359"
+      },
+      {
+       "nom": "Bladi.net",
+       "url": "https://www.bladi.net/boabdil-roi-maudit-grenade,108050.html"
+      }
+     ]
+    },
+    {
+     "surtitre": "L'anecdote à ressortir",
+     "titre": "Luna 1 rate la Lune… et devient « la première planète artificielle »",
+     "chapo": "2 janvier 1959 : la sonde soviétique devait frapper la Lune. Elle l'a manquée de près de 6 000 km, et Moscou en a fait un triomphe.",
+     "corps": [
+      "Le 2 janvier 1959, une fusée décolle de Baïkonour avec à son bord une sphère métallique destinée à s'écraser sur la Lune : ce serait le premier objet humain à toucher un autre astre. Le 4 janvier, après 34 heures de vol, Luna 1 passe à 5 995 km de sa cible et file dans l'espace. Elle se place en orbite autour du Soleil, entre la Terre et Mars. Les Soviétiques la rebaptisent « Metchta », le Rêve, et saluent la première planète artificielle.",
+      "Ce qui est avéré : l'objectif était bien l'impact, pas le survol. Le « succès » a été construit après coup, même si le titre de premier engin à échapper à l'attraction terrestre est réel. La cause exacte du raté reste discutée selon les sources : ordre d'extinction du moteur arrivé trop tard, ou erreur de pointage de l'antenne de guidage. Un détail vrai et savoureux : la sonde a relâché un kilo de sodium pour créer une « comète artificielle » visible depuis la Terre.",
+      "Quand la placer : en comité de pilotage, quand un projet a manqué sa cible mais produit un résultat inattendu, ou pour mettre en garde contre le storytelling. Phrase prête : « En 1959, Luna 1 devait frapper la Lune ; elle l'a ratée de 6 000 km et Moscou l'a rebaptisée “le Rêve”, première planète artificielle. Valorisons ce qu'on a obtenu… mais sans oublier ce qu'on visait. »"
+     ],
+     "sources": [
+      {
+       "nom": "Futura Sciences",
+       "url": "https://www.futura-sciences.com/sciences/actualites/astronautique-lunik-1-il-y-50-ans-premiere-fois-homme-visait-lune-17825/"
+      },
+      {
+       "nom": "Clubic",
+       "url": "https://www.clubic.com/mag/sciences/conquete-spatiale/article-894379-1-luna-1-tire-lune.html"
+      },
+      {
+       "nom": "Astronomy",
+       "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/today-in-the-history-of-astronomy-the-first-craft-leaves-the-bounds-of-earths-gravity/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "quand": "Sam. 2 janv.",
+   "quoi": "Brest – OM (17 h) ; conférence de presse de Donald Trump à Mar-a-Lago (15 h, heure de Paris) ; neige en montagne dès 600 m"
+  },
+  {
+   "quand": "Dim. 3 janv.",
+   "quoi": "Lens – PSG (20 h 45) ; Quatre Tremplins à Innsbruck ; San Antonio – Minnesota en NBA"
+  },
+  {
+   "quand": "Lun. 4 janv.",
+   "quoi": "Réouverture de la Bourse de Paris après les frappes sur l'Iran ; fin du préavis de Meta à l'assistant IA Twin sur WhatsApp"
+  },
+  {
+   "quand": "Mer. 6 janv.",
+   "quoi": "Finale des Quatre Tremplins à Bischofshofen ; cotation des actions nouvelles AMA ; début de la trêve du Noël orthodoxe en Ukraine (22 h 01, jusqu'au 8) ; début des soldes d'hiver"
+  },
+  {
+   "quand": "Sam. 9 janv.",
+   "quoi": "Prologue du Dakar 2027 en Algarve (Portugal)"
+  },
+  {
+   "quand": "Dim. 10 janv.",
+   "quoi": "Coupe de France : Thaon – OM (21 h 10)"
+  }
+ ]
+}
